@@ -1,0 +1,22 @@
+# Secrets
+wp-config.php
+/wp-config.php
+.env
+
+# Contenus générés ou volumineux (sauvegardés à part, voir README.md)
+wp-content/uploads/
+wp-content/gallery/
+wp-content/updraft/
+wp-content/upgrade/
+wp-content/upgrade-temp-backup/
+wp-content/litespeed/
+wp-content/cache/
+wp-content/wpo-cache/
+wp-content/ngg/
+wp-content/debug.log
+wp-content/.litespeed_conf.dat
+
+# Divers
+*.log
+.DS_Store
+Thumbs.db

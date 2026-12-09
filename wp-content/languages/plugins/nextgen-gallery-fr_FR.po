@@ -1,0 +1,2615 @@
+# Translation of Plugins - Photo Gallery, Sliders, Proofing and Themes &#8211; NextGEN Gallery - Stable (latest release) in French (France)
+# This file is distributed under the same license as the Plugins - Photo Gallery, Sliders, Proofing and Themes &#8211; NextGEN Gallery - Stable (latest release) package.
+msgid ""
+msgstr ""
+"PO-Revision-Date: 2026-10-18 08:11:45+0000\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=2; plural=n > 1;\n"
+"X-Generator: GlotPress/4.1.0\n"
+"Language: fr\n"
+"Project-Id-Version: Plugins - Photo Gallery, Sliders, Proofing and Themes &#8211; NextGEN Gallery - Stable (latest release)\n"
+
+#: src/Legacy/admin/wpmu.php:52
+msgid "Updated successfully."
+msgstr "La mise à jour a bien été effectuée."
+
+#: src/Legacy/admin/manage-images.php:301 src/Legacy/admin/manage.php:890
+msgid "Remove EXIF Orientation"
+msgstr "Retirer l’orientation EXIF"
+
+#. translators: %s: error message
+#. translators: %s is the error message.
+#: products/photocrati_nextgen/modules/nextgen_addgallery_page/package.module.nextgen_addgallery_page.php:226
+#: src/REST/DataMappers/ImageREST.php:1797
+msgid "An unexpected error occurred: %s"
+msgstr "Une erreur inattendue s’est produite : %s"
+
+#: products/photocrati_nextgen/modules/nextgen_addgallery_page/templates/upload_images.php:40
+msgid "Create &amp; select"
+msgstr "Créer & sélectionner"
+
+#: products/photocrati_nextgen/modules/nextgen_addgallery_page/templates/upload_images.php:44
+msgid "Creating..."
+msgstr "Création en cours…"
+
+#. translators: %d: maximum file size in megabytes
+#: products/photocrati_nextgen/modules/nextgen_addgallery_page/package.module.nextgen_addgallery_page.php:651
+msgid "You may select files up to %dMB"
+msgstr "Vous pouvez sélectionner des fichiers jusqu’à %d MB"
+
+#: products/photocrati_nextgen/modules/nextgen_addgallery_page/package.module.nextgen_addgallery_page.php:664
+#: products/photocrati_nextgen/modules/nextgen_addgallery_page/package.module.nextgen_addgallery_page.php:682
+msgid "Drag image files here or %{browse}"
+msgstr "Faire glisser les fichiers image ici ou %{browse}"
+
+#: products/photocrati_nextgen/modules/nextgen_addgallery_page/package.module.nextgen_addgallery_page.php:664
+#: products/photocrati_nextgen/modules/nextgen_addgallery_page/package.module.nextgen_addgallery_page.php:682
+msgid "Drag image and ZIP files here or %{browse}"
+msgstr "Faire glisser les images et les fichiers zip ici ou %{browse}"
+
+#: src/Legacy/admin/album.php:598
+msgid "Minimize"
+msgstr "Réduire"
+
+#: src/Legacy/admin/album.php:596
+msgid "Show all"
+msgstr "Tout afficher"
+
+#: src/Legacy/admin/album.php:597
+msgid "Maximize"
+msgstr "Maximiser"
+
+#: src/Legacy/admin/manage.php:1110
+msgid "Failed to move images"
+msgstr "Échec du déplacement des images"
+
+#: src/Legacy/admin/manage.php:1083
+msgid "Failed to copy images"
+msgstr "Échec de la copie des images"
+
+#. translators: %s: gallery ID
+#: src/Legacy/admin/manage.php:707
+msgid "One or more \"../\" in Gallery paths could be unsafe and NextGen Gallery will not delete gallery %s automatically"
+msgstr "Un ou plusieurs « ../ » dans les chemins de la galerie pourraient être dangereux et NextGen Gallery ne supprimera pas automatiquement la galerie %s"
+
+#. translators: %1$s: image filename
+#: src/Lightroom/Controller.php:3629
+msgid " (%1$s)."
+msgstr " (%1$s)."
+
+#: products/photocrati_nextgen/modules/marketing/module.marketing.php:95
+msgid "Bonus"
+msgstr "Bonus"
+
+#: src/Legacy/admin/overview.php:287
+msgid "NextGEN Pro"
+msgstr "NextGEN Pro"
+
+#: src/Admin/Views/onboarding-wizard/step-1.php:49
+#: src/Legacy/admin/overview.php:270
+msgid "Other"
+msgstr "Autre"
+
+#: src/Legacy/admin/overview.php:47
+msgid "Welcome"
+msgstr "Bienvenue"
+
+#: src/Legacy/admin/manage-images.php:172
+msgid "Gallery: "
+msgid_plural "Galleries: "
+msgstr[0] "Galerie : "
+msgstr[1] "Galeries : "
+
+#: products/photocrati_nextgen/modules/nextgen_addgallery_page/templates/import_media_library.php:9
+#: products/photocrati_nextgen/modules/nextgen_addgallery_page/templates/upload_images.php:35
+msgid "Gallery title"
+msgstr "Titre de la galerie"
+
+#: products/photocrati_nextgen/modules/displaytype_admin/package.module.displaytype_admin.php:440
+#: products/photocrati_nextgen/modules/displaytype_admin/package.module.displaytype_admin.php:450
+msgid "Milliseconds"
+msgstr "Millisecondes"
+
+#: products/photocrati_nextgen/modules/displaytype_admin/package.module.displaytype_admin.php:430
+msgid "Transition Style"
+msgstr "Style de transition"
+
+#: products/photocrati_nextgen/modules/marketing/package.module.marketing.php:300
+#: src/Admin/Views/onboarding-wizard/step-1.php:60
+msgid "Upgrade Now"
+msgstr "Mettre à niveau maintenant"
+
+#: products/photocrati_nextgen/modules/marketing/package.module.marketing.php:242
+msgid "Learn more"
+msgstr "En savoir plus"
+
+#: products/photocrati_nextgen/modules/marketing/package.module.marketing.php:242
+msgid "Protect your images"
+msgstr "Protéger vos images"
+
+#: products/photocrati_nextgen/modules/nextgen_admin/package.module.nextgen_admin.php:297
+msgid "First Name"
+msgstr "Prénom"
+
+#: products/photocrati_nextgen/modules/nextgen_admin/package.module.nextgen_admin.php:297
+#: src/Admin/Views/onboarding-wizard/step-1.php:77
+msgid "Email Address"
+msgstr "Adresse e-mail"
+
+#: products/photocrati_nextgen/modules/nextgen_admin/package.module.nextgen_admin.php:297
+msgid "Yes, Please!"
+msgstr "Oui, s’il vous plait !"
+
+#: src/Legacy/admin/overview.php:363
+msgid "CLICK TO LEARN MORE:"
+msgstr "Cliquer pour en savoir plus :"
+
+#: products/photocrati_nextgen/modules/nextgen_admin/templates/nextgen_admin_page.php:90
+msgid "Save Options"
+msgstr "Enregistrer les options"
+
+#: products/photocrati_nextgen/modules/nextgen_admin/templates/admin_notice.php:9
+#: products/photocrati_nextgen/modules/nextgen_admin/templates/requirement_notice.php:7
+#: src/Admin/AMNotifications.php:650
+msgid "Dismiss"
+msgstr "Ignorer"
+
+#: products/photocrati_nextgen/modules/nextgen_pro_upgrade/package.module.nextgen_pro_upgrade.php:69
+#: src/Legacy/admin/overview.php:256
+msgid "Coupons"
+msgstr "Codes promo"
+
+#. Author of the plugin
+#: nggallery.php src/Admin/App.php:43 src/Admin/App.php:44
+#: src/IGW/BlockManager.php:131
+msgid "Imagely"
+msgstr "Imagely"
+
+#: src/Legacy/admin/manage-galleries.php:650
+#: src/Legacy/admin/manage-images.php:567
+msgid "On"
+msgstr "Oui"
+
+#: src/Legacy/admin/manage-galleries.php:650
+#: src/Legacy/admin/manage-images.php:567
+msgid "Off"
+msgstr "Non"
+
+#: src/Legacy/admin/roles.php:110
+msgid "Not set"
+msgstr "Non défini"
+
+#: templates/Widget/Form/Gallery.php:90
+msgid "Select"
+msgstr "Sélection"
+
+#: templates/Widget/Form/Slideshow.php:52
+msgid "Limit"
+msgstr "Limite"
+
+#: src/Legacy/admin/showmeta.php:60 src/Legacy/admin/showmeta.php:95
+#: src/Legacy/admin/showmeta.php:130 src/Legacy/admin/showmeta.php:158
+msgid "Value"
+msgstr "Valeur"
+
+#: src/Legacy/admin/tags.php:138
+msgid "Go"
+msgstr "Allez"
+
+#: src/Legacy/admin/showmeta.php:59 src/Legacy/admin/showmeta.php:94
+#: src/Legacy/admin/showmeta.php:129 src/Legacy/admin/showmeta.php:157
+msgid "Tag"
+msgstr "Étiquette"
+
+#: templates/Widget/Form/Gallery.php:26
+msgid "Thumbnails"
+msgstr "Miniatures"
+
+#: src/Legacy/admin/showmeta.php:89
+msgid "EXIF Data"
+msgstr "Données EXIF"
+
+#: templates/Widget/Form/Slideshow.php:29
+msgid "All images"
+msgstr "Toutes les images"
+
+#: templates/Widget/Form/Gallery.php:42
+msgid "random"
+msgstr "aléatoire"
+
+#: src/Legacy/admin/tags.php:223
+msgid "Rename"
+msgstr "Renommer"
+
+#. Description of the plugin
+#: nggallery.php
+msgid "The most popular gallery plugin for WordPress and one of the most popular plugins of all time with over 30 million downloads."
+msgstr "L’extension de galerie la plus populaire pour WordPress et une des extensions les plus populaires de tous les temps avec plus de 12 millions de téléchargements."
+
+#: templates/Widget/Form/MediaRSS.php:36
+msgid "Text for Media RSS link"
+msgstr "Texte du lien RSS des médias"
+
+#: templates/Widget/Form/MediaRSS.php:30
+msgid "Show the Media RSS link"
+msgstr "Afficher le lien RSS des médias"
+
+#: templates/Widget/Form/MediaRSS.php:19
+msgid "Show Media RSS icon"
+msgstr "Afficher l’icône RSS des médias"
+
+#: templates/Widget/Form/Gallery.php:110
+msgid "Gallery ID"
+msgstr "ID de la galerie"
+
+#: templates/Widget/Form/Gallery.php:95
+msgid "All galleries"
+msgstr "Toutes les galeries"
+
+#: templates/Widget/Form/Gallery.php:50
+msgid "recently added"
+msgstr "récemment ajoutées"
+
+#: templates/Widget/Form/Gallery.php:29
+msgid "Original images"
+msgstr "Images originales"
+
+#: src/Widget/Slideshow.php:32 src/Widget/Slideshow.php:68
+msgid "NextGEN Slideshow"
+msgstr "Diaporama NextGEN"
+
+#: src/Widget/Slideshow.php:29
+msgid "Show a NextGEN Gallery Slideshow"
+msgstr "Afficher un diaporama NextGEN Gallery"
+
+#: src/Widget/MediaRSS.php:38
+msgid "Media RSS"
+msgstr "RSS des médias"
+
+#: src/Widget/Gallery.php:34 src/Widget/Gallery.php:81
+msgid "NextGEN Widget"
+msgstr "Widget NextGEN"
+
+#: src/Widget/MediaRSS.php:23
+msgid "Widget that displays Media RSS links for NextGEN Gallery."
+msgstr "Widget qui affiche les liens RSS des médias pour NextGEN Gallery."
+
+#: src/Widget/Gallery.php:31
+msgid "Add recent or random images from the galleries"
+msgstr "Ajoutez des images récentes ou aléatoires provenant des galeries"
+
+#. translators: %s: album ID
+#: src/Legacy/xml/media-rss.php:140
+msgid "The album ID=%s does not exist."
+msgstr "L’album avec l’ID=%s n’existe pas."
+
+#: src/Legacy/xml/media-rss.php:130
+msgid "No album ID has been provided as parameter"
+msgstr "Aucun ID d’album n’a été renseigné"
+
+#. translators: %s: gallery ID
+#: src/Legacy/xml/media-rss.php:85
+msgid "The gallery ID=%s does not exist."
+msgstr "La galerie avec l’ID=%s n’existe pas."
+
+#: src/Legacy/xml/media-rss.php:55
+msgid "No galleries have been yet created."
+msgstr "Aucune galerie n’a encore été créée."
+
+#: src/Legacy/view/imagebrowser-exif.php:64
+msgid "Focal Length"
+msgstr "Longueur focale"
+
+#: src/Legacy/nggallery.php:404
+msgid "Get help"
+msgstr "Obtenir de l’aide"
+
+#: nggallery.php:1266
+msgid "Separate picture tags with commas."
+msgstr "Séparez les étiquettes d’image par des virgules."
+
+#: nggallery.php:1265
+msgid "Picture tag: %2$l."
+msgstr "Étiquette d’image : %2$l."
+
+#: nggallery.php:1264
+msgid "Picture tag"
+msgstr "Étiquette d’image"
+
+#: src/Legacy/admin/templates/manage_gallery/gallery_create_page_field.php:10
+msgid "Add page"
+msgstr "Ajouter une page"
+
+#: templates/Widget/Form/Gallery.php:62
+msgid "Enable IE8 Web Slices"
+msgstr "Activer IE8 Web Slices"
+
+#: src/Legacy/xml/media-rss.php:147
+msgid "Invalid MediaRSS command"
+msgstr "Commande MediaRSS non valide"
+
+#: src/Widget/MediaRSS.php:39
+msgid "Link to the main image feed"
+msgstr "Lier au flux d’images principal"
+
+#: src/Legacy/view/imagebrowser-exif.php:46
+msgid "Camera / Type"
+msgstr "Appareil photo/Type"
+
+#: src/Legacy/view/imagebrowser-exif.php:42
+msgid "Meta data"
+msgstr "Métadonnées"
+
+#: src/Legacy/view/imagebrowser-exif.php:82
+msgid "Date / Time"
+msgstr "Date/Heure"
+
+#: templates/Widget/Form/Gallery.php:68
+msgid "Width x Height"
+msgstr "Largeur x Hauteur"
+
+#: templates/Widget/Form/Gallery.php:98
+msgid "Only which are not listed"
+msgstr "Uniquement ceux non listés"
+
+#: templates/Widget/Form/Gallery.php:101
+msgid "Only which are listed"
+msgstr "Uniquement ceux listés"
+
+#: templates/Widget/Form/Gallery.php:117
+msgid "Gallery IDs, separated by commas."
+msgstr "IDs des galeries, séparés par des virgules."
+
+#: templates/Widget/Form/MediaRSS.php:47
+msgid "Tooltip text for Media RSS link"
+msgstr "Texte de l’infobulle pour le lien RSS des médias"
+
+#: templates/Widget/Form/Slideshow.php:15
+msgid "Select Gallery"
+msgstr "Sélectionnez une galerie"
+
+#: src/Legacy/lib/ngg-db.php:183 src/Legacy/lib/ngg-db.php:184
+msgid "Album overview"
+msgstr "Vue d’ensemble de l’album"
+
+#: src/Legacy/admin/rotate.php:114
+msgid "Flip vertically"
+msgstr "Retourner verticalement"
+
+#: src/Legacy/admin/rotate.php:115
+msgid "Flip horizontally"
+msgstr "Retourner horizontalement"
+
+#: src/Legacy/lib/tags.php:185
+msgid "No tag deleted."
+msgstr "Aucune étiquette supprimée."
+
+#: src/Legacy/lib/tags.php:162
+msgid "No tag specified!"
+msgstr "Aucune étiquette spécifiée !"
+
+#: src/Legacy/lib/tags.php:143
+msgid "Error. Not enough tags provided to rename or merge."
+msgstr "Erreur. Pas assez d’étiquettes fournies pour les renommer ou les fusionner."
+
+#: src/Legacy/lib/tags.php:140
+msgid "Merge tag(s) &laquo;%1$s&raquo; to &laquo;%2$s&raquo;. %3$s objects edited."
+msgstr "Fusionner les étiquettes &laquo;%1$s&raquo; avec &laquo;%2$s&raquo;. %3$s objets modifiés."
+
+#: src/Legacy/lib/tags.php:138
+msgid "No tag merged."
+msgstr "Aucune étiquette fusionnée."
+
+#: src/Legacy/lib/tags.php:92
+msgid "No valid new tag."
+msgstr "Aucune nouvelle étiquette valide."
+
+#: src/Legacy/admin/wpmu.php:95
+msgid "Allow users to import images folders from the server."
+msgstr "Autoriser les utilisateurs à importer des dossiers d’images à partir du serveur."
+
+#: src/Legacy/admin/wpmu.php:91
+msgid "Enable import function"
+msgstr "Activer la fonction d’importation"
+
+#. translators: %s: default gallery path
+#: src/Legacy/admin/wpmu.php:74
+msgid "The default setting should be %s"
+msgstr "Le réglage par défaut devrait être %s"
+
+#: src/Legacy/admin/wpmu.php:71
+msgid "This is the default path for all blogs. With the placeholder %BLOG_ID% you can organize the folder structure better."
+msgstr "Ceci est le chemin par défaut pour tous les blogs. Avec l’espace réservé %BLOG_ID% vous pouvez mieux organiser la structure du dossier."
+
+#: src/Legacy/admin/wpmu.php:69
+msgid "Gallery path"
+msgstr "Chemin de la galerie"
+
+#: src/Legacy/admin/tags.php:216
+msgid "Tag(s) to rename:"
+msgstr "Étiquette(s) à renommer :"
+
+#: src/Legacy/admin/tags.php:179 src/Legacy/admin/tags.php:183
+#: src/Legacy/admin/tags.php:196
+msgid "Previous tags"
+msgstr "Étiquettes précédentes"
+
+#: src/Legacy/admin/tags.php:118
+msgid "Manage image tags"
+msgstr "Gérer les étiquettes d’image"
+
+#: src/Legacy/admin/tags.php:53
+msgid "Alphabetical"
+msgstr "Alphabétique"
+
+#: src/Legacy/admin/tags.php:52
+msgid "Least used"
+msgstr "Moins utilisé"
+
+#: src/Legacy/admin/tags.php:51
+msgid "Most popular"
+msgstr "Plus populaire"
+
+#: src/Widget/Slideshow.php:226
+msgid "Slideshow"
+msgstr "Diaporama"
+
+#: src/Legacy/lib/post-thumbnail.php:234
+msgid "Remove featured image"
+msgstr "Retirer l’image mise en avant"
+
+#: src/Legacy/admin/manage.php:1279
+msgid "Updated successfully"
+msgstr "Mise à jour bien effectuée"
+
+#: src/Legacy/admin/album.php:718
+#: src/Legacy/admin/templates/manage_gallery/gallery_preview_image_field.php:3
+msgid "No picture"
+msgstr "Aucune image"
+
+#: src/Legacy/admin/templates/manage_gallery/gallery_create_page_field.php:3
+msgid "Main Page (no parent)"
+msgstr "Page principale (pas de parent)"
+
+#: src/Legacy/admin/showmeta.php:117
+msgid "No exif data"
+msgstr "Aucune donnée EXIF"
+
+#: src/Legacy/admin/roles.php:70 src/REST/Admin/RolesCapabilities.php:102
+msgid "Change options"
+msgstr "Modifier les options"
+
+#: src/Legacy/admin/roles.php:66 src/REST/Admin/RolesCapabilities.php:97
+msgid "Change style"
+msgstr "Modifier le style"
+
+#: src/Legacy/admin/roles.php:58 src/REST/Admin/RolesCapabilities.php:87
+msgid "Manage tags"
+msgstr "Gérer les étiquettes"
+
+#: src/Legacy/admin/roles.php:54 src/REST/Admin/RolesCapabilities.php:82
+msgid "Manage others gallery"
+msgstr "Gérer les autres galeries"
+
+#: src/Legacy/admin/roles.php:50 src/REST/Admin/RolesCapabilities.php:77
+msgid "Manage gallery"
+msgstr "Gérer la galerie"
+
+#: src/Legacy/lib/post-thumbnail.php:204 src/Legacy/lib/post-thumbnail.php:205
+msgid "Set featured image"
+msgstr "Définir l’image mise en avant"
+
+#: src/Legacy/lib/post-thumbnail.php:51 src/Legacy/lib/post-thumbnail.php:52
+msgid "Set NextGEN featured image"
+msgstr "Définir l’image mise en avant de NextGEN"
+
+#: src/Legacy/admin/wpmu.php:64
+msgid "Network Options"
+msgstr "Options de réseau"
+
+#: src/Legacy/admin/album.php:742
+#: src/Legacy/admin/templates/manage_gallery/gallery_link_to_page_field.php:3
+msgid "Not linked"
+msgstr "Non lié"
+
+#: src/Legacy/admin/showmeta.php:82
+msgid "No meta data saved"
+msgstr "Aucune métadonnées sauvegardée"
+
+#: src/Legacy/admin/showmeta.php:54
+msgid "Meta Data"
+msgstr "Métadonnées"
+
+#: src/Legacy/admin/rotate.php:113
+msgid "90&deg; counter-clockwise"
+msgstr "90° anti-horaire"
+
+#: src/Legacy/admin/rotate.php:112
+msgid "90&deg; clockwise"
+msgstr "90° horaire"
+
+#: src/Legacy/admin/rotate.php:79
+msgid "Error rotating thumbnail"
+msgstr "Erreur de rotation de la miniature"
+
+#: src/Legacy/admin/roles.php:33
+msgid "Select the lowest role which should be able to access the following capabilities. NextGEN Gallery supports the standard roles from WordPress."
+msgstr "Sélectionnez le rôle le plus bas qui devrait pouvoir accéder aux fonctionnalités suivantes. NextGEN Gallery supporte les rôles standard de WordPress."
+
+#: src/Legacy/admin/rotate.php:77
+msgid "Image rotated"
+msgstr "Image pivotée"
+
+#: src/Widget/MediaRSS.php:25
+msgid "NextGEN Media RSS"
+msgstr "NextGEN Media RSS"
+
+#: src/Legacy/admin/tags.php:192
+msgid "Next tags"
+msgstr "Étiquettes suivantes"
+
+#: src/Legacy/admin/tags.php:241
+msgid "Tag(s) to delete:"
+msgstr "Étiquette(s) à supprimer :"
+
+#: src/Legacy/lib/tags.php:109
+msgid "No objects (post/page) found for specified old tags."
+msgstr "Aucun objet (article/page) trouvé pour les anciennes étiquettes spécifiées."
+
+#: src/Legacy/admin/wpmu.php:105
+msgid "Allow users to change the roles for other blog authors."
+msgstr "Autoriser les utilisateurs à modifier les rôles pour les autres auteurs du blog."
+
+#: src/Legacy/admin/tags.php:220
+msgid "New tag name(s):"
+msgstr "Nom(s) de la nouvelle étiquette :"
+
+#: src/Legacy/admin/tags.php:204
+msgid "Rename Tag"
+msgstr "Renommer l’étiquette"
+
+#: src/Legacy/admin/tags.php:126
+msgid "Search Tags"
+msgstr "Chercher des étiquettes"
+
+#: src/Legacy/admin/tags.php:229
+msgid "Delete Tag"
+msgstr "Supprimer l’étiquette"
+
+#: src/Legacy/lib/tags.php:84
+msgid "No tag renamed."
+msgstr "Aucune étiquette renommée."
+
+#: src/Legacy/lib/tags.php:48
+msgid "No new/old valid tag specified!"
+msgstr "Aucune nouvelle/ancienne étiquette spécifiée !"
+
+#: src/Legacy/lib/tags.php:33
+msgid "No new tag specified!"
+msgstr "Aucune nouvelle étiquette spécifiée !"
+
+#: src/Legacy/lib/tags.php:217
+msgid "Tags number and slugs number isn't the same!"
+msgstr "Le nombre d’étiquettes ne correspond pas au nombre d’identifiants !"
+
+#: src/Legacy/lib/tags.php:187
+msgid "%1s tag(s) deleted."
+msgstr "%1s étiquette(s) supprimé(s)."
+
+#: src/Legacy/admin/thumbnails-template.php:120
+msgid "These are maximum values"
+msgstr "Ce sont les valeurs maximales"
+
+#. translators: %s: number of slugs edited
+#: src/Legacy/lib/tags.php:247
+msgid "%s slug(s) edited."
+msgstr "%s identifiant(s) modifiés."
+
+#: src/Legacy/lib/tags.php:244
+msgid "No slug edited."
+msgstr "Aucun identifiant modifié."
+
+#: src/Legacy/admin/wpmu.php:81
+msgid "Should work if the gallery is bellow the blog.dir"
+msgstr "Devrait fonctionner si la galerie est sous le blog.dir"
+
+#: src/Legacy/admin/tags.php:266
+msgid "Slug(s) to set:"
+msgstr "Identifiant(s) à définir :"
+
+#: src/Legacy/admin/tags.php:262
+msgid "Tag(s) to match:"
+msgstr "Étiquette(s) à associer :"
+
+#: src/Legacy/admin/tags.php:250
+msgid "Edit Tag Slug"
+msgstr "Modifier l’identifiant d’étiquette"
+
+#: src/Legacy/admin/showmeta.php:153
+msgid "XMP Data"
+msgstr "Données XMP"
+
+#: src/Legacy/admin/showmeta.php:125
+msgid "IPTC Data"
+msgstr "Données IPTC"
+
+#: src/Legacy/admin/wpmu.php:103
+msgid "Enable roles/capabilities"
+msgstr "Activer les rôles/capacités"
+
+#: src/Legacy/lib/tags.php:205
+msgid "No new slug(s) specified!"
+msgstr "Aucun nouvel identifiant n’a été spécifié !"
+
+#: src/Legacy/admin/roles.php:74 src/REST/Admin/RolesCapabilities.php:107
+msgid "NextGEN Attach Interface"
+msgstr "Interface NextGEN Attach"
+
+#: src/Legacy/lib/tags.php:86
+msgid "Renamed tag(s) &laquo;%1$s&raquo; to &laquo;%2$s&raquo;"
+msgstr "Étiquette(s) renommée(s) &laquo;%1$s&raquo; vers &laquo;%2$s&raquo;"
+
+#. translators: 1: image width, 2: image height
+#: src/Legacy/lib/core.php:210
+msgid "Note : Based on your server memory limit you should not upload larger images then <strong>%d x %d</strong> pixel"
+msgstr "Note : en fonction de la limite de mémoire de votre serveur vous ne devez pas téléverser des images plus larges que <strong>%d x %d</strong> pixels"
+
+#: src/Legacy/admin/wpmu.php:87
+msgid "Allow users to upload zip folders."
+msgstr "Autoriser les utilisateurs à téléverser des dossiers compressés."
+
+#: src/Legacy/admin/wpmu.php:85
+msgid "Enable zip upload option"
+msgstr "Activer l’option de téléversement de zip"
+
+#: src/Legacy/admin/wpmu.php:79
+msgid "Enable upload quota check"
+msgstr "Activer la vérification du quota de téléversement"
+
+#: src/Legacy/admin/roles.php:46 src/REST/Admin/RolesCapabilities.php:72
+msgid "Add gallery / Upload images"
+msgstr "Ajouter une galerie/Téléverser des images"
+
+#: src/Legacy/admin/roles.php:42 src/REST/Admin/RolesCapabilities.php:67
+msgid "Use TinyMCE Button / Upload tab"
+msgstr "Utiliser le bouton TinYMCE/Onglet de téléversement"
+
+#: src/Legacy/admin/roles.php:38 src/REST/Admin/RolesCapabilities.php:62
+msgid "Main NextGEN Gallery overview"
+msgstr "Vue d’ensemble de NextGEN Gallery"
+
+#: src/Legacy/admin/manage-galleries.php:740
+#: src/Legacy/admin/manage-images.php:916 src/Legacy/admin/media-upload.php:449
+msgid "Description"
+msgstr "Description"
+
+#: src/Legacy/admin/manage-galleries.php:738
+#: src/Legacy/admin/manage-images.php:913 src/Legacy/admin/manage.php:257
+msgid "ID"
+msgstr "ID"
+
+#: src/Legacy/admin/album.php:873
+msgid "Name"
+msgstr "Nom"
+
+#: src/Legacy/admin/media-upload.php:434
+msgid "Hide"
+msgstr "Masquer"
+
+#: products/photocrati_nextgen/modules/marketing/module.marketing.php:276
+#: src/Legacy/admin/album.php:763 src/Legacy/admin/manage-galleries.php:503
+#: src/Legacy/admin/manage-galleries.php:576
+#: src/Legacy/admin/manage-galleries.php:662
+#: src/Legacy/admin/manage-images.php:412
+#: src/Legacy/admin/manage-images.php:458
+#: src/Legacy/admin/manage-images.php:515
+#: src/Legacy/admin/manage-images.php:579
+msgid "OK"
+msgstr "OK"
+
+#: src/Legacy/admin/album.php:765 src/Legacy/admin/manage-galleries.php:507
+#: src/Legacy/admin/manage-galleries.php:580
+#: src/Legacy/admin/manage-galleries.php:666
+#: src/Legacy/admin/manage-images.php:415
+#: src/Legacy/admin/manage-images.php:461
+#: src/Legacy/admin/manage-images.php:518
+#: src/Legacy/admin/manage-images.php:582
+msgid "Cancel"
+msgstr "Annuler"
+
+#: src/Legacy/admin/media-upload.php:468
+msgid "Size"
+msgstr "Taille"
+
+#: src/IGW/ATPManager.php:278 src/IGW/BlockManager.php:128
+#: src/IGW/BlockManager.php:183 src/Legacy/admin/manage-galleries.php:384
+#: src/Legacy/admin/tags.php:269
+msgid "Edit"
+msgstr "Modifier"
+
+#: src/Legacy/admin/media-upload.php:433 templates/Widget/Form/Gallery.php:15
+msgid "Show"
+msgstr "Voir"
+
+#: src/Legacy/admin/manage-images.php:260
+msgid "All"
+msgstr "Tous"
+
+#: src/Legacy/admin/album.php:585
+msgid "Add"
+msgstr "Ajouter"
+
+#: src/Legacy/admin/manage-images.php:914 src/Legacy/admin/manage.php:261
+#: src/Legacy/admin/media-upload.php:472
+msgid "Thumbnail"
+msgstr "Miniature"
+
+#: src/Legacy/admin/album.php:875
+msgid "Page"
+msgstr "Page"
+
+#: src/Legacy/admin/manage.php:1644
+msgid "Go to the first page"
+msgstr "Aller à la première page"
+
+#: src/Legacy/admin/manage.php:1662
+msgid "Current page"
+msgstr "Page actuelle"
+
+#. translators: 1: current page number, 2: total pages
+#: src/Legacy/admin/manage.php:1671
+msgctxt "paging"
+msgid "%1$s of %2$s"
+msgstr "%1$s sur %2$s"
+
+#: src/Legacy/admin/manage.php:1684
+msgid "Go to the last page"
+msgstr "Aller à la dernière page"
+
+#: src/Legacy/admin/manage.php:416
+msgid "Meta"
+msgstr "Méta"
+
+#: src/Legacy/admin/manage-galleries.php:284
+#: src/Legacy/admin/manage-images.php:287
+msgid "Bulk actions"
+msgstr "Actions groupées"
+
+#: src/Legacy/admin/manage-sort.php:188
+msgid "Unsorted"
+msgstr "Non trié"
+
+#: src/Legacy/admin/manage.php:404 src/Legacy/admin/manage.php:406
+#: src/Legacy/admin/manage.php:408
+msgid "View"
+msgstr "Voir"
+
+#: src/Legacy/admin/manage.php:449 src/Legacy/admin/manage.php:450
+msgid "Recover"
+msgstr "Restaurer"
+
+#: src/Legacy/admin/manage.php:1342
+msgid "created"
+msgstr "créée"
+
+#. Plugin Name of the plugin
+#: nggallery.php src/Abilities/AbstractAbilities.php:153
+#: src/IGW/ATPManager.php:277 src/IGW/BlockManager.php:186
+#: src/Legacy/admin/admin.php:101 src/Legacy/admin/admin.php:102
+#: src/Legacy/admin/media-upload.php:13
+msgid "NextGEN Gallery"
+msgid_plural "NextGen Galleries"
+msgstr[0] "NextGEN Gallery"
+msgstr[1] ""
+
+#: src/Legacy/admin/media-upload.php:462
+msgid "Center"
+msgstr "Centrer"
+
+#: src/Legacy/admin/manage-images.php:292
+msgid "Delete images"
+msgstr "Supprimer les images"
+
+#: src/Legacy/admin/manage.php:468
+msgid "Delete image"
+msgstr "Supprimer l’image"
+
+#: src/Legacy/admin/manage.php:186
+msgid "deleted successfully"
+msgstr "supprimé avec succès"
+
+#: src/Legacy/admin/manage.php:506
+msgid "Title:"
+msgstr "Titre :"
+
+#: src/Legacy/admin/manage-sort.php:174
+msgid "Back to gallery"
+msgstr "Retour à la galerie"
+
+#: src/Legacy/admin/overview.php:33
+msgid "Welcome to NextGEN Gallery"
+msgstr "Bienvenue dans NextGEN Gallery !"
+
+#: src/Legacy/admin/media-upload.php:514
+msgid "Save all changes"
+msgstr "Enregistrer toutes les modifications"
+
+#: src/Legacy/admin/media-upload.php:495
+msgid "Insert into Post"
+msgstr "Insérer dans l’article"
+
+#: src/Legacy/admin/media-upload.php:351
+msgid "Select &#187;"
+msgstr "Sélectionner &#187;"
+
+#: src/Legacy/admin/media-upload.php:337
+msgid "No gallery"
+msgstr "Aucune galerie"
+
+#: src/Legacy/admin/manage.php:518
+msgid "Gallery path:"
+msgstr "Chemin de la galerie :"
+
+#: src/Legacy/admin/manage-sort.php:149
+msgid "Sort Gallery"
+msgstr "Trier les galeries"
+
+#: src/Legacy/admin/media-upload.php:492
+msgid "Use as featured image"
+msgstr "Utilisez comme image mise en avant"
+
+#: src/Legacy/admin/manage.php:545
+msgid "Create new page:"
+msgstr "Créer une nouvelle page :"
+
+#: src/Legacy/admin/manage.php:539
+msgid "Preview image:"
+msgstr "Aperçu de l’image :"
+
+#: src/Legacy/admin/manage.php:534
+msgid "Albums will link this gallery to the selected page"
+msgstr "Les albums lieront cette galerie à la page sélectionnée"
+
+#: src/Legacy/admin/manage.php:533
+msgid "Link to page:"
+msgstr "Lien vers la page :"
+
+#: src/Legacy/admin/manage.php:311
+msgid "Exclude ?"
+msgstr "Exclure ?"
+
+#: src/Legacy/admin/manage.php:423
+msgid "Customize thumbnail"
+msgstr "Personnaliser la miniature"
+
+#: src/Legacy/admin/manage.php:208 src/Legacy/admin/manage.php:217
+msgid "Operation successful. Please clear your browser cache."
+msgstr "Opération réussie. Veuillez vider le cache de votre navigateur."
+
+#: src/Legacy/admin/manage-sort.php:164
+msgid "Update Sort Order"
+msgstr "Mettre à jour l’ordre de tri"
+
+#: src/Legacy/admin/manage-images.php:313
+msgid "Sort gallery"
+msgstr "Trier les galeries"
+
+#: src/Legacy/admin/manage-images.php:300
+msgid "Overwrite tags"
+msgstr "Écraser les étiquettes"
+
+#: src/Legacy/admin/manage-images.php:298
+msgid "Add tags"
+msgstr "Ajouter des étiquettes"
+
+#: src/Legacy/admin/manage-images.php:283
+msgid "Images per page:"
+msgstr "Images par page :"
+
+#: src/Legacy/admin/manage-images.php:259
+msgid "200"
+msgstr "200"
+
+#: src/Legacy/admin/manage-images.php:258
+msgid "100"
+msgstr "100"
+
+#: src/Legacy/admin/manage-images.php:257
+msgid " 75"
+msgstr " 75"
+
+#: src/Legacy/admin/manage-images.php:256
+msgid " 50"
+msgstr " 50"
+
+#: src/Legacy/admin/manage-images.php:255
+msgid " 25"
+msgstr " 25"
+
+#: src/Legacy/admin/manage-galleries.php:492
+msgid "Allowed characters for file and folder names are"
+msgstr "Les caractères autorisés pour les noms de fichier et de dossier sont"
+
+#: src/Legacy/admin/manage-galleries.php:488
+msgid "Create a new , empty gallery below the folder"
+msgstr "Créer une nouvelle galerie vide sous le dossier"
+
+#: src/Legacy/admin/manage-galleries.php:481
+msgid "New Gallery"
+msgstr "Nouvelle galerie"
+
+#: src/Legacy/admin/manage-galleries.php:446
+#: src/Legacy/admin/manage-images.php:363
+msgid "No entries found"
+msgstr "Aucune entrée trouvée"
+
+#: src/Legacy/admin/manage-galleries.php:290
+#: src/Legacy/admin/manage-images.php:291 src/Legacy/admin/manage.php:676
+#: src/Legacy/admin/manage.php:884
+msgid "Recover from backup"
+msgstr "Récupérer à partir de la sauvegarde"
+
+#: src/Legacy/admin/manage-galleries.php:289
+#: src/Legacy/admin/manage-images.php:293 src/Legacy/admin/manage.php:686
+#: src/Legacy/admin/manage.php:966
+msgid "Import metadata"
+msgstr "Importer les métadonnées"
+
+#: src/Legacy/admin/manage-galleries.php:286
+#: src/Legacy/admin/manage-images.php:288 src/Legacy/admin/manage.php:681
+#: src/Legacy/admin/manage.php:887
+msgid "Set watermark"
+msgstr "Définir le filigrane"
+
+#: src/Legacy/admin/manage-galleries.php:236
+#: src/Legacy/admin/manage-galleries.php:239
+#: src/Legacy/admin/manage-images.php:126
+#: src/Legacy/admin/manage-images.php:137
+#: src/Legacy/admin/manage-images.php:141
+msgid "Search Images"
+msgstr "Chercher des images"
+
+#: src/Legacy/admin/manage-galleries.php:194
+#: src/Legacy/admin/manage-galleries.php:308
+msgid "Add new gallery"
+msgstr "Ajouter une nouvelle galerie"
+
+#: src/Legacy/admin/manage-galleries.php:133
+#: src/Legacy/admin/manage-galleries.php:288
+#: src/Legacy/admin/manage-images.php:290
+#: src/Legacy/admin/manage-images.php:794 src/Legacy/admin/manage.php:768
+#: src/Legacy/admin/manage.php:1021
+msgid "Resize images"
+msgstr "Redimensionner les images"
+
+#: src/Legacy/admin/manage-galleries.php:125
+#: src/Legacy/admin/manage-images.php:766
+msgid "No images selected"
+msgstr "Aucune image sélectionnée"
+
+#. translators: %s: number of pictures
+#: src/Legacy/admin/functions.php:665
+msgid "%s picture successfully added"
+msgid_plural "%s pictures successfully added"
+msgstr[0] "%s image bien ajoutée"
+msgstr[1] "%s images bien ajoutées"
+
+#: src/Legacy/admin/manage.php:878 src/Legacy/admin/manage.php:881
+msgid "Rotate images"
+msgstr "Faire pivoter les images"
+
+#: src/Legacy/admin/manage.php:431 src/Legacy/admin/manage.php:432
+msgid "Rotate"
+msgstr "Pivoter"
+
+#: src/Legacy/admin/manage-images.php:295
+msgid "Rotate images counter-clockwise"
+msgstr "Pivoter les images dans le sens anti-horaire"
+
+#: src/Legacy/admin/manage-images.php:294
+msgid "Rotate images clockwise"
+msgstr "Pivoter les images dans le sens horaire"
+
+#: src/Legacy/admin/manage.php:1155
+msgid "Tags changed"
+msgstr "Étiquettes modifiées"
+
+#: src/Legacy/admin/manage-images.php:917
+msgid "Tags (comma separated list)"
+msgstr "Étiquettes (liste séparée par des virgules)"
+
+#: src/Legacy/admin/manage-images.php:434
+msgid "Select the destination gallery:"
+msgstr "Sélectionnez la galerie de destination :"
+
+#: src/Legacy/admin/manage-images.php:399
+msgid "Enter the tags"
+msgstr "Saisissez les étiquettes"
+
+#: src/Legacy/admin/manage-images.php:63
+msgid "Sorry, you have no access here"
+msgstr "Désolé, vous n’avez pas d’accès ici"
+
+#: src/Legacy/admin/manage-images.php:57
+msgid "Gallery not found."
+msgstr "Galerie non trouvée."
+
+#: src/Legacy/admin/manage-galleries.php:619
+#: src/Legacy/admin/manage-images.php:537
+msgid "Width x height (in pixel)"
+msgstr "Largeur x hauteur (en pixels)"
+
+#: src/Legacy/admin/manage-galleries.php:563
+#: src/Legacy/admin/manage-images.php:501
+msgid "Width x height (in pixel). NextGEN Gallery will keep ratio size"
+msgstr "Largeur x hauteur (en pixels). NextGEN gallery conservera la taille du ratio"
+
+#: src/Legacy/admin/manage-galleries.php:542
+#: src/Legacy/admin/manage-images.php:480
+msgid "Resize Images to"
+msgstr "Redimensionner les images à"
+
+#: src/Legacy/admin/functions.php:661 src/Legacy/admin/manage-galleries.php:137
+#: src/Legacy/admin/manage-galleries.php:287
+#: src/Legacy/admin/manage-images.php:289
+#: src/Legacy/admin/manage-images.php:798 src/Legacy/admin/manage.php:796
+#: src/Legacy/admin/manage.php:1049
+msgid "Create new thumbnails"
+msgstr "Créer de nouvelles miniatures"
+
+#. translators: %s: gallery name
+#: src/Legacy/admin/functions.php:600
+msgid "Gallery <strong>%s</strong> successfully created!"
+msgid_plural "Galleries <strong>%s</strong> successfully created!"
+msgstr[0] "La galerie <strong>%s</strong> a bien été créée !"
+msgstr[1] "Les galeries <strong>%s</strong> ont bien été créées !"
+
+#: src/Legacy/admin/functions.php:592
+msgid "Database error. Could not add gallery!"
+msgstr "Erreur de base de données. Impossible d’ajouter une galerie !"
+
+#. translators: %s: directory path
+#: src/Legacy/admin/functions.php:573
+msgid "Directory <strong>%s</strong> contains no pictures"
+msgstr "Le répertoire <strong>%s</strong> ne contient pas d’images"
+
+#. translators: %s: directory path
+#: src/Legacy/admin/functions.php:564
+msgid "Directory <strong>%s</strong> doesn&#96;t exist!"
+msgstr "Le répertoire <strong>%s</strong> n’existe pas !"
+
+#: src/Legacy/admin/edit-thumbnail.php:188
+msgid "Select the area for the thumbnail from the picture on the left."
+msgstr "Sélectionnez la zone pour la miniature à partir de l’image sur la gauche."
+
+#: src/Legacy/admin/edit-thumbnail.php:173
+msgid "Error updating thumbnail"
+msgstr "Erreur de mise à jour de la miniature"
+
+#: src/Legacy/admin/edit-thumbnail.php:168
+msgid "Thumbnail updated"
+msgstr "Miniature mise à jour"
+
+#: src/Legacy/admin/edit-thumbnail.php:146
+msgid "Select with the mouse the area for the new thumbnail"
+msgstr "Sélectionnez avec la souris la zone pour la nouvelle miniature"
+
+#: src/Legacy/admin/album.php:753
+msgid "There are no pages to link to"
+msgstr "Il n’y a pas de pages à associer à"
+
+#: src/Legacy/admin/album.php:730
+msgid "Page Link to"
+msgstr "Lier la page à"
+
+#: src/Legacy/admin/album.php:717
+msgid "Select a preview image:"
+msgstr "Sélectionnez une image de prévisualisation :"
+
+#: src/Legacy/admin/album.php:711
+msgid "Album description:"
+msgstr "Description de l’album :"
+
+#: src/Legacy/admin/album.php:705
+msgid "Album name:"
+msgstr "Nom de l’album :"
+
+#: src/Legacy/admin/functions.php:500
+msgid "(Error : Couldn't not find image)"
+msgstr "(Erreur : impossible de trouver l’image)"
+
+#: src/Legacy/admin/manage-sort.php:206 src/Legacy/admin/media-upload.php:445
+msgid "Alt/Title text"
+msgstr "Texte du alt/titre"
+
+#: src/Legacy/admin/media-upload.php:455
+msgid "Alignment"
+msgstr "Alignement"
+
+#: src/Legacy/admin/manage.php:448
+msgid "Recover image from backup"
+msgstr "Restaurer l’image de la sauvegarde"
+
+#: src/Legacy/admin/manage.php:415
+msgid "Show meta data"
+msgstr "Afficher les métadonnées"
+
+#: src/Legacy/admin/manage.php:269
+msgid "Alt & Title Text / Description"
+msgstr "Texte de alt et titre/description"
+
+#: src/Util/Installer.php:485
+msgid "Sorry, NextGEN Gallery works only with a role called administrator"
+msgstr "Désolé, NextGEN Gallery fonctionne uniquement avec le rôle appelé administrateur"
+
+#: src/Legacy/admin/media-upload.php:474
+msgid "Full size"
+msgstr "Taille réelle"
+
+#: src/Legacy/admin/manage.php:1342
+msgid "New gallery page ID"
+msgstr "Nouvel ID de page de la galerie"
+
+#: src/Legacy/admin/manage-images.php:299
+#: src/Legacy/admin/manage-images.php:786
+msgid "Delete tags"
+msgstr "Supprimer les étiquettes"
+
+#: src/Legacy/admin/manage-images.php:782
+msgid "Add new tags"
+msgstr "Ajouter de nouvelles étiquettes"
+
+#: src/Legacy/admin/manage-galleries.php:648
+#: src/Legacy/admin/manage-images.php:565
+msgid "Ignore the aspect ratio, no portrait thumbnails"
+msgstr "Ignorer le ratio d’aspect, pas de miniatures de portraits"
+
+#: src/Legacy/admin/manage-galleries.php:639
+#: src/Legacy/admin/manage-images.php:556
+msgid "Set fix dimension"
+msgstr "Définir une taille fixe"
+
+#: src/Legacy/admin/functions.php:491
+msgid "(Error : Couldn't not update meta data)"
+msgstr "(Erreur : impossible de mettre à jour les métadonnées)"
+
+#: src/Legacy/admin/functions.php:483
+msgid "(Error : Couldn't not update data base)"
+msgstr "(Erreur : impossible de mettre à jour la base de données)"
+
+#: src/Legacy/admin/functions.php:257
+msgid "Error while rotating image."
+msgstr "Erreur lors de la rotation de l’image."
+
+#: src/Legacy/admin/functions.php:171
+msgid "Error while resizing image."
+msgstr "Erreur lors du redimensionnement de l’image."
+
+#: src/Legacy/admin/functions.php:120
+msgid "Error while creating thumbnail."
+msgstr "Erreur lors de la création de la miniature."
+
+#: src/Legacy/admin/functions.php:667
+msgid "Edit gallery"
+msgstr "Modifier la galerie"
+
+#: src/Legacy/admin/album.php:552
+msgid "No album selected"
+msgstr "Aucun album sélectionné"
+
+#: src/Legacy/admin/album.php:550 src/Legacy/admin/album.php:660
+msgid "Select album"
+msgstr "Sélectionner un album"
+
+#: src/Legacy/admin/album.php:288
+msgid "Album deleted"
+msgstr "Album supprimé"
+
+#: src/Legacy/admin/album.php:268 src/Legacy/admin/album.php:323
+msgid "Updated Successfully"
+msgstr "Mise à jour réussie"
+
+#: src/Legacy/admin/manage-galleries.php:296
+#: src/Legacy/admin/manage-images.php:306
+msgid "Apply"
+msgstr "Appliquer"
+
+#: src/Legacy/admin/album.php:622
+msgid "No album selected!"
+msgstr "Aucun album sélectionné !"
+
+#: src/Legacy/admin/album.php:596
+msgid "Show / hide used galleries"
+msgstr "Montrer/masquer les galeries utilisées"
+
+#: src/Legacy/admin/album.php:583
+msgid "Add new album"
+msgstr "Ajouter un nouvel album"
+
+#: src/Legacy/admin/manage.php:512
+msgid "Description:"
+msgstr "Description :"
+
+#: src/Legacy/admin/manage.php:424
+msgid "Edit thumb"
+msgstr "Modifier la miniature"
+
+#: src/Legacy/admin/manage-sort.php:74
+msgid "Sort order changed"
+msgstr "Ordre de tri modifié"
+
+#: src/Legacy/admin/manage-sort.php:182
+msgid "Presort"
+msgstr "Trier"
+
+#: src/Legacy/admin/manage-images.php:916
+msgid "Alt &amp; Title Text"
+msgstr "Alt &amp; texte du titre"
+
+#: src/Legacy/admin/manage-images.php:222
+msgid "Scan Folder for new images"
+msgstr "Analyser le dossier pour les nouvelles images"
+
+#. translators: %s: number of images
+#: src/Legacy/admin/manage-images.php:806
+msgid ""
+"You are about to start the bulk edit for %s images \n"
+" \n"
+" 'Cancel' to stop, 'OK' to proceed."
+msgstr ""
+"Vous êtes sur le point de démarrer une modification groupée pour %s images \n"
+" \n"
+" « Annuler » pour arrêter, « OK » pour continuer."
+
+#: src/Legacy/admin/manage-images.php:790
+msgid "Overwrite"
+msgstr "Écraser"
+
+#. translators: %s: number of galleries
+#: src/Legacy/admin/manage-galleries.php:145
+msgid ""
+"You are about to start the bulk edit for %s galleries \n"
+" \n"
+" 'Cancel' to stop, 'OK' to proceed."
+msgstr ""
+"Vous êtes sur le point de lancer la modification groupée pour les galeries %s\n"
+" \n"
+"\n"
+"« Annuler » pour arrêter, « OK » pour continuer."
+
+#: src/Legacy/admin/album.php:611
+msgid "Album ID"
+msgstr "ID de l’album"
+
+#: src/Legacy/admin/album.php:634
+msgid "Select gallery"
+msgstr "Sélectionner une galerie"
+
+#: src/Legacy/admin/album.php:600
+msgid "After you create and select an album, you can drag and drop a gallery or another album into your new album below."
+msgstr "Après avoir créer et sélectionner un album, vous pouvez glisser et déposer une galerie ou un autre album dans le nouvel album ci-dessous"
+
+#: src/Legacy/admin/album.php:598
+msgid "Minimize the widget content"
+msgstr "Minimiser le contenu du widget"
+
+#: src/Legacy/admin/album.php:597
+msgid "Maximize the widget content"
+msgstr "Maximiser le contenu du widget"
+
+#: src/Legacy/admin/admin.php:286
+msgid "A failure occurred"
+msgstr "Un échec est survenu"
+
+#: src/Legacy/admin/manage.php:714
+msgid "Gallery deleted successfully "
+msgstr "La galerie a bien été supprimée "
+
+#: src/Legacy/admin/media-upload.php:439
+msgid "Image ID:"
+msgstr "ID de l’image :"
+
+#: src/Legacy/admin/media-upload.php:476
+msgid "Singlepic"
+msgstr "Photo unique"
+
+#: src/Legacy/admin/album.php:507 src/Legacy/admin/album.php:571
+#: src/Legacy/admin/roles.php:62 src/REST/Admin/RolesCapabilities.php:92
+msgid "Edit Album"
+msgstr "Modifier un album "
+
+#: src/Legacy/admin/album.php:221 src/Legacy/admin/album.php:275
+#: src/Legacy/admin/album.php:297 src/Legacy/admin/edit-thumbnail.php:18
+#: src/Legacy/admin/edit-thumbnail.php:23 src/Legacy/admin/manage.php:725
+#: src/Legacy/admin/rotate.php:16 src/Legacy/admin/rotate.php:21
+#: src/Legacy/admin/showmeta.php:13 src/Legacy/admin/showmeta.php:18
+msgid "Cheatin&#8217; uh?"
+msgstr "Alors on triche ?"
+
+#: src/Legacy/admin/manage-images.php:206
+msgid "Click to toggle"
+msgstr "Cliquez pour déployer"
+
+#: src/Legacy/admin/manage-galleries.php:742
+msgid "Page ID"
+msgstr "ID de la page"
+
+#: src/Legacy/admin/manage-images.php:160
+#: src/Legacy/admin/manage-images.php:191
+#: src/Legacy/admin/manage-images.php:228
+#: src/Legacy/admin/manage-images.php:319
+#: src/Legacy/admin/manage-images.php:374
+#: templates/AttachToPost/display_tab.php:28
+msgid "Save Changes"
+msgstr "Enregistrer les modifications"
+
+#. translators: %s: search query
+#: src/Legacy/admin/manage-images.php:115
+msgid "Search results for &#8220;%s&#8221;"
+msgstr "Résultats de la recherche pour &#8220;%s&#8221;"
+
+#: src/Legacy/admin/manage-images.php:774
+msgid "Copy image to..."
+msgstr "Copier l’image vers..."
+
+#: src/Legacy/admin/manage-images.php:296
+msgid "Copy to..."
+msgstr "Copier vers..."
+
+#: src/Legacy/admin/manage-images.php:778
+msgid "Move image to..."
+msgstr "Déplacer l’image vers..."
+
+#: src/Legacy/admin/manage-images.php:297
+msgid "Move to..."
+msgstr "Déplacer vers..."
+
+#: src/IGW/ATPManager.php:279 src/IGW/BlockManager.php:129
+#: src/IGW/BlockManager.php:184 src/Legacy/admin/album.php:578
+#: src/Legacy/admin/manage-galleries.php:285 src/Legacy/admin/manage.php:469
+#: src/Legacy/admin/manage.php:470 src/Legacy/admin/tags.php:244
+msgid "Delete"
+msgstr "Supprimer"
+
+#: src/Legacy/admin/album.php:566 src/Legacy/admin/edit-thumbnail.php:205
+#: src/Legacy/admin/rotate.php:120 src/Legacy/admin/wpmu.php:109
+msgid "Update"
+msgstr "Mise à jour"
+
+#: src/Legacy/admin/manage.php:1652
+msgid "Go to the previous page"
+msgstr "Aller à la page précédente"
+
+#: src/Legacy/admin/manage.php:1676
+msgid "Go to the next page"
+msgstr "Aller à la page suivante"
+
+#: src/DataStorage/MetaData.php:593 src/Legacy/lib/meta.php:563
+msgid "Format"
+msgstr "Format"
+
+#: products/photocrati_nextgen/modules/nextgen_other_options/package.module.nextgen_other_options.php:143
+msgid "Categories"
+msgstr "Catégories"
+
+#: src/DataStorage/MetaData.php:608 src/Legacy/admin/album.php:874
+#: src/Legacy/lib/meta.php:579 templates/Widget/Form/Gallery.php:4
+#: templates/Widget/Form/MediaRSS.php:3 templates/Widget/Form/Slideshow.php:3
+msgid "Title"
+msgstr "Titre"
+
+#: src/DataStorage/MetaData.php:578 src/Legacy/admin/manage-galleries.php:741
+#: src/Legacy/admin/manage.php:524 src/Legacy/lib/meta.php:548
+msgid "Author"
+msgstr "Auteur"
+
+#: src/DataStorage/MetaData.php:606 src/Legacy/lib/meta.php:577
+msgid "Subject"
+msgstr "Sujet"
+
+#: products/photocrati_nextgen/modules/displaytype_admin/package.module.displaytype_admin.php:338
+#: products/photocrati_nextgen/modules/displaytype_admin/templates/nextgen_basic_singlepic_settings_dimensions.php:13
+#: products/photocrati_nextgen/modules/displaytype_admin/templates/nextgen_basic_slideshow_settings_gallery_dimensions.php:15
+#: templates/Widget/Form/Slideshow.php:77
+msgid "Width"
+msgstr "Largeur"
+
+#: products/photocrati_nextgen/modules/displaytype_admin/package.module.displaytype_admin.php:338
+#: products/photocrati_nextgen/modules/displaytype_admin/templates/nextgen_basic_singlepic_settings_dimensions.php:20
+#: products/photocrati_nextgen/modules/displaytype_admin/templates/nextgen_basic_slideshow_settings_gallery_dimensions.php:23
+#: templates/Widget/Form/Slideshow.php:65
+msgid "Height"
+msgstr "Hauteur"
+
+#: src/DataStorage/MetaData.php:580 src/Legacy/lib/meta.php:550
+msgid "Caption"
+msgstr "Légende"
+
+#: products/photocrati_nextgen/modules/legacy_compat/package.module.legacy_compat.php:1548
+#: products/photocrati_nextgen/modules/nextgen_other_options/package.module.nextgen_other_options.php:143
+#: src/Admin/App.php:75 src/DataStorage/MetaData.php:607
+#: src/DisplayedGallery/SourceManager.php:83 src/Legacy/admin/manage.php:273
+#: src/Legacy/lib/meta.php:578
+msgid "Tags"
+msgstr "Étiquettes"
+
+#: src/Legacy/admin/manage.php:186 src/Legacy/view/imagebrowser-caption.php:56
+#: src/Legacy/view/imagebrowser-exif.php:39 src/Legacy/view/imagebrowser.php:56
+#: templates/ImageBrowser/nextgen_basic_imagebrowser.php:95
+msgid "Picture"
+msgstr "Image"
+
+#: products/photocrati_nextgen/modules/displaytype_admin/package.module.displaytype_admin.php:342
+msgid "Link"
+msgstr "Lien"
+
+#: src/DataStorage/MetaData.php:582 src/Legacy/lib/meta.php:552
+msgid "City"
+msgstr "Ville"
+
+#: products/photocrati_nextgen/modules/nextgen_other_options/package.module.nextgen_other_options.php:376
+msgid "Miscellaneous"
+msgstr "Divers"
+
+#: src/Legacy/view/imagebrowser-caption.php:46
+#: src/Legacy/view/imagebrowser-exif.php:34 src/Legacy/view/imagebrowser.php:46
+#: templates/ImageBrowser/nextgen_basic_imagebrowser.php:81
+msgid "Back"
+msgstr "Retour"
+
+#: src/DataStorage/MetaData.php:585 src/Legacy/lib/meta.php:555
+msgid "Country"
+msgstr "Pays"
+
+#: src/DataStorage/MetaData.php:581 src/Legacy/lib/meta.php:551
+msgid "Category"
+msgstr "Catégorie"
+
+#: products/photocrati_nextgen/modules/displaytype_admin/package.module.displaytype_admin.php:346
+msgid "Link target"
+msgstr "Cible du lien"
+
+#: src/DataStorage/MetaData.php:597 src/Legacy/lib/meta.php:567
+msgid "Keywords"
+msgstr "Mots-clés"
+
+#: src/Legacy/admin/admin.php:115 src/Legacy/admin/admin.php:167
+msgid "Overview"
+msgstr "Vue d’ensemble"
+
+#: src/DataStorage/MetaData.php:602 src/Legacy/lib/meta.php:573
+#: src/Legacy/view/imagebrowser-exif.php:73
+msgid "Shutter speed"
+msgstr "Vitesse du volet"
+
+#: products/photocrati_nextgen/modules/nextgen_other_options/package.module.nextgen_other_options.php:401
+msgid "Clear image cache"
+msgstr "Vider le cache des images"
+
+#: products/photocrati_nextgen/modules/displaytype_admin/package.module.displaytype_admin.php:520
+msgid "Display type"
+msgstr "Type d’affichage"
+
+#: products/photocrati_nextgen/modules/nextgen_other_options/package.module.nextgen_other_options.php:815
+msgid "Text:"
+msgstr "Texte :"
+
+#: products/photocrati_nextgen/modules/nextgen_other_options/package.module.nextgen_other_options.php:170
+msgid "Delete Image Files?"
+msgstr "Supprimer les fichiers images ?"
+
+#: products/photocrati_nextgen/modules/nextgen_other_options/package.module.nextgen_other_options.php:39
+msgid "Stylesheet URL"
+msgstr "URL de la feuille de style"
+
+#: products/photocrati_nextgen/modules/nextgen_other_options/package.module.nextgen_other_options.php:170
+msgid "Heading for related images"
+msgstr "Titre pour les images en relation"
+
+#: src/DataStorage/MetaData.php:603 src/Legacy/lib/meta.php:574
+msgid "Source"
+msgstr "Source"
+
+#: products/photocrati_nextgen/modules/nextgen_other_options/package.module.nextgen_other_options.php:29
+msgid "Code"
+msgstr "Code"
+
+#: src/Legacy/admin/admin.php:137
+msgid "Network settings"
+msgstr "Réglages du réseau"
+
+#: src/XMLRPC/Controller.php:495
+msgid "Sorry, you must be able to manage galleries"
+msgstr "Désolé, vous devez être en mesure de gérer les galeries"
+
+#: src/Legacy/admin/admin.php:285
+msgid "Unexpected Error"
+msgstr "Erreur inattendue"
+
+#: products/photocrati_nextgen/modules/nextgen_other_options/package.module.nextgen_other_options.php:815
+msgid "Opacity:"
+msgstr "Opacité :"
+
+#: products/photocrati_nextgen/modules/nextgen_other_options/package.module.nextgen_other_options.php:815
+msgid "Font Color:"
+msgstr "Couleur de police :"
+
+#: products/photocrati_nextgen/modules/nextgen_other_options/package.module.nextgen_other_options.php:815
+msgid "Font Size:"
+msgstr "Taille de police :"
+
+#: products/photocrati_nextgen/modules/nextgen_other_options/package.module.nextgen_other_options.php:815
+msgid "Font Family:"
+msgstr "Famille de police :"
+
+#: products/photocrati_nextgen/modules/nextgen_other_options/package.module.nextgen_other_options.php:729
+msgid "Watermarks"
+msgstr "Filigranes"
+
+#: products/photocrati_nextgen/modules/nextgen_other_options/package.module.nextgen_other_options.php:635
+msgid "List of default sizes used for thumbnails and images"
+msgstr "Liste de tailles par défaut utilisées pour les miniatures et les images"
+
+#: products/photocrati_nextgen/modules/nextgen_other_options/package.module.nextgen_other_options.php:635
+msgid "Size List"
+msgstr "Liste de tailles"
+
+#: products/photocrati_nextgen/modules/nextgen_other_options/package.module.nextgen_other_options.php:635
+msgid "Adjust Thumbnail Quality?"
+msgstr "Ajuster la qualité des miniatures ?"
+
+#: products/photocrati_nextgen/modules/nextgen_other_options/package.module.nextgen_other_options.php:635
+msgid "Ignore the aspect ratio, no portrait thumbnails?"
+msgstr "Ignorer le ratio d’aspect, pas de miniatures en portrait ?"
+
+#: products/photocrati_nextgen/modules/nextgen_other_options/package.module.nextgen_other_options.php:587
+msgid "Roles & Capabilities"
+msgstr "Rôles&Capacités"
+
+#: products/photocrati_nextgen/modules/nextgen_other_options/package.module.nextgen_other_options.php:540
+msgid ""
+"Reset all options to default settings?\n"
+"\n"
+"Choose [Cancel] to Stop, [OK] to proceed."
+msgstr ""
+"Réinitialiser toutes les options aux réglages par défaut ?\n"
+" \n"
+" Choisir « Annuler » pour arrêter, « OK » pour continuer."
+
+#: products/photocrati_nextgen/modules/nextgen_other_options/package.module.nextgen_other_options.php:844
+msgid "Position:"
+msgstr "Position :"
+
+#: products/photocrati_nextgen/modules/nextgen_other_options/package.module.nextgen_other_options.php:127
+#: src/DataStorage/MetaData.php:589 src/Legacy/admin/manage-sort.php:212
+#: src/Legacy/lib/meta.php:559
+msgid "Date/Time"
+msgstr "Date/Heure"
+
+#: products/photocrati_nextgen/modules/nextgen_other_options/package.module.nextgen_other_options.php:136
+#: src/Legacy/admin/manage-sort.php:224
+msgid "Descending"
+msgstr "Descendant"
+
+#: products/photocrati_nextgen/modules/nextgen_other_options/package.module.nextgen_other_options.php:136
+#: src/Legacy/admin/manage-sort.php:218
+msgid "Ascending"
+msgstr "Ascendant"
+
+#: products/photocrati_nextgen/modules/nextgen_other_options/package.module.nextgen_other_options.php:127
+msgid "Alt/Title Text"
+msgstr "Texte Alt/Title"
+
+#: products/photocrati_nextgen/modules/nextgen_other_options/package.module.nextgen_other_options.php:127
+#: src/Legacy/admin/manage-images.php:915 src/Legacy/admin/manage-sort.php:200
+#: src/Legacy/admin/manage.php:265
+msgid "Filename"
+msgstr "Nom du fichier"
+
+#: src/Legacy/admin/admin.php:284
+msgid "You do not have the correct permission"
+msgstr "Vous n’avez pas les droits nécessaires"
+
+#: products/photocrati_nextgen/modules/nextgen_other_options/templates/lightbox_library_tab.php:46
+msgid "Try to apply to all images"
+msgstr "Essayer d’appliquer à toutes les images"
+
+#: products/photocrati_nextgen/modules/nextgen_other_options/templates/lightbox_library_tab.php:44
+msgid "Only apply to NextGEN images"
+msgstr "Seulement appliquer aux images de NextGEN"
+
+#: products/photocrati_nextgen/modules/nextgen_other_options/templates/lightbox_library_tab.php:45
+msgid "Only apply to NextGEN and WordPress images"
+msgstr "Seulement appliquer aux images de NextGEN et de WordPress"
+
+#: products/photocrati_nextgen/modules/nextgen_other_options/package.module.nextgen_other_options.php:844
+msgid "Refresh preview image"
+msgstr "Actualiser l’aperçu d'’image"
+
+#: products/photocrati_nextgen/modules/nextgen_other_options/package.module.nextgen_other_options.php:844
+msgid "Preview of saved settings:"
+msgstr "Aperçu des réglages sauvegardés :"
+
+#: products/photocrati_nextgen/modules/nextgen_other_options/package.module.nextgen_other_options.php:844
+msgid "Offset:"
+msgstr "Décalage :"
+
+#: products/photocrati_nextgen/modules/nextgen_other_options/package.module.nextgen_other_options.php:844
+msgid "How will you generate a watermark?"
+msgstr "Comment voulez-vous générer le filigrane ?"
+
+#: products/photocrati_nextgen/modules/nextgen_other_options/package.module.nextgen_other_options.php:844
+msgid "Please note: You can only activate the watermark under Manage Gallery. This action cannot be undone."
+msgstr "Veuillez noter : vous pouvez seulement activer le filigrane sous Gérer la galerie. Cette action ne peut être annulée."
+
+#: products/photocrati_nextgen/modules/nextgen_other_options/templates/lightbox_library_tab.php:40
+msgid "What must the lightbox be applied to?"
+msgstr "A quoi doit s’appliquer la lightbox ?"
+
+#: src/Settings/Installer.php:80
+msgid "Related Images"
+msgstr "Images liées"
+
+#: products/photocrati_nextgen/modules/nextgen_other_options/templates/lightbox_library_tab.php:47
+msgid "Try to apply to all images that link to image files"
+msgstr "Essayez d’appliquer à toutes les images liées aux fichiers d’images"
+
+#: products/photocrati_nextgen/modules/nextgen_other_options/package.module.nextgen_other_options.php:804
+msgid "Image URL:"
+msgstr "URL de l’image :"
+
+#: products/photocrati_nextgen/modules/nextgen_other_options/package.module.nextgen_other_options.php:802
+msgid "An absolute or relative (to the site document root) file system path or an HTTP url"
+msgstr "Un chemin de système de fichiers absolu ou relatif (à la racine du site)  ou une url HTTP"
+
+#: products/photocrati_nextgen/modules/nextgen_other_options/package.module.nextgen_other_options.php:800
+msgid "An absolute or relative (to the site document root) file system path"
+msgstr "Un chemin de système de fichiers absolu ou relatif (à la racine du site)"
+
+#: products/photocrati_nextgen/modules/nextgen_other_options/package.module.nextgen_other_options.php:774
+msgid "Using Text"
+msgstr "Utilisation du texte"
+
+#: products/photocrati_nextgen/modules/nextgen_other_options/package.module.nextgen_other_options.php:774
+msgid "Using an Image"
+msgstr "Utilisation d’une image"
+
+#: products/photocrati_nextgen/modules/nextgen_other_options/package.module.nextgen_other_options.php:635
+msgid "When generating thumbnails, what image quality do you desire?"
+msgstr "Lors de la génération des miniatures, quelle qualité d’image souhaitez-vous ?"
+
+#: products/photocrati_nextgen/modules/nextgen_other_options/package.module.nextgen_other_options.php:635
+msgid "Set fix dimension?"
+msgstr "Définir une dimension fixe ?"
+
+#: products/photocrati_nextgen/modules/nextgen_other_options/package.module.nextgen_other_options.php:635
+msgid "When generating thumbnails, what image dimensions do you desire?"
+msgstr "Lors de la génération des miniatures, quelles dimensions d’image souhaitez-vous ?"
+
+#: products/photocrati_nextgen/modules/nextgen_other_options/package.module.nextgen_other_options.php:635
+msgid "Default thumbnail dimensions:"
+msgstr "Dimensions de miniature par défaut :"
+
+#: products/photocrati_nextgen/modules/nextgen_other_options/package.module.nextgen_other_options.php:614
+msgid "Thumbnail Options"
+msgstr "Options de miniature"
+
+#: products/photocrati_nextgen/modules/nextgen_other_options/package.module.nextgen_other_options.php:844
+msgid "(Hide Customization Options)"
+msgstr "(Masquer les options de personnalisation)"
+
+#: products/photocrati_nextgen/modules/nextgen_other_options/package.module.nextgen_other_options.php:844
+msgid "(Show Customization Options)"
+msgstr "(Afficher les options de personnalisation)"
+
+#: products/photocrati_nextgen/modules/nextgen_other_options/package.module.nextgen_other_options.php:540
+msgid "Reset settings"
+msgstr "Réinitialiser les réglages"
+
+#: products/photocrati_nextgen/modules/nextgen_other_options/package.module.nextgen_other_options.php:540
+msgid "Replace all existing options and gallery options with their default settings"
+msgstr "Remplacer toutes les options existantes et les options de la galerie par leur réglages par défaut"
+
+#: products/photocrati_nextgen/modules/nextgen_other_options/package.module.nextgen_other_options.php:401
+msgid "Note: This limit will not apply to slideshow widgets or random galleries if/when those galleries specify their own image limits"
+msgstr "Note : cette limite ne s’applique pas aux widgets de diaporama ou au galeries aléatoires si/quand ces galeries spécifient leurs propres limites d’image"
+
+#: products/photocrati_nextgen/modules/nextgen_other_options/package.module.nextgen_other_options.php:401
+msgid "This is the maximum limit of images that NextGEN will restrict itself to querying"
+msgstr "Ceci est la limite maximum d’images que NextGEN se limitera à interroger"
+
+#: products/photocrati_nextgen/modules/nextgen_other_options/package.module.nextgen_other_options.php:401
+msgid "Maximum image count"
+msgstr "Nombre maximum d’images"
+
+#: products/photocrati_nextgen/modules/nextgen_other_options/package.module.nextgen_other_options.php:401
+msgid ""
+"Completely clear the NextGEN cache of all image modifications?\n"
+"\n"
+"Choose [Cancel] to Stop, [OK] to proceed."
+msgstr ""
+"Vider complètement le cache de NextGEN de toutes les modifications d’image ?\n"
+"\n"
+" \n"
+" Choisir [Annuler] pour arrêter, [OK] pour continuer.."
+
+#: products/photocrati_nextgen/modules/nextgen_other_options/package.module.nextgen_other_options.php:401
+msgid "NextGEN hides its gallery displays in feeds other than MediaRSS. This enables image galleries in feeds."
+msgstr "NextGEN masque ses affichages de galeries dans les flux autres que MediaRSS. Ceci active les galeries d’images dans les flux."
+
+#: products/photocrati_nextgen/modules/nextgen_other_options/package.module.nextgen_other_options.php:401
+msgid "Display galleries in feeds"
+msgstr "Affiche les galeries dans les flux"
+
+#: products/photocrati_nextgen/modules/nextgen_other_options/package.module.nextgen_other_options.php:308
+msgid "Lightbox Effects"
+msgstr "Effets de lightbox"
+
+#: products/photocrati_nextgen/modules/nextgen_other_options/package.module.nextgen_other_options.php:170
+msgid "Backup the original images?"
+msgstr "Sauvegarder les images originales ?"
+
+#: products/photocrati_nextgen/modules/nextgen_other_options/package.module.nextgen_other_options.php:170
+msgid "Quality:"
+msgstr "Qualité :"
+
+#: products/photocrati_nextgen/modules/nextgen_other_options/package.module.nextgen_other_options.php:170
+msgid "Height:"
+msgstr "Hauteur :"
+
+#: products/photocrati_nextgen/modules/nextgen_other_options/package.module.nextgen_other_options.php:170
+msgid "Width:"
+msgstr "Largeur :"
+
+#: products/photocrati_nextgen/modules/nextgen_other_options/package.module.nextgen_other_options.php:170
+msgid "After images are uploaded, they will be resized to the above dimensions and quality"
+msgstr "Après leur téléversement, les images seront redimensionnées avec la taille et la qualité ci-dessus"
+
+#: products/photocrati_nextgen/modules/nextgen_other_options/package.module.nextgen_other_options.php:170
+msgid "What should images be resized to?"
+msgstr "Comment les images doivent-elles être redimensionnées ?"
+
+#: products/photocrati_nextgen/modules/nextgen_other_options/package.module.nextgen_other_options.php:170
+msgid "It is recommended that your images be resized to be web friendly"
+msgstr "Il est recommandé que les images soient redimensionnées pour être compatibles"
+
+#: products/photocrati_nextgen/modules/nextgen_other_options/package.module.nextgen_other_options.php:170
+msgid "Automatically resize images after upload"
+msgstr "Redimensionner automatiquement les images après leur téléversement"
+
+#: products/photocrati_nextgen/modules/nextgen_other_options/package.module.nextgen_other_options.php:170
+msgid "Sort in what direction?"
+msgstr "Trier dans quelle direction ?"
+
+#: products/photocrati_nextgen/modules/nextgen_other_options/package.module.nextgen_other_options.php:170
+msgid "What's the default sorting method?"
+msgstr "Quelle est la méthode de tri par défaut ?"
+
+#: products/photocrati_nextgen/modules/nextgen_other_options/package.module.nextgen_other_options.php:170
+msgid "Maximum # of related images to display"
+msgstr "Maximum # d’images liées à afficher"
+
+#: products/photocrati_nextgen/modules/nextgen_other_options/package.module.nextgen_other_options.php:170
+msgid "How should related images be matched?"
+msgstr "Comment les images liées doivent-elles correspondre ?"
+
+#: products/photocrati_nextgen/modules/nextgen_other_options/package.module.nextgen_other_options.php:170
+msgid "(Hide Customization Settings)"
+msgstr "(Masquer les réglages de personnalisation)"
+
+#: products/photocrati_nextgen/modules/nextgen_other_options/package.module.nextgen_other_options.php:170
+msgid "(Show Customization Settings)"
+msgstr "(Afficher les réglages de personnalisation)"
+
+#: products/photocrati_nextgen/modules/nextgen_other_options/package.module.nextgen_other_options.php:170
+msgid "When enabled, related images will be appended to each post by matching the posts tags/categories to image tags"
+msgstr "Si autorisé, les images liées seront ajoutées à chaque article dont la catégorie ou l’étiquette correspond aux étiquettes de l’image"
+
+#: products/photocrati_nextgen/modules/nextgen_other_options/package.module.nextgen_other_options.php:170
+msgid "Show Related Images on Posts?"
+msgstr "Afficher les images liées sur les articles ?"
+
+#: products/photocrati_nextgen/modules/nextgen_other_options/package.module.nextgen_other_options.php:170
+msgid "When enabled, image files will be removed after a Gallery has been deleted"
+msgstr "Si activée, les fichiers d’images seront supprimés après la suppression de la galerie"
+
+#: products/photocrati_nextgen/modules/nextgen_other_options/package.module.nextgen_other_options.php:170
+msgid "Where would you like galleries stored?"
+msgstr "Où souhaitez-vous stocker les galeries ?"
+
+#: products/photocrati_nextgen/modules/nextgen_other_options/package.module.nextgen_other_options.php:170
+msgid "Gallery path does not exist and could not be created"
+msgstr "Le chemin de la galerie n’existe pas et ne peut pas être créé"
+
+#: products/photocrati_nextgen/modules/nextgen_other_options/package.module.nextgen_other_options.php:127
+#: src/Legacy/admin/manage-sort.php:194 src/REST/Admin/Block.php:36
+msgid "Image ID"
+msgstr "ID de l’image"
+
+#: products/photocrati_nextgen/modules/nextgen_other_options/package.module.nextgen_other_options.php:104
+msgid "Image Options"
+msgstr "Options de l’image"
+
+#: products/photocrati_nextgen/modules/nextgen_other_options/package.module.nextgen_other_options.php:49
+msgid "Javascript URL"
+msgstr "URL de JavaScript"
+
+#: products/photocrati_nextgen/modules/nextgen_other_options/module.nextgen_other_options.php:89
+#: products/photocrati_nextgen/modules/nextgen_other_options/package.module.nextgen_other_options.php:464
+msgid "Other Options"
+msgstr "Autres options"
+
+#: products/photocrati_nextgen/modules/legacy_compat/package.module.legacy_compat.php:1562
+#: src/DisplayedGallery/SourceManager.php:99
+msgid "Recent Images"
+msgstr "Images récentes"
+
+#: products/photocrati_nextgen/modules/legacy_compat/package.module.legacy_compat.php:1555
+#: src/DisplayedGallery/SourceManager.php:91
+msgid "Random Images"
+msgstr "Images aléatoires"
+
+#: src/DisplayedGallery/Renderer.php:268 src/DisplayedGallery/Renderer.php:270
+msgid "We cannot display this gallery"
+msgstr "Nous ne pouvons pas afficher cette galerie"
+
+#: products/photocrati_nextgen/modules/legacy_compat/package.module.legacy_compat.php:1313
+#: src/DataTypes/DisplayedGallery.php:1274
+msgid "Source not compatible with selected display type"
+msgstr "La source n‘’est pas compatible avec le type d’affichage sélectionné"
+
+#: products/photocrati_nextgen/modules/displaytype_admin/package.module.displaytype_admin.php:69
+#: src/Display/DisplayManager.php:599 src/Legacy/admin/manage-images.php:209
+msgid "Gallery Settings"
+msgstr "Réglages de galerie"
+
+#. translators: 1: number of pictures, 2: gallery link
+#: src/Legacy/admin/manage.php:1106
+msgid "Moved %1$s picture(s) to gallery: %2$s ."
+msgstr "%1$s images copiées vers la galerie %2$s."
+
+#: src/DataStorage/MetaData.php:595 src/Legacy/lib/meta.php:565
+msgid "Image Height"
+msgstr "Hauteur d’image"
+
+#: src/DataStorage/MetaData.php:610 src/Legacy/lib/meta.php:581
+msgid "Image Width"
+msgstr "Largeur d’image"
+
+#: src/DataStorage/MetaData.php:591 src/Legacy/lib/meta.php:561
+msgid "Flash"
+msgstr "Flash"
+
+#: src/DataStorage/MetaData.php:584 src/Legacy/lib/meta.php:554
+msgid "Copyright Notice"
+msgstr "Copyright"
+
+#: src/DataStorage/MetaData.php:609 src/Legacy/lib/meta.php:580
+msgid "Program tool"
+msgstr "Outil"
+
+#: src/DataStorage/MetaData.php:604 src/Legacy/lib/meta.php:575
+msgid "Province/State"
+msgstr "Province/État"
+
+#: src/DataStorage/MetaData.php:588 src/Legacy/lib/meta.php:558
+msgid "Time Created"
+msgstr "Heure de création"
+
+#: src/DataStorage/MetaData.php:587 src/Legacy/lib/meta.php:557
+msgid "Date Created"
+msgstr "Date de création"
+
+#: src/DataStorage/MetaData.php:605 src/Legacy/lib/meta.php:576
+msgid "Edit Status"
+msgstr "Modifier le statut"
+
+#: src/DataStorage/MetaData.php:600 src/Legacy/lib/meta.php:570
+msgid "Make"
+msgstr "Faire"
+
+#: src/DataStorage/MetaData.php:596 src/Legacy/lib/meta.php:566
+msgid "ISO"
+msgstr "ISO"
+
+#: src/DataStorage/MetaData.php:592 src/Legacy/lib/meta.php:562
+msgid "Focal length"
+msgstr "Distance focale"
+
+#: src/DataStorage/MetaData.php:579 src/Legacy/lib/meta.php:549
+msgid "Camera"
+msgstr "Appareil photo"
+
+#: src/DataStorage/MetaData.php:590 src/Legacy/lib/meta.php:560
+msgid "Credit"
+msgstr "Crédit"
+
+#: src/DataStorage/MetaData.php:577 src/Legacy/lib/meta.php:547
+#: src/Legacy/view/imagebrowser-exif.php:55
+msgid "Aperture"
+msgstr "Ouverture"
+
+#: products/photocrati_nextgen/modules/legacy_compat/package.module.legacy_compat.php:2461
+#: src/DataStorage/Manager.php:1384
+msgid "Could not calculate resized image dimensions"
+msgstr "Impossible de calculer la taille de l’image redimensionnée"
+
+#: products/photocrati_nextgen/modules/legacy_compat/package.module.legacy_compat.php:3840
+#: src/DataStorage/Manager.php:5686
+msgid "Sorry, you have used your space allocation. Please delete some files to upload more files."
+msgstr "Désolé, vous avez utilisé l’espace qui vous est alloué. Veuillez supprimer quelques fichiers pour téléverser plus de fichiers."
+
+#: products/photocrati_nextgen/modules/displaytype_admin/package.module.displaytype_admin.php:596
+msgid "No template selected"
+msgstr "Aucun modèle sélectionné"
+
+#: products/photocrati_nextgen/modules/displaytype_admin/package.module.displaytype_admin.php:569
+msgid "Use a legacy template when rendering (not recommended)."
+msgstr "Utiliser un modèle hérité lors du rendu (non recommandé)."
+
+#: products/photocrati_nextgen/modules/displaytype_admin/package.module.displaytype_admin.php:520
+msgid "The display type that the tagcloud will point its results to"
+msgstr "Le type d’affichage vers lequel le nuage d’étiquettes pointera ses résultats"
+
+#: products/photocrati_nextgen/modules/displaytype_admin/package.module.displaytype_admin.php:498
+msgid "Maximum number of tags"
+msgstr "Nombre maximum d’étiquettes"
+
+#: products/photocrati_nextgen/modules/displaytype_admin/package.module.displaytype_admin.php:366
+msgid "Float"
+msgstr "Flottant"
+
+#: products/photocrati_nextgen/modules/displaytype_admin/package.module.displaytype_admin.php:362
+msgid "Crop thumbnail"
+msgstr "Recadrer la miniature"
+
+#: products/photocrati_nextgen/modules/displaytype_admin/package.module.displaytype_admin.php:358
+msgid "Display reflection"
+msgstr "Afficher la réflexion"
+
+#: products/photocrati_nextgen/modules/displaytype_admin/package.module.displaytype_admin.php:354
+msgid "Display watermark"
+msgstr "Afficher le filigrane"
+
+#: products/photocrati_nextgen/modules/displaytype_admin/package.module.displaytype_admin.php:678
+msgid "Slideshow link text"
+msgstr "Lien texte du diaporama"
+
+#: products/photocrati_nextgen/modules/displaytype_admin/package.module.displaytype_admin.php:668
+msgid "Show slideshow link"
+msgstr "Afficher le lien du diaporama"
+
+#: products/photocrati_nextgen/modules/displaytype_admin/package.module.displaytype_admin.php:220
+msgid "Browse images without reloading the page."
+msgstr "Parcourir les images sans recharger la page."
+
+#: products/photocrati_nextgen/modules/displaytype_admin/package.module.displaytype_admin.php:658
+msgid "When active each image in the gallery will link to an imagebrowser display and lightbox effects will not be applied."
+msgstr "Quand activé chaque image de la galerie sera liée à un affichage du navigateur d’images et les effets de la lightbox ne seront pas appliqués."
+
+#: src/DisplayTypes/Slideshow.php:194
+msgid "NextGEN Basic Slideshow"
+msgstr "NextGEN Basic Slideshow"
+
+#: src/DisplayTypes/Thumbnails.php:373
+msgid "NextGEN Basic Thumbnails"
+msgstr "NextGEN Basic Thumbnails"
+
+#: products/photocrati_nextgen/modules/displaytype_admin/package.module.displaytype_admin.php:440
+msgid "Interval"
+msgstr "Intervalle"
+
+#: products/photocrati_nextgen/modules/displaytype_admin/package.module.displaytype_admin.php:654
+msgid "If pagination is used this option will show all images in the modal window (Thickbox, Lightbox etc.) This increases page load."
+msgstr "Si la pagination est utilisée, cette option affichera toutes les images dans une fenêtre modale (Thickbox, LightBox, etc.). Cela augmente le temps de chargement de la page."
+
+#: products/photocrati_nextgen/modules/displaytype_admin/package.module.displaytype_admin.php:654
+msgid "Add Hidden Images"
+msgstr "Ajouter des images masquées"
+
+#: products/photocrati_nextgen/modules/displaytype_admin/package.module.displaytype_admin.php:644
+msgid "# of columns"
+msgstr "# de colonnes"
+
+#: products/photocrati_nextgen/modules/displaytype_admin/package.module.displaytype_admin.php:644
+msgid "Number of columns to display"
+msgstr "Nombre de colonnes à afficher"
+
+#: products/photocrati_nextgen/modules/displaytype_admin/package.module.displaytype_admin.php:634
+msgid "0 will display all images at once"
+msgstr "0 affichera toutes les images à la fois"
+
+#: products/photocrati_nextgen/modules/displaytype_admin/package.module.displaytype_admin.php:634
+msgid "Images per page"
+msgstr "Images par page"
+
+#: products/photocrati_nextgen/modules/displaytype_admin/package.module.displaytype_admin.php:474
+msgid "Thumbnail link text"
+msgstr "Texte du lien de la miniature"
+
+#: products/photocrati_nextgen/modules/displaytype_admin/package.module.displaytype_admin.php:464
+msgid "Show thumbnail link"
+msgstr "Afficher le lien de la miniature"
+
+#: products/photocrati_nextgen/modules/displaytype_admin/package.module.displaytype_admin.php:454
+msgid "Certain themes may allow images to flow over their container if this setting is too large"
+msgstr "Certains thèmes peuvent autoriser les images de dépasser leur conteneur si ce réglage est trop grand"
+
+#: products/photocrati_nextgen/modules/displaytype_admin/package.module.displaytype_admin.php:454
+msgid "Maximum dimensions"
+msgstr "Dimensions maximales"
+
+#: products/photocrati_nextgen/modules/nextgen_other_options/package.module.nextgen_other_options.php:401
+msgid "Add MediaRSS link?"
+msgstr "Ajouter un lien MediaRSS ?"
+
+#: products/photocrati_nextgen/modules/displaytype_admin/package.module.displaytype_admin.php:346
+msgid "Blank"
+msgstr "Blank"
+
+#: src/DataStorage/MetaData.php:601 src/Legacy/lib/meta.php:572
+msgid "Author Position"
+msgstr "Position de l’auteur"
+
+#: src/DisplayTypes/TagCloud.php:176
+msgid "NextGEN Basic TagCloud"
+msgstr "Nuage basique d’étiquettes NextGEN"
+
+#: src/DisplayTypes/ImageBrowser.php:237
+msgid "NextGEN Basic ImageBrowser"
+msgstr "Navigateur d’image basique NextGEN"
+
+#: products/photocrati_nextgen/modules/displaytype_admin/package.module.displaytype_admin.php:658
+msgid "Use imagebrowser effect"
+msgstr "Utiliser l’effet de navigateur d’image"
+
+#: src/DisplayTypes/SinglePicture.php:231
+msgid "NextGEN Basic SinglePic"
+msgstr "NextGEN Basic SinglePic"
+
+#: src/DataStorage/MetaData.php:217 src/DataStorage/MetaData.php:219
+#: src/Legacy/lib/meta.php:172 src/Legacy/lib/meta.php:174
+msgid "Fired"
+msgstr "Déclenché"
+
+#: src/DataStorage/MetaData.php:219 src/Legacy/lib/meta.php:174
+msgid "Not fired"
+msgstr "Non déclenché"
+
+#: src/DataStorage/MetaData.php:203 src/Legacy/lib/meta.php:158
+msgid " mm"
+msgstr " mm"
+
+#: src/DataStorage/MetaData.php:211 src/Legacy/lib/meta.php:166
+msgid " sec"
+msgstr " sec"
+
+#: src/DataStorage/MetaData.php:583 src/Legacy/lib/meta.php:553
+msgid "Contact"
+msgstr "Contact"
+
+#. translators: %s: tag name
+#: src/DisplayTypes/Taxonomy.php:203
+msgid "Images tagged &quot;%s&quot;"
+msgstr "Images étiquetées &quot; %s&quot;"
+
+#: src/DataStorage/MetaData.php:598 src/Legacy/lib/meta.php:568
+msgid "Last modified"
+msgstr "Dernière modification"
+
+#: products/photocrati_nextgen/modules/displaytype_admin/package.module.displaytype_admin.php:366
+#: src/Legacy/admin/media-upload.php:460
+msgid "Left"
+msgstr "À gauche"
+
+#: src/DataStorage/MetaData.php:599 src/Legacy/lib/meta.php:569
+msgid "Location"
+msgstr "Emplacement"
+
+#: products/photocrati_nextgen/modules/nextgen_other_options/package.module.nextgen_other_options.php:536
+msgid "Reset Options"
+msgstr "Réinitialiser les options"
+
+#: products/photocrati_nextgen/modules/displaytype_admin/package.module.displaytype_admin.php:366
+#: src/Legacy/admin/media-upload.php:464
+msgid "Right"
+msgstr "À droite"
+
+#: products/photocrati_nextgen/modules/nextgen_other_options/package.module.nextgen_other_options.php:401
+msgid "When enabled, adds a MediaRSS link to your header. Third-party web services can use this to publish your galleries"
+msgstr "Si autorisé, un lien MediaRSS sera ajouté à l’en-tête de votre site. Des services web tiers pourront ainsi publier vos galeries grâce à ces liens"
+
+#: products/photocrati_nextgen/modules/nextgen_other_options/package.module.nextgen_other_options.php:170
+msgid "Where galleries and their images are stored"
+msgstr "Le dossier dans lequel sont stockées les galeries et leurs images"
+
+#: products/photocrati_nextgen/modules/displaytype_admin/package.module.displaytype_admin.php:346
+msgid "Parent"
+msgstr "Parent"
+
+#: products/photocrati_nextgen/modules/displaytype_admin/package.module.displaytype_admin.php:346
+msgid "Self"
+msgstr "Self"
+
+#: products/photocrati_nextgen/modules/displaytype_admin/package.module.displaytype_admin.php:346
+msgid "Top"
+msgstr "En haut"
+
+#: src/DataStorage/MetaData.php:594 src/Legacy/lib/meta.php:564
+msgid "Headline"
+msgstr "Titre"
+
+#: products/photocrati_nextgen/modules/nextgen_other_options/package.module.nextgen_other_options.php:401
+msgid "Permalink slug"
+msgstr "Slug du permalien"
+
+#: src/DataStorage/MetaData.php:586 src/Legacy/lib/meta.php:556
+msgid "Country code"
+msgstr "Code pays"
+
+#: products/photocrati_nextgen/modules/displaytype_admin/templates/nextgen_basic_singlepic_settings_radio.php:22
+#: products/photocrati_nextgen/modules/marketing/package.module.marketing.php:194
+#: products/photocrati_nextgen/modules/nextgen_admin/templates/field_generator/nextgen_settings_field_radio.php:22
+#: products/photocrati_nextgen/modules/nextgen_other_options/package.module.nextgen_other_options.php:170
+#: products/photocrati_nextgen/modules/nextgen_other_options/package.module.nextgen_other_options.php:401
+#: products/photocrati_nextgen/modules/nextgen_other_options/package.module.nextgen_other_options.php:844
+#: products/photocrati_nextgen/modules/nextgen_other_options/templates/image_options_tab.php:48
+#: products/photocrati_nextgen/modules/nextgen_other_options/templates/image_options_tab.php:74
+#: products/photocrati_nextgen/modules/nextgen_other_options/templates/image_options_tab.php:197
+#: products/photocrati_nextgen/modules/nextgen_other_options/templates/thumbnail_options_tab.php:43
+msgid "Yes"
+msgstr "Oui"
+
+#: products/photocrati_nextgen/modules/displaytype_admin/templates/nextgen_basic_singlepic_settings_radio.php:30
+#: products/photocrati_nextgen/modules/marketing/package.module.marketing.php:195
+#: products/photocrati_nextgen/modules/nextgen_admin/templates/field_generator/nextgen_settings_field_radio.php:30
+#: products/photocrati_nextgen/modules/nextgen_other_options/package.module.nextgen_other_options.php:170
+#: products/photocrati_nextgen/modules/nextgen_other_options/package.module.nextgen_other_options.php:401
+#: products/photocrati_nextgen/modules/nextgen_other_options/package.module.nextgen_other_options.php:844
+#: products/photocrati_nextgen/modules/nextgen_other_options/templates/image_options_tab.php:55
+#: products/photocrati_nextgen/modules/nextgen_other_options/templates/image_options_tab.php:81
+#: products/photocrati_nextgen/modules/nextgen_other_options/templates/image_options_tab.php:204
+#: products/photocrati_nextgen/modules/nextgen_other_options/templates/thumbnail_options_tab.php:50
+msgid "No"
+msgstr "Non"
+
+#: src/Display/LightboxManager.php:130 src/Display/LightboxManager.php:158
+msgid "Close"
+msgstr "Fermer"
+
+#: products/photocrati_nextgen/modules/displaytype_admin/package.module.displaytype_admin.php:366
+#: src/Display/LightboxManager.php:62 src/Legacy/admin/media-upload.php:458
+msgid "None"
+msgstr "Aucun"
+
+#: src/Display/LightboxManager.php:129
+#: src/Legacy/view/imagebrowser-caption.php:54
+#: src/Legacy/view/imagebrowser-exif.php:37 src/Legacy/view/imagebrowser.php:54
+#: templates/ImageBrowser/nextgen_basic_imagebrowser.php:89
+msgid "Next"
+msgstr "Suivant"
+
+#: src/Display/LightboxManager.php:128
+msgid "Previous"
+msgstr "Précédent"
+
+#: src/Display/LightboxManager.php:133 src/Display/LightboxManager.php:156
+#: src/Legacy/admin/manage-galleries.php:743
+#: templates/ImageBrowser/default-view.php:114
+msgid "Image"
+msgid_plural "Images"
+msgstr[0] "Image"
+msgstr[1] ""
+
+#: products/photocrati_nextgen/modules/nextgen_addgallery_page/package.module.nextgen_addgallery_page.php:68
+msgid "Select images"
+msgstr "Sélectionner des images"
+
+#: src/Legacy/view/album-compact.php:98 src/Legacy/view/album-extend.php:53
+#: templates/CompactAlbum/compact.php:76
+#: templates/CompactAlbum/default-view.php:79
+#: templates/ExtendedAlbum/default-view.php:65
+#: templates/ExtendedAlbum/extended.php:63
+msgid "Photos"
+msgstr "Photos"
+
+#: src/Display/LightboxManager.php:115
+msgid "Shutter Reloaded"
+msgstr "Volet rechargé"
+
+#: src/Display/LightboxManager.php:95
+msgid "Shutter"
+msgstr "Volet"
+
+#: products/photocrati_nextgen/modules/nextgen_addgallery_page/package.module.nextgen_addgallery_page.php:12
+#: products/photocrati_nextgen/modules/nextgen_addgallery_page/templates/import_folder.php:12
+msgid "Import Folder"
+msgstr "Importer un dossier"
+
+#: products/photocrati_nextgen/modules/nextgen_addgallery_page/package.module.nextgen_addgallery_page.php:56
+#: products/photocrati_nextgen/modules/nextgen_addgallery_page/templates/import_folder.php:52
+msgid "Importing gallery"
+msgstr "Importation de la galerie"
+
+#: products/photocrati_nextgen/modules/nextgen_addgallery_page/package.module.nextgen_addgallery_page.php:320
+#: src/REST/DataMappers/ImageREST.php:1873
+msgid "Directory does not exist."
+msgstr "Le répertoire n’existe pas."
+
+#: products/photocrati_nextgen/modules/displaytype_admin/package.module.displaytype_admin.php:43
+msgid "Enable breadcrumbs"
+msgstr "Activer le fil d’ariane"
+
+#: products/photocrati_nextgen/modules/displaytype_admin/package.module.displaytype_admin.php:29
+msgid "Galleries per page"
+msgstr "Galeries par page"
+
+#: products/photocrati_nextgen/modules/displaytype_admin/package.module.displaytype_admin.php:29
+msgid "How would you like galleries to be displayed?"
+msgstr "Comment souhaitez-vous que les galeries soient affichées ?"
+
+#: products/photocrati_nextgen/modules/displaytype_admin/package.module.displaytype_admin.php:29
+msgid "Display galleries as"
+msgstr "Afficher les galeries comme"
+
+#: src/DisplayTypes/ExtendedAlbum.php:85
+msgid "NextGEN Basic Extended Album"
+msgstr "NextGEN Basic Extended Album"
+
+#: src/DisplayTypes/CompactAlbum.php:85
+msgid "NextGEN Basic Compact Album"
+msgstr "NextGEN Basic Compact Album"
+
+#: products/photocrati_nextgen/modules/nextgen_admin/package.module.nextgen_admin.php:466
+msgid "Saved successfully"
+msgstr "Bien sauvegardé"
+
+#: products/photocrati_nextgen/modules/nextgen_admin/package.module.nextgen_admin.php:204
+msgid "First Image"
+msgstr "Première image"
+
+#: products/photocrati_nextgen/modules/nextgen_admin/package.module.nextgen_admin.php:200
+msgid "Pixels"
+msgstr "Pixels"
+
+#: products/photocrati_nextgen/modules/nextgen_admin/package.module.nextgen_admin.php:200
+msgid "An empty or 0 setting will make the gallery full width"
+msgstr "Un réglage vide ou à 0 donnera une pleine largeur à la galerie"
+
+#: products/photocrati_nextgen/modules/nextgen_admin/package.module.nextgen_admin.php:200
+msgid "Gallery width"
+msgstr "Largeur de galerie"
+
+#: products/photocrati_nextgen/modules/displaytype_admin/package.module.displaytype_admin.php:251
+msgid "Image watermark"
+msgstr "Filigrane d’image"
+
+#: products/photocrati_nextgen/modules/displaytype_admin/package.module.displaytype_admin.php:250
+msgid "Image crop"
+msgstr "Recadrage d’image"
+
+#: products/photocrati_nextgen/modules/displaytype_admin/package.module.displaytype_admin.php:249
+#: products/photocrati_nextgen/modules/displaytype_admin/package.module.displaytype_admin.php:350
+msgid "Image quality"
+msgstr "Qualité d’image"
+
+#: products/photocrati_nextgen/modules/displaytype_admin/package.module.displaytype_admin.php:244
+msgid "Overriding the image settings will create an additional set of images"
+msgstr "Remplacer les réglages d’image va créer un ensemble d’images supplémentaires"
+
+#: products/photocrati_nextgen/modules/displaytype_admin/package.module.displaytype_admin.php:244
+msgid "Override image settings"
+msgstr "Remplacer les réglages d’image"
+
+#: products/photocrati_nextgen/modules/displaytype_admin/package.module.displaytype_admin.php:231
+msgid "Thumbnail crop"
+msgstr "Recadrage de miniature"
+
+#: products/photocrati_nextgen/modules/displaytype_admin/package.module.displaytype_admin.php:230
+#: products/photocrati_nextgen/modules/displaytype_admin/package.module.displaytype_admin.php:338
+msgid "Thumbnail dimensions"
+msgstr "Taille de la miniature"
+
+#: products/photocrati_nextgen/modules/nextgen_addgallery_page/templates/import_media_library.php:4
+#: products/photocrati_nextgen/modules/nextgen_addgallery_page/templates/upload_images.php:21
+msgid "Create a new gallery"
+msgstr "Créer une nouvelle galerie"
+
+#. translators: %d: number of images
+#: products/photocrati_nextgen/modules/nextgen_addgallery_page/package.module.nextgen_addgallery_page.php:70
+msgid "Import %d image(s)"
+msgstr "Import de %d image(s)"
+
+#: products/photocrati_nextgen/modules/legacy_compat/package.module.legacy_compat.php:1541
+#: src/Admin/App.php:70 src/Admin/Views/onboarding-wizard/step-2.php:64
+#: src/DisplayedGallery/SourceManager.php:75
+msgid "Albums"
+msgstr "Albums"
+
+#: products/photocrati_nextgen/modules/legacy_compat/package.module.legacy_compat.php:1534
+#: src/Admin/App.php:55 src/DisplayedGallery/SourceManager.php:67
+msgid "Galleries"
+msgstr "Galeries"
+
+#: products/photocrati_nextgen/modules/nextgen_admin/package.module.nextgen_admin.php:200
+#: src/IGW/Controller.php:494
+msgid "(optional)"
+msgstr "(optionnel)"
+
+#: src/IGW/Controller.php:938
+msgid "Sort or Exclude Images"
+msgstr "Trier ou exclure les images"
+
+#: products/photocrati_nextgen/modules/nextgen_addgallery_page/package.module.nextgen_addgallery_page.php:588
+#: src/Legacy/admin/admin.php:177
+msgid "Add Gallery / Images"
+msgstr "Ajouter Galerie / Images"
+
+#: src/Display/LightboxManager.php:109 src/Legacy/admin/admin.php:327
+#: templates/AttachToPost/display_tab.php:37
+msgid "Click to Close"
+msgstr "Cliquez pour fermer"
+
+#. translators: %d: NGG_CRON_SCHEDULE constant -- do not translate.
+#: nggallery.php:1388
+msgid "Every %d seconds"
+msgstr "Toutes les %d secondes"
+
+#: src/Display/LightboxManager.php:131
+msgid "Full Size"
+msgstr "Taille réelle"
+
+#. translators: %s: number of images
+#: products/photocrati_nextgen/modules/nextgen_addgallery_page/package.module.nextgen_addgallery_page.php:49
+msgid "Import %s images"
+msgstr "%s images importées"
+
+#: products/photocrati_nextgen/modules/nextgen_addgallery_page/package.module.nextgen_addgallery_page.php:50
+msgid "Import 1 image"
+msgstr "1 image importée"
+
+#: src/IGW/Controller.php:657 src/Legacy/admin/admin.php:119
+#: src/Legacy/admin/admin.php:199 src/Legacy/admin/admin.php:484
+#: src/Legacy/admin/album.php:541
+msgid "Manage Albums"
+msgid_plural "Albums"
+msgstr[0] "Gérer les albums"
+msgstr[1] ""
+
+#: src/IGW/Controller.php:650 src/Legacy/admin/admin.php:117
+#: src/Legacy/admin/admin.php:188 src/Legacy/admin/admin.php:483
+#: src/Legacy/admin/manage-galleries.php:219
+msgid "Manage Galleries"
+msgid_plural "Manage Galleries"
+msgstr[0] "Gérer les galeries"
+msgstr[1] ""
+
+#: products/photocrati_nextgen/modules/nextgen_addgallery_page/package.module.nextgen_addgallery_page.php:326
+msgid "No directory specified."
+msgstr "Aucun répertoire spécifié."
+
+#: products/photocrati_nextgen/modules/nextgen_addgallery_page/package.module.nextgen_addgallery_page.php:395
+msgid "No folder specified"
+msgstr "Aucun dossier spécifié"
+
+#: src/IGW/Controller.php:501
+msgid "Select a Gallery"
+msgstr "Sélectionnez une galerie"
+
+#: products/photocrati_nextgen/modules/displaytype_admin/package.module.displaytype_admin.php:229
+msgid "This does not affect existing thumbnails; overriding the thumbnail settings will create an additional set of thumbnails. To change the size of existing thumbnails please visit 'Manage Galleries' and choose 'Create new thumbnails' for all images in the gallery."
+msgstr "Cela n’affecte pas les miniatures existantes; remplacer les réglages de miniature va créer un ensemble de miniatures supplémentaires. Pour modifier la taille de miniatures existantes veuillez visiter « Gestion de galeries » et choisir « Créer de nouvelles miniatures » pour toutes les images de la galerie."
+
+#: products/photocrati_nextgen/modules/displaytype_admin/package.module.displaytype_admin.php:220
+msgid "Enable AJAX pagination"
+msgstr "Activer la pagination AJAX"
+
+#: products/photocrati_nextgen/modules/displaytype_admin/package.module.displaytype_admin.php:229
+msgid "Override thumbnail settings"
+msgstr "Écraser les réglages de miniature"
+
+#: products/photocrati_nextgen/modules/nextgen_addgallery_page/package.module.nextgen_addgallery_page.php:631
+#: src/IGW/Controller.php:643
+msgid "Upload Images"
+msgstr "Téléverser des images"
+
+#: products/photocrati_nextgen/modules/nextgen_addgallery_page/templates/import_folder.php:96
+msgid "Upload complete"
+msgstr "Téléversement terminé"
+
+#: products/photocrati_nextgen/modules/nextgen_addgallery_page/package.module.nextgen_addgallery_page.php:55
+msgid "0 images were uploaded"
+msgstr "Aune image téléversée"
+
+#. translators: %s: gallery management URL
+#: products/photocrati_nextgen/modules/nextgen_addgallery_page/package.module.nextgen_addgallery_page.php:54
+msgid "1 image was uploaded successfully. <a href=\"%s\" target=\"_blank\">Manage gallery</a>"
+msgstr "1 image a bien été téléversée. <a href=\"%s\" target=\"_blank\">Gérer la galerie</a>"
+
+#. translators: %s: gallery management URL
+#: products/photocrati_nextgen/modules/nextgen_addgallery_page/package.module.nextgen_addgallery_page.php:52
+msgid "{count} images were uploaded successfully. <a href=\"%s\" target=\"_blank\">Manage gallery</a>"
+msgstr "{count} images bien téléversées. <a href=\"%s\" target=\"_blank\">Gérer la galerie</a>"
+
+#: products/photocrati_nextgen/modules/nextgen_addgallery_page/package.module.nextgen_addgallery_page.php:323
+#: products/photocrati_nextgen/modules/nextgen_addgallery_page/package.module.nextgen_addgallery_page.php:329
+#: src/REST/DataMappers/ImageREST.php:1888
+msgid "No permissions to browse folders. Try refreshing the page or ensuring that your user account has sufficient roles/privileges."
+msgstr "Aucun droit pour consulter les dossiers. Essayez de rafraîchir la page ou vérifiez que votre compte utilisateur possède les rôles/privilèges suffisants."
+
+#: products/photocrati_nextgen/modules/nextgen_addgallery_page/package.module.nextgen_addgallery_page.php:109
+#: products/photocrati_nextgen/modules/nextgen_addgallery_page/package.module.nextgen_addgallery_page.php:234
+#: products/photocrati_nextgen/modules/nextgen_addgallery_page/package.module.nextgen_addgallery_page.php:568
+msgid "No permissions to upload images. Try refreshing the page or ensuring that your user account has sufficient roles/privileges."
+msgstr "Aucun  droit pour téléverser les images. Essayez de rafraîchir la page ou vérifiez que votre compte utilisateur possède les rôles/privilèges suffisants. "
+
+#: products/photocrati_nextgen/modules/nextgen_addgallery_page/package.module.nextgen_addgallery_page.php:391
+#: products/photocrati_nextgen/modules/nextgen_addgallery_page/package.module.nextgen_addgallery_page.php:421
+#: products/photocrati_nextgen/modules/nextgen_addgallery_page/package.module.nextgen_addgallery_page.php:540
+msgid "An unexpected error occured."
+msgstr "Une erreur inattendue s’est produite."
+
+#: products/photocrati_nextgen/modules/nextgen_addgallery_page/package.module.nextgen_addgallery_page.php:386
+#: products/photocrati_nextgen/modules/nextgen_addgallery_page/package.module.nextgen_addgallery_page.php:398
+msgid "No permissions to import folders. Try refreshing the page or ensuring that your user account has sufficient roles/privileges."
+msgstr "Aucun droit pour importer les dossiers. Essayez de rafraîchir la page ou vérifiez que votre compte utilisateur possède les rôles/privilèges suffisants."
+
+#: products/photocrati_nextgen/modules/nextgen_addgallery_page/package.module.nextgen_addgallery_page.php:180
+#: src/REST/DataMappers/ImageREST.php:1740
+msgid "Failed to extract images from ZIP"
+msgstr "Impossible d’extraire les images de l’archive ZIP"
+
+#: products/photocrati_nextgen/modules/nextgen_addgallery_page/package.module.nextgen_addgallery_page.php:120
+#: products/photocrati_nextgen/modules/nextgen_addgallery_page/package.module.nextgen_addgallery_page.php:166
+#: products/photocrati_nextgen/modules/nextgen_addgallery_page/package.module.nextgen_addgallery_page.php:456
+#: src/REST/DataMappers/ImageREST.php:1512
+#: src/REST/DataMappers/ImageREST.php:1720
+msgid "No gallery name specified"
+msgstr "Aucun nom de galerie spécifié."
+
+#: products/photocrati_nextgen/modules/nextgen_addgallery_page/package.module.nextgen_addgallery_page.php:67
+msgid "Please make a selection to continue"
+msgstr "Veuillez effectuer une sélection pour continuer"
+
+#: products/photocrati_nextgen/modules/nextgen_addgallery_page/package.module.nextgen_addgallery_page.php:57
+#: products/photocrati_nextgen/modules/nextgen_addgallery_page/templates/import_folder.php:54
+msgid "In Progress..."
+msgstr "En cours&hellip;"
+
+#: products/photocrati_nextgen/modules/nextgen_addgallery_page/package.module.nextgen_addgallery_page.php:47
+msgid "Import Images into NextGen Gallery"
+msgstr "Importer des images dans NextGen Gallery"
+
+#: src/Display/LightboxManager.php:132
+msgid "Fit to Screen"
+msgstr "Adapter à l’écran"
+
+#: src/IGW/Controller.php:497
+msgid "No entities to display for this source"
+msgstr "Aucune entité à afficher pour cette source."
+
+#: src/IGW/Controller.php:918
+msgid "No display type selected"
+msgstr "Aucun type d’affichage sélectionné"
+
+#: src/Legacy/admin/admin.php:121 src/Legacy/admin/admin.php:210
+#: src/Legacy/admin/admin.php:485
+msgid "Manage Tags"
+msgstr "Gérer les étiquettes"
+
+#: src/IGW/Controller.php:622
+msgid "NextGEN Gallery - Attach To Post"
+msgstr "NextGEN Gallery - Lier à un article"
+
+#: src/IGW/ATPManager.php:410
+msgid "Attach NextGEN Gallery to Post"
+msgstr "Lier la galerie NextGEN à l’article"
+
+#: src/IGW/ATPManager.php:218
+msgid "Invalid Displayed Gallery"
+msgstr "Galerie affichée non valide"
+
+#: src/Display/LightboxManager.php:108 src/Legacy/admin/admin.php:326
+msgid "L O A D I N G"
+msgstr "Chargement"
+
+#. translators: %s: gallery title
+#: src/REST/Admin/AttachToPost.php:286
+msgid "Gallery: %s"
+msgstr "Galerie : %s"
+
+#. translators: %s: album name
+#: src/REST/Admin/AttachToPost.php:283
+msgid "Album: %s"
+msgstr "Album : %s"
+
+#: src/Admin/Notifications/Manager.php:227
+msgid "Not a valid notice name"
+msgstr "Pas un nom de notification valide"
+
+#: products/photocrati_nextgen/modules/nextgen_addgallery_page/package.module.nextgen_addgallery_page.php:201
+#: products/photocrati_nextgen/modules/nextgen_addgallery_page/package.module.nextgen_addgallery_page.php:518
+#: src/REST/DataMappers/ImageREST.php:1651
+#: src/REST/DataMappers/ImageREST.php:1778
+msgid "Image generation failed"
+msgstr "Génération d’image échouée"
+
+#: src/Display/LightboxManager.php:80
+msgid "Fancybox"
+msgstr "Fancybox"
+
+#: src/Display/LightboxManager.php:141
+msgid "Thickbox"
+msgstr "Thickbox"
+
+#: src/IGW/Controller.php:495
+msgid "Sets an SEO-friendly name to this gallery for URLs. Currently only in use by the Pro Lightbox"
+msgstr "Définit l’URL de cette galerie avec un nom plus compatible au référencement (SEO). Version Lightbox Pro uniquement."
+
+#: src/Display/LightboxManager.php:135
+msgid "Loading..."
+msgstr "Chargement en cours..."
+
+#: products/photocrati_nextgen/modules/nextgen_admin/package.module.nextgen_admin.php:204
+msgid "Average"
+msgstr "Moyen"
+
+#: products/photocrati_nextgen/modules/nextgen_other_options/package.module.nextgen_other_options.php:127
+#: src/Display/LightboxManager.php:183
+#: src/Legacy/admin/thumbnails-template.php:88
+msgid "Custom"
+msgstr "Personnalisé"
+
+#: products/photocrati_nextgen/modules/displaytype_admin/package.module.displaytype_admin.php:287
+#: products/photocrati_nextgen/modules/displaytype_admin/package.module.displaytype_admin.php:568
+#: src/Admin/App.php:350
+msgid "Default"
+msgstr "Valeur par défaut"
+
+#: products/photocrati_nextgen/modules/nextgen_addgallery_page/templates/import_media_library.php:2
+#: products/photocrati_nextgen/modules/nextgen_addgallery_page/templates/upload_images.php:15
+#: src/Legacy/admin/admin.php:135 src/Legacy/admin/admin.php:159
+#: src/Legacy/admin/admin.php:419 src/Legacy/admin/manage-galleries.php:739
+#: src/PrivateGalleries/ClientPage.php:501
+msgid "Gallery"
+msgid_plural "Galleries"
+msgstr[0] "Galerie"
+msgstr[1] ""
+
+#: products/photocrati_nextgen/modules/displaytype_admin/package.module.displaytype_admin.php:39
+msgid "Maximum number of galleries or sub-albums to appear on a single page"
+msgstr "Nombre maximal de galeries ou de sous-albums à faire apparaître sur une seule page"
+
+#: src/Display/LightboxManager.php:154
+msgid "Next &gt;"
+msgstr "Suiv. &gt;"
+
+#: products/photocrati_nextgen/modules/nextgen_admin/package.module.nextgen_admin.php:200
+msgid "Percent"
+msgstr "Pourcentage"
+
+#: src/IGW/Controller.php:496
+msgid "Slug"
+msgstr "Identifiant"
+
+#: src/Display/LightboxManager.php:159
+msgid "This feature requires inline frames. You have iframes disabled or your browser does not support them."
+msgstr "Cette fonctionnalité requiert des iframes. Les iframes sont désactivées sur votre navigateur, ou alors il ne les accepte pas."
+
+#: src/Display/LightboxManager.php:134 src/Display/LightboxManager.php:157
+#: src/Legacy/view/imagebrowser-caption.php:56
+#: src/Legacy/view/imagebrowser-exif.php:39 src/Legacy/view/imagebrowser.php:56
+#: templates/ImageBrowser/default-view.php:119
+#: templates/ImageBrowser/nextgen_basic_imagebrowser.php:100
+msgid "of"
+msgstr "de"
+
+#: src/Display/LightboxManager.php:155
+msgid "&lt; Prev"
+msgstr "&lt; Préc"
+
+#: products/photocrati_nextgen/modules/displaytype_admin/package.module.displaytype_admin.php:39
+msgid "Items per page"
+msgstr "Éléments par page"

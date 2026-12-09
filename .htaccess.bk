@@ -1,0 +1,50 @@
+# BEGIN Sécurité Alcove (manuel, voir README.md)
+Options -Indexes
+# Fichiers sensibles jamais servis
+<FilesMatch "^(wp-config\.php|readme\.html|README\.md|license\.txt|wp-config-sample\.php|\.user\.ini|php\.ini|error_log|debug\.log)$">
+  Require all denied
+</FilesMatch>
+<FilesMatch "^\.">
+  Require all denied
+</FilesMatch>
+# XML-RPC : inutilisé ici, cible fréquente de force brute
+<Files xmlrpc.php>
+  Require all denied
+</Files>
+<IfModule mod_rewrite.c>
+RewriteEngine On
+# Bloque l'énumération des comptes (?author=N)
+RewriteCond %{QUERY_STRING} ^author=\d [NC]
+RewriteRule ^ - [F]
+</IfModule>
+<IfModule mod_headers.c>
+  Header always set X-Content-Type-Options "nosniff"
+  Header always set X-Frame-Options "SAMEORIGIN"
+  Header always set Referrer-Policy "strict-origin-when-cross-origin"
+  Header always set Permissions-Policy "camera=(), microphone=(), geolocation=()"
+</IfModule>
+# END Sécurité Alcove
+
+
+# BEGIN Redirections SEO (manuel, voir README.md)
+<IfModule mod_rewrite.c>
+RewriteEngine On
+RewriteRule ^menu-fetes-des-mamans-dimanche-29-05-2022/?$ recrutement/ [R=301,L]
+</IfModule>
+# END Redirections SEO
+
+# BEGIN WordPress
+# Les directives (lignes) entre « BEGIN WordPress » et « END WordPress » sont générées
+# dynamiquement, et doivent être modifiées uniquement via les filtres WordPress.
+# Toute modification des directives situées entre ces marqueurs sera surchargée.
+<IfModule mod_rewrite.c>
+RewriteEngine On
+RewriteRule .* - [E=HTTP_AUTHORIZATION:%{HTTP:Authorization}]
+RewriteBase /alcove/
+RewriteRule ^index\.php$ - [L]
+RewriteCond %{REQUEST_FILENAME} !-f
+RewriteCond %{REQUEST_FILENAME} !-d
+RewriteRule . /alcove/index.php [L]
+</IfModule>
+
+# END WordPress

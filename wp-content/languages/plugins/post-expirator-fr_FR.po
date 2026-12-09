@@ -1,0 +1,4010 @@
+# Translation of Plugins - Schedule Post Changes With PublishPress Future: Unpublish, Delete, Change Status, Trash, Change Categories - Stable (latest release) in French (France)
+# This file is distributed under the same license as the Plugins - Schedule Post Changes With PublishPress Future: Unpublish, Delete, Change Status, Trash, Change Categories - Stable (latest release) package.
+msgid ""
+msgstr ""
+"PO-Revision-Date: 2026-10-22 05:56:58+0000\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=2; plural=n > 1;\n"
+"X-Generator: GlotPress/4.1.0\n"
+"Language: fr\n"
+"Project-Id-Version: Plugins - Schedule Post Changes With PublishPress Future: Unpublish, Delete, Change Status, Trash, Change Categories - Stable (latest release)\n"
+
+#: src/Modules/Workflows/Controllers/PostType.php:58
+msgid "View Workflows"
+msgstr "Voir les flux de travail"
+
+#: src/Modules/Expirator/Controllers/RestAPIController.php:636
+msgid "You are not allowed to schedule this action."
+msgstr "Vous n’êtes pas autorisé à planifier cette action."
+
+#: src/Modules/Expirator/Tables/ScheduledActionsTable.php:157
+#: assets/js/assets_jsx_workflow-editor_components_app_jsx.js:2760
+#: assets/js/assets_jsx_workflow-editor_components_app_jsx.js:10215
+#: assets/js/assets_jsx_workflow-editor_components_app_jsx.js:15279
+#: assets/js/futureActions.js:7
+msgid "Close"
+msgstr "Fermer"
+
+#. translators: This is used to indicate that no wrapper should be used on the
+#. shortcode output
+#: src/Views/menu-display.php:270
+msgid "— None —"
+msgstr "— Aucun —"
+
+#: src/Modules/Workflows/Rest/RestApiV1.php:428
+msgid "Sorry, you are not allowed to view workflow settings for this post."
+msgstr "Désolé, vous n’êtes pas autorisé à voir les réglages du flux de travail pour cette publication."
+
+#: src/Modules/Workflows/Models/PostModel.php:399
+#: src/Modules/Workflows/Models/PostModel.php:403
+msgid "Unknown Step"
+msgstr "Étape inconnue"
+
+#: src/Modules/Workflows/Domain/Steps/Actions/Definitions/DoAction.php:67
+msgid "Enter the action hook to trigger. Only hooks registered through the 'publishpress_future_allowed_action_hooks' filter are allowed."
+msgstr "Saisi le crochet d’action à déclencher. Uniquement les crochets enregistrés via le filtre `publishpress_future_allowed_action_hooks` sont autorisés."
+
+#: src/Views/menu-diagnostics.php:73
+msgid "After activating the plugin, tables are updated automatically on the next page load. Use the button below if you still see schema errors."
+msgstr "Une fois l’extension activée, les tableaux sont mis à jour automatiquement au prochain chargement de la page. Cliquer sur le bouton ci-dessous si vous voyez encore des erreurs de schéma."
+
+#: src/Views/menu-debug-log.php:182
+msgid "View Full Log in New Tab"
+msgstr "Afficher le journal complet dans un nouvel onglet"
+
+#. translators: %1$d: total logs count, %2$d: sessions count, %3$s: log size.
+#: src/Modules/Debug/DebugLogDisplayHelper.php:136
+msgid "Showing all %1$d logs (%2$d sessions). Log size: %3$s."
+msgstr "Affichage de tous les %1$d journaux (%2$d sessions). Taille du journal : %3$s."
+
+#. translators: %1$d: filtered logs count, %2$d: sessions, %3$d: total
+#. unfiltered, %4$s: filtered log size, %5$s: total log size.
+#: src/Modules/Debug/DebugLogDisplayHelper.php:125
+msgid "Showing all %1$d logs (%2$d sessions). Total in database: %3$d. Log size: %4$s (total: %5$s)."
+msgstr "Affichage de tous les %1$d journaux (%2$d sessions). Total dans la base de données : %3$d. Taille du journal : %4$s (total : %5$s)."
+
+#. translators: %1$d: displayed count, %2$d: total count, %3$d: sessions, %4$s:
+#. log size.
+#: src/Modules/Debug/DebugLogDisplayHelper.php:114
+msgid "Showing the latest %1$d of %2$d logs (%3$d sessions). Log size: %4$s."
+msgstr "Affichage des derniers %1$d des %2$d journaux (%3$d sessions). Taille du journal : %4$s."
+
+#. translators: %1$d: displayed count, %2$d: filtered total, %3$d: sessions,
+#. %4$d: total unfiltered, %5$s: filtered log size, %6$s: total log size.
+#: src/Modules/Debug/DebugLogDisplayHelper.php:102
+msgid "Showing the latest %1$d of %2$d logs (%3$d sessions). Total in database: %4$d. Log size: %5$s (total: %6$s)."
+msgstr "Affichage des derniers %1$d des %2$d journaux (%3$d sessions). Total dans la base de données : %4$d. Taille du journal : %5$s (total : %6$s)."
+
+#: src/Views/menu-debug-log.php:100
+msgid "Show only requests with trigger activated"
+msgstr "Afficher les demandes uniquement avec le déclencheur activé"
+
+#: src/Views/menu-debug-log.php:97
+msgid "Time sequence"
+msgstr "Séquence temporelle"
+
+#: src/Views/menu-debug-log.php:96
+msgid "Grouped by request"
+msgstr "Groupés par demande"
+
+#: src/Views/menu-debug-log.php:94 src/Views/menu-debug-log.php:95
+msgid "Display:"
+msgstr "Afficher :"
+
+#: src/Modules/Workflows/Domain/Steps/Triggers/Definitions/OnPostCreate.php:118
+msgid "The ID of the post that was created."
+msgstr "L’ID de la publication qui a été créée."
+
+#: src/Modules/Workflows/Domain/Steps/Triggers/Definitions/OnPostCreate.php:117
+msgid "Created post's ID"
+msgstr "ID de la publication créé"
+
+#: src/Modules/Workflows/Domain/Steps/Triggers/Definitions/OnPostCreate.php:111
+msgid "Created post"
+msgstr "Publication créée"
+
+#: src/Modules/Workflows/Domain/Steps/Triggers/Definitions/OnPostCreate.php:39
+msgid "This trigger activates when a new post is created."
+msgstr "Ce déclencheur s’active lorsqu’une nouvelle publication a été créée."
+
+#: src/Modules/Workflows/Domain/Steps/Triggers/Definitions/OnPostCreate.php:34
+msgid "Post is created"
+msgstr "La publication a été créée"
+
+#: src/Modules/Settings/Controllers/Controller.php:214
+msgid "Failed to refresh log data."
+msgstr "Échec de l’actualisation des données du journal."
+
+#: src/Modules/Settings/Controllers/Controller.php:212
+msgid "seconds ago"
+msgstr "il y a des secondes"
+
+#: src/Modules/Settings/Controllers/Controller.php:211
+msgid "Last refreshed:"
+msgstr "Dernière actualisation :"
+
+#: src/Modules/Settings/Controllers/Controller.php:210
+msgid "seconds"
+msgstr "secondes"
+
+#: src/Modules/Settings/Controllers/Controller.php:209
+msgid "Refresh interval:"
+msgstr "Intervalle de réactualisation :"
+
+#: src/Modules/Settings/Controllers/Controller.php:208
+msgid "Auto-refresh"
+msgstr "Actualisation automatique"
+
+#: src/Modules/Expirator/Tables/ScheduledActionsTable.php:64
+#: src/Modules/Expirator/Tables/ScheduledActionsTable.php:67
+msgid "Run now"
+msgstr "Exécuter maintenant"
+
+#: src/Modules/Debug/DebugLogDisplayHelper.php:95
+#: src/Modules/Debug/Views/raw-debug-log.html.php:42
+#: src/Modules/Settings/Controllers/Controller.php:216
+#: src/Views/menu-debug-log.php:123
+msgid "No results match the current filter."
+msgstr "Aucun résultat ne correspond au filtre actuel."
+
+#: src/Modules/Debug/Migrations/V04906DebugLogTimestampMilliseconds.php:79
+msgid "Add millisecond precision to debug log timestamp column (v4.10.0)"
+msgstr "Ajouter une précision à la milliseconde à la colonne d’horodatage du journal de débogage (v4.10.0)"
+
+#: src/Modules/Debug/Migrations/V04905DebugLogRequestId.php:80
+msgid "Add request_id and trigger_activated columns to debug log table after v4.10.0"
+msgstr "Ajouter les colonnes request_id et trigger_activated à la table du journal de débogage après la version 4.10.0"
+
+#. Plugin Name of the plugin
+#: post-expirator.php
+msgid "PublishPress Future Free"
+msgstr "PublishPress Future Free"
+
+#: src/Modules/Settings/Controllers/Controller.php:213
+msgid "Refreshing..."
+msgstr "Actualisation…"
+
+#: src/Modules/Workflows/Rest/RestApiV1.php:524
+msgid "Each edge must have an id, source, and target."
+msgstr "Chaque bord doit avoir un ID, une source et une cible."
+
+#: src/Modules/Workflows/Rest/RestApiV1.php:513
+msgid "Each node must have an id and type."
+msgstr "Chaque nœud doit avoir un ID et un type."
+
+#: src/Modules/Workflows/Controllers/WorkflowsList.php:723
+msgid "Workflow status updated successfully."
+msgstr "L’état du flux de travail a bien été mis à jour."
+
+#: src/Modules/Workflows/Controllers/WorkflowsList.php:715
+msgid "Error updating workflow status."
+msgstr "Erreur lors de la mis à jour de l’état du flux de travail."
+
+#: src/Modules/Workflows/Rest/RestApiV1.php:500
+msgid "Flow data must be an array."
+msgstr "Les métadonnées du flux doivent être un tableau."
+
+#: src/Modules/Workflows/Domain/Steps/Triggers/Definitions/OnUserRoleChange.php:86
+msgid "User Role after change"
+msgstr "Rôle de l’utilisateur/utilisatrice après la modification"
+
+#: src/Modules/Workflows/Domain/Steps/Actions/Definitions/ScheduleDelay.php:123
+msgid "Schedule > Custom date source"
+msgstr "Planifier > Source de la date personnalisée"
+
+#: src/Modules/Workflows/Domain/Steps/Actions/Definitions/ScheduleDelay.php:106
+#: src/Modules/Workflows/Domain/Steps/Actions/Definitions/ScheduleDelay.php:122
+#: assets/js/assets_jsx_workflow-editor_components_app_jsx.js:2650
+#: assets/js/assets_jsx_workflow-editor_components_app_jsx.js:2717
+#: assets/js/assets_jsx_workflow-editor_components_app_jsx.js:4732
+msgid "Custom date source"
+msgstr "Source de la date personnalisée"
+
+#: src/Modules/Workflows/Domain/Steps/Actions/Definitions/QueryPosts.php:114
+#: src/Modules/Workflows/Domain/Steps/Actions/Definitions/QueryPosts.php:127
+msgid "Posts from the Query posts step"
+msgstr "Publications de l’étape « Requête de publications »"
+
+#: src/Modules/Workflows/Domain/Steps/Triggers/Definitions/OnTermsAdded.php:158
+msgid "The ID of the post that had terms added."
+msgstr "L’ID de la publication auquel ont été ajoutés des termes."
+
+#: src/Modules/Workflows/Domain/Steps/Triggers/Definitions/OnTermsAdded.php:152
+msgid "The post after terms were added."
+msgstr "La publication après l’ajout des termes."
+
+#: src/Modules/Workflows/Domain/Steps/Triggers/Definitions/OnTermsAdded.php:146
+msgid "The post before terms were added."
+msgstr "La publication avant l’ajout des termes."
+
+#: src/Modules/Workflows/Domain/Steps/Triggers/Definitions/OnTermsAdded.php:100
+msgid "Select the specific terms that will trigger this workflow."
+msgstr "Sélectionner les termes spécifiques qui déclencheront ce flux de travail."
+
+#: src/Modules/Workflows/Domain/Steps/Triggers/Definitions/OnTermsAdded.php:99
+msgid "Terms filter"
+msgstr "Filtre de termes"
+
+#: src/Modules/Workflows/Domain/Steps/Triggers/Definitions/OnTermsAdded.php:91
+msgid "Specify which terms should trigger the workflow."
+msgstr "Spécifier quels termes devraient déclencher ce flux de travail."
+
+#: src/Modules/Workflows/Domain/Steps/Triggers/Definitions/OnTermsAdded.php:90
+msgid "Terms Filter"
+msgstr "Filtre de termes"
+
+#: src/Modules/Workflows/Domain/Steps/Triggers/Definitions/OnTermsAdded.php:39
+msgid "This trigger activates when taxonomy terms are added to a post."
+msgstr "Ce déclencheur s’active lorsque des termes de la taxonomie sont ajoutés à une publication."
+
+#: src/Modules/Workflows/Domain/Steps/Triggers/Definitions/OnTermsAdded.php:34
+msgid "Terms are added to post"
+msgstr "Les termes ont été ajoutés à la publication"
+
+#: src/Modules/Workflows/Controllers/SampleWorkflows.php:87
+msgid "Sample workflow to unstick post one week after publishing"
+msgstr "Exemple de flux de travail pour ne plus épingler la publication une semaine après la publication"
+
+#: src/Modules/Workflows/Controllers/SampleWorkflows.php:86
+msgid "Unstick post one week after publishing"
+msgstr "Ne plus épingler la publication une semaine après la publication"
+
+#: src/Modules/Workflows/Controllers/SampleWorkflows.php:82
+msgid "Sample workflow to stick post one week after publishing"
+msgstr "Exemple de flux de travail pour épingler la publication une semaine après la publication"
+
+#: src/Modules/Workflows/Controllers/SampleWorkflows.php:81
+msgid "Stick post one week after publishing"
+msgstr "Épingler la publication une semaine après la publication"
+
+#: src/Modules/Workflows/Controllers/SampleWorkflows.php:77
+msgid "Sample workflow to replace all categories one week after publishing"
+msgstr "Exemple de flux de travail pour remplacer toutes les catégories une semaine après la publication"
+
+#: src/Modules/Workflows/Controllers/SampleWorkflows.php:76
+msgid "Replace all categories one week after publishing"
+msgstr "Remplacer toutes les catégories une semaine après la publication"
+
+#: src/Modules/Workflows/Controllers/SampleWorkflows.php:72
+msgid "Sample workflow to remove selected categories one week after publishing"
+msgstr "Exemple de flux de travail pour retirer les catégories sélectionnées une semaine après la publication"
+
+#: src/Modules/Workflows/Controllers/SampleWorkflows.php:71
+msgid "Remove selected categories one week after publishing"
+msgstr "Retirer les catégories sélectionnées une semaine après la publication"
+
+#: src/Modules/Workflows/Controllers/SampleWorkflows.php:67
+msgid "Sample workflow to remove all categories one week after publishing"
+msgstr "Exemple de flux de travail pour retirer toutes les catégories une semaine après la publication"
+
+#: src/Modules/Workflows/Controllers/SampleWorkflows.php:66
+msgid "Remove all categories one week after publishing"
+msgstr "Retirer toutes les catégories une semaine après la publication"
+
+#: src/Modules/Workflows/Controllers/SampleWorkflows.php:62
+msgid "Sample workflow to delete post one week after publishing"
+msgstr "Exemple de flux de travail pour supprimer la publication une semaine après la publication"
+
+#: src/Modules/Workflows/Controllers/SampleWorkflows.php:61
+msgid "Delete post one week after publishing"
+msgstr "Supprimer la publication une semaine après la publication"
+
+#: src/Modules/Workflows/Controllers/SampleWorkflows.php:57
+msgid "Sample workflow to change status to draft one week after publishing"
+msgstr "Exemple de flux de travail pour modifier l’état en brouillon une semaine après la publication"
+
+#: src/Modules/Workflows/Controllers/SampleWorkflows.php:56
+msgid "Change status to draft one week after publishing"
+msgstr "Modifier l’état en brouillon une semaine après la publication"
+
+#: src/Modules/Expirator/Controllers/SettingsController.php:308
+msgid "Checking this option will allow you to use post metadata to control the scheduling of actions."
+msgstr "En cochant cette option, vous pourrez utiliser les métadonnées des publications pour contrôler la planification des actions."
+
+#: src/Modules/Expirator/Controllers/SettingsController.php:307
+msgid "Enable metadata scheduling"
+msgstr "Activer la planification des métadonnées"
+
+#: src/Modules/Expirator/Controllers/SettingsController.php:306
+msgid "Metadata scheduling"
+msgstr "Planification des métadonnées"
+
+#: src/Modules/Expirator/Controllers/SettingsController.php:305
+msgid "Checking this option will allow you to move posts to a custom status."
+msgstr "En cochant cette option, vous pourrez déplacer les publications vers un état personnalisé."
+
+#: src/Modules/Expirator/Controllers/SettingsController.php:304
+msgid "Enable support for custom statuses"
+msgstr "Activer la prise en charge des états personnalisés"
+
+#: src/Modules/Expirator/Controllers/SettingsController.php:303
+msgid "Custom statuses"
+msgstr "États personnalisés"
+
+#: src/Modules/Expirator/Controllers/SettingsController.php:309
+msgid "This is a Pro feature. Upgrade to unlock this functionality."
+msgstr "Ceci est une fonctionnalité Pro. Passer en version Pro pour débloquer cette fonctionnalité."
+
+#: src/Modules/Workflows/Domain/Steps/Triggers/Definitions/OnPostWorkflowEnable.php:34
+msgid "Manually run via checkbox"
+msgstr "Activée manuellement par la case à cocher"
+
+#: src/Modules/Workflows/Domain/Steps/Triggers/Definitions/OnPostAuthorChange.php:66
+#: src/Modules/Workflows/Domain/Steps/Triggers/Definitions/OnPostCreate.php:66
+#: src/Modules/Workflows/Domain/Steps/Triggers/Definitions/OnPostMetaChange.php:66
+#: src/Modules/Workflows/Domain/Steps/Triggers/Definitions/OnPostPublish.php:66
+#: src/Modules/Workflows/Domain/Steps/Triggers/Definitions/OnPostRowAction.php:69
+#: src/Modules/Workflows/Domain/Steps/Triggers/Definitions/OnPostSave.php:69
+#: src/Modules/Workflows/Domain/Steps/Triggers/Definitions/OnPostSchedule.php:66
+#: src/Modules/Workflows/Domain/Steps/Triggers/Definitions/OnPostStatusChange.php:66
+#: src/Modules/Workflows/Domain/Steps/Triggers/Definitions/OnPostUpdate.php:66
+#: src/Modules/Workflows/Domain/Steps/Triggers/Definitions/OnPostWorkflowEnable.php:84
+#: src/Modules/Workflows/Domain/Steps/Triggers/Definitions/OnTermsAdded.php:66
+#: assets/js/assets_jsx_workflow-editor_components_app_jsx.js:5161
+msgid "Post Filter"
+msgstr "Filtre de la publication"
+
+#: src/Modules/Workflows/Domain/Steps/Actions/Definitions/UserInteraction.php:67
+msgid "Choose which users will see notifications from this action."
+msgstr "Choisir les utilisateurs/utilisatrices qui verront les notifications générées par cette action."
+
+#: src/Modules/Workflows/Domain/Steps/Actions/Definitions/DoAction.php:39
+msgid "This step executes a custom action."
+msgstr "Cette étape exécute une action personnalisée."
+
+#: src/Modules/Workflows/Domain/Steps/Actions/Definitions/DoAction.php:34
+msgid "Do custom action"
+msgstr "Exécuter une action personnalisée"
+
+#: src/Views/menu-diagnostics.php:175
+msgid "Learn more about Spatie Ray"
+msgstr "En savoir plus sur Spatie Ray"
+
+#: src/Views/menu-diagnostics.php:172
+msgid "Spatie Ray Debug is not detected. This is not an error, but the \"Send to Ray\" workflow step will not be available in the workflow editor."
+msgstr "Le débogage Spatie Ray n’est pas détecté. Il ne s’agit pas d’une erreur, mais l’étape du flux de travail « Envoyer à Ray » ne sera pas disponible dans l’éditeur de flux de travail."
+
+#: src/Views/menu-diagnostics.php:166
+msgid "Spatie Ray Debug is detected. The \"Send to Ray\" workflow step will be available in the workflow editor."
+msgstr "Le débogage Spatie Ray est détecté. L’étape du flux de travail « Envoyer à Ray » sera disponible dans l’éditeur de flux de travail."
+
+#: src/Views/menu-diagnostics.php:164
+msgid "Spatie Ray Detected"
+msgstr "Spatie Ray détecté"
+
+#: src/Views/menu-diagnostics.php:160
+msgid "Spatie Ray Debug"
+msgstr "Débogage Spatie Ray"
+
+#. translators: %s is the original workflow title.
+#: src/Modules/Mcp/Services/WorkflowsService.php:390
+#: src/Modules/Workflows/Models/WorkflowModel.php:490
+msgid "%s #2"
+msgstr "%s #2"
+
+#: src/Modules/Workflows/Domain/Steps/Triggers/Definitions/OnCustomAction.php:86
+msgid "The priority of the action hook. Lower values are executed first."
+msgstr "Priorité du crochet d’action. Les valeurs les plus basses sont exécutées en premier."
+
+#: src/Modules/Workflows/Domain/Steps/Triggers/Definitions/OnCustomAction.php:76
+msgid "The hook that will trigger this action."
+msgstr "Le crochet qui déclenchera cette action."
+
+#: src/Modules/Workflows/Domain/Steps/Triggers/Definitions/OnCustomAction.php:34
+msgid "On custom action"
+msgstr "Selon l’action personnalisée"
+
+#: src/Modules/Workflows/Domain/Steps/Actions/Definitions/UserInteraction.php:257
+msgid "After interaction"
+msgstr "Après l’interaction"
+
+#: src/Modules/Workflows/Domain/Steps/Actions/Definitions/UserInteraction.php:235
+msgid "The name of the option selected by the user."
+msgstr "Le nom de l’option sélectionnée par l’utilisateur/utilisatrice."
+
+#: src/Modules/Workflows/Domain/Steps/Actions/Definitions/UserInteraction.php:234
+msgid "Option name"
+msgstr "Nom de l’option"
+
+#: src/Modules/Workflows/Domain/Steps/Actions/Definitions/UserInteraction.php:229
+msgid "The responders to the interactive delay, as a list of user ids."
+msgstr "Les répondants/répondantes au délai interactif, sous forme de liste d’ids utilisateur/utilisatrice."
+
+#: src/Modules/Workflows/Domain/Steps/Actions/Definitions/UserInteraction.php:204
+msgid "Options > Options"
+msgstr "Options > Options"
+
+#: src/Modules/Workflows/Domain/Steps/Actions/Definitions/UserInteraction.php:186
+msgid "Responders > Responders"
+msgstr "Répondants/répondantes > Répondants/répondantes"
+
+#: src/Modules/Workflows/Domain/Steps/Actions/Definitions/UserInteraction.php:146
+msgid "Deny the workflow"
+msgstr "Refuser le flux de travail"
+
+#: src/Modules/Workflows/Domain/Steps/Actions/Definitions/UserInteraction.php:145
+msgid "Deny"
+msgstr "Refuser"
+
+#: src/Modules/Workflows/Domain/Steps/Actions/Definitions/UserInteraction.php:141
+msgid "Approve the workflow"
+msgstr "Aprouver le flux de travail"
+
+#: src/Modules/Workflows/Domain/Steps/Actions/Definitions/UserInteraction.php:140
+msgid "Approve"
+msgstr "Aprouver"
+
+#: src/Modules/Workflows/Domain/Steps/Actions/Definitions/UserInteraction.php:132
+msgid "Specify the options the user can choose from."
+msgstr "Spécifier les options parmi lesquelles l’utilisateur/utilisatrice peut choisir."
+
+#: src/Modules/Workflows/Domain/Steps/Actions/Definitions/UserInteraction.php:99
+msgid "Please select an option to continue the workflow: {{global.workflow.title}}"
+msgstr "Veuillez sélectionner une option pour poursuivre le flux de travail : {{global.workflow.title}}"
+
+#: src/Modules/Workflows/Domain/Steps/Actions/Definitions/UserInteraction.php:84
+msgid "Specify the message to be displayed to the responders."
+msgstr "Specifier le message qui sera affiché aux rpondants/répondantes."
+
+#: src/Modules/Workflows/Domain/Steps/Actions/Definitions/UserInteraction.php:72
+msgid "A comma-separated list of user names, ids, emails or user roles that can interact with this step."
+msgstr "Une liste d’identifiants, d’ids, d’adresses e-mail ou de rôles du compte séparées par des virgules qui peuvent interagir avec cette étape."
+
+#: src/Modules/Workflows/Domain/Steps/Actions/Definitions/UserInteraction.php:66
+#: src/Modules/Workflows/Domain/Steps/Actions/Definitions/UserInteraction.php:170
+#: src/Modules/Workflows/Domain/Steps/Actions/Definitions/UserInteraction.php:185
+#: src/Modules/Workflows/Domain/Steps/Actions/Definitions/UserInteraction.php:228
+msgid "Responders"
+msgstr "Répondants/répondantes"
+
+#: src/Modules/Workflows/Domain/Steps/Actions/Definitions/UserInteraction.php:34
+msgid "User interaction"
+msgstr "Interaction de l’internaute"
+
+#: src/Modules/Workflows/Domain/Steps/Actions/Definitions/SendInSiteNotification.php:242
+msgid "On dismiss"
+msgstr "En ignorant"
+
+#: src/Modules/Workflows/Domain/Steps/Actions/Definitions/SendInSiteNotification.php:186
+#: src/Modules/Workflows/Domain/Steps/Actions/Definitions/UserInteraction.php:198
+msgid "Message > Message"
+msgstr "Message > Message"
+
+#: src/Modules/Workflows/Domain/Steps/Actions/Definitions/SendInSiteNotification.php:174
+msgid "Recipient > Recipients"
+msgstr "Destinataire > Destinataires"
+
+#: src/Modules/Workflows/Domain/Steps/Actions/Definitions/SendInSiteNotification.php:124
+#: src/Modules/Workflows/Domain/Steps/Actions/Definitions/UserInteraction.php:114
+msgid "Success"
+msgstr "Succès"
+
+#: src/Modules/Workflows/Domain/Steps/Actions/Definitions/SendInSiteNotification.php:115
+#: src/Modules/Workflows/Domain/Steps/Actions/Definitions/UserInteraction.php:105
+msgid "Notification type"
+msgstr "Type de notification"
+
+#: src/Modules/Workflows/Domain/Steps/Actions/Definitions/DuplicatePost.php:164
+#: src/Modules/Workflows/Domain/Steps/Actions/Definitions/DuplicatePost.php:177
+msgid "The IDs of the newly created duplicate posts."
+msgstr "Les IDs des publications dupliquées nouvellement créées."
+
+#: src/Modules/Workflows/Domain/Steps/Actions/Definitions/DuplicatePost.php:163
+#: src/Modules/Workflows/Domain/Steps/Actions/Definitions/DuplicatePost.php:176
+msgid "Duplicated post IDs"
+msgstr "Les IDs des publications dupliquées"
+
+#: src/Modules/Workflows/Domain/Steps/Actions/Definitions/DuplicatePost.php:120
+msgid "Copy Featured Image"
+msgstr "Copier l’image mis en avant"
+
+#: src/Modules/Workflows/Domain/Steps/Actions/Definitions/DuplicatePost.php:113
+msgid "Copy Post Taxonomies"
+msgstr "Copier les taxonomies de la publication"
+
+#: src/Modules/Workflows/Domain/Steps/Actions/Definitions/DuplicatePost.php:106
+msgid "Copy Post Meta"
+msgstr "Copier les métadonnées de la publication"
+
+#: src/Modules/Workflows/Domain/Steps/Actions/Definitions/DuplicatePost.php:101
+msgid "Copy of "
+msgstr "Copie de "
+
+#: src/Modules/Workflows/Domain/Steps/Actions/Definitions/DuplicatePost.php:100
+msgid "Text to add before the original title. Leave empty for no prefix."
+msgstr "Texte à ajouter avant le titre original. Laisser vide pour ne pas ajouter de préfixe."
+
+#: src/Modules/Workflows/Domain/Steps/Actions/Definitions/DuplicatePost.php:99
+msgid "Title prefix"
+msgstr "Préfixe du titre"
+
+#: src/Modules/Workflows/Domain/Steps/Actions/Definitions/DuplicatePost.php:94
+msgid "The status for the duplicated post."
+msgstr "L’état de la publication dupliquée."
+
+#: src/Modules/Workflows/Domain/Steps/Actions/Definitions/DuplicatePost.php:93
+msgid "New post status"
+msgstr "Nouvel état de la publication"
+
+#: src/Modules/Workflows/Domain/Steps/Actions/Definitions/DuplicatePost.php:88
+msgid "Configure how the post should be duplicated."
+msgstr "Configurer comme la publication doit être dupliquée."
+
+#: src/Modules/Workflows/Domain/Steps/Actions/Definitions/DuplicatePost.php:87
+msgid "Duplication Options"
+msgstr "Options de duplication"
+
+#: src/Modules/Workflows/Domain/Steps/Actions/Definitions/DuplicatePost.php:73
+msgid "Choose the post that will be duplicated."
+msgstr "Choisir la publication qui sera dupliquée."
+
+#: src/Modules/Workflows/Domain/Steps/Actions/Definitions/DuplicatePost.php:72
+msgid "Post to Duplicate"
+msgstr "Publication à dupliquer"
+
+#: src/Modules/Workflows/Domain/Steps/Actions/Definitions/DuplicatePost.php:67
+msgid "Select which post will be duplicated."
+msgstr "Sélectionner la publication qui sera dupliquée."
+
+#: src/Modules/Workflows/Domain/Steps/Actions/Definitions/DuplicatePost.php:39
+msgid "This step duplicates one or more posts."
+msgstr "Cette étape duplique une ou plusieurs publications."
+
+#: src/Modules/Workflows/Domain/Steps/Actions/Definitions/DuplicatePost.php:34
+msgid "Duplicate post"
+msgstr "Dupliquer la publication"
+
+#: src/Modules/Workflows/Domain/Steps/Actions/Definitions/DoAction.php:140
+#: src/Modules/Workflows/Domain/Steps/Triggers/Definitions/OnCustomAction.php:149
+msgid "The arguments to pass to the action."
+msgstr "Les arguments à passer à l’action."
+
+#: src/Modules/Workflows/Domain/Steps/Actions/Definitions/DoAction.php:115
+#: src/Modules/Workflows/Domain/Steps/Triggers/Definitions/OnCustomAction.php:124
+msgid "The action hook is required."
+msgstr "Le crochet d’action est obligatoire."
+
+#: src/Modules/Workflows/Domain/Steps/Actions/Definitions/DoAction.php:86
+#: src/Modules/Workflows/Domain/Steps/Triggers/Definitions/OnCustomAction.php:98
+msgid "The arguments to pass to the action. These arguments will be available as variables in subsequent workflow steps."
+msgstr "Les arguments à passer à l’action. Ces arguments seront disponibles sous forme de variables dans les étapes suivantes du flux de travail."
+
+#: src/Modules/Workflows/Domain/Steps/Actions/Definitions/DoAction.php:85
+#: src/Modules/Workflows/Domain/Steps/Actions/Definitions/DoAction.php:121
+#: src/Modules/Workflows/Domain/Steps/Actions/Definitions/DoAction.php:139
+#: src/Modules/Workflows/Domain/Steps/Triggers/Definitions/OnCustomAction.php:97
+#: src/Modules/Workflows/Domain/Steps/Triggers/Definitions/OnCustomAction.php:130
+#: src/Modules/Workflows/Domain/Steps/Triggers/Definitions/OnCustomAction.php:148
+msgid "Action arguments"
+msgstr "Arguments de l’action"
+
+#: src/Modules/Workflows/Domain/Steps/Actions/Definitions/DoAction.php:75
+#: src/Modules/Workflows/Domain/Steps/Triggers/Definitions/OnCustomAction.php:75
+msgid "Hook"
+msgstr "Crochet"
+
+#: src/Modules/Workflows/Domain/Steps/Triggers/Definitions/OnCustomAction.php:67
+msgid "Specify the hook that will trigger this action."
+msgstr "Spécifier le crochet qui déclenchera cette action."
+
+#: src/Modules/Workflows/Controllers/WorkflowsList.php:721
+msgid "Scheduled actions have been cancelled successfully."
+msgstr "Les actions planifiées ont bien été annulées."
+
+#: src/Modules/Workflows/Controllers/WorkflowsList.php:719
+msgid "Workflow copied successfully."
+msgstr "Le flux de travail à bien été copié."
+
+#: src/Modules/Workflows/Controllers/WorkflowsList.php:713
+msgid "This workflow doesn't have any scheduled action."
+msgstr "Ce flux de travail ne contient aucune action planifiée."
+
+#: src/Modules/Workflows/Controllers/WorkflowsList.php:712
+msgid "Error cancelling scheduled actions."
+msgstr "Erreur lors de l’annulation des actions planifiées."
+
+#: src/Modules/Workflows/Controllers/WorkflowsList.php:710
+msgid "An error occurred while copying the workflow."
+msgstr "Une erreur s’est produite lors de la copie du flux de travail."
+
+#: src/Modules/Workflows/Controllers/WorkflowsList.php:709
+msgid "Failed to create new workflow."
+msgstr "Échec de la création d’un nouveau flux de travail."
+
+#: src/Modules/Workflows/Controllers/WorkflowsList.php:708
+msgid "Source workflow not found."
+msgstr "Source du flux de travail introuvable."
+
+#: src/Modules/Workflows/Controllers/WorkflowsList.php:670
+msgid "Copy"
+msgstr "Copier"
+
+#: src/Modules/Workflows/Controllers/WorkflowsList.php:669
+msgid "Copy this workflow"
+msgstr "Copier ce flux de travail"
+
+#: src/Modules/Workflows/Controllers/WorkflowsList.php:654
+#: assets/js/workflowsListCancelAction.js:647
+msgid "Cancel Scheduled Actions"
+msgstr "Annuler les actions planifiées"
+
+#: src/Modules/Workflows/Controllers/WorkflowsList.php:653
+msgid "Cancel all actions scheduled for this workflow"
+msgstr "Annuler toutes les actions planifiées pour ce flux de travail"
+
+#: src/Modules/Workflows/Domain/Steps/Actions/Definitions/DuplicatePost.php:121
+msgid "If enabled, the featured image will be copied to the new post."
+msgstr "Si activé, l’image mise en avant sera copiée dans la nouvelle publication."
+
+#: src/Modules/Workflows/Domain/Steps/Actions/Definitions/DuplicatePost.php:107
+msgid "If enabled, all post meta will be copied to the new post."
+msgstr "Si activé, toutes les métadonnées de la publication seront copiées dans la nouvelle publication."
+
+#: src/Modules/Workflows/Domain/Steps/Actions/Definitions/DuplicatePost.php:114
+msgid "If enabled, all post taxonomies will be copied to the new post."
+msgstr "Si activé, toutes les taxonomies de la publication seront copiées dans la nouvelle publication."
+
+#: src/Modules/Workflows/Domain/Steps/Actions/Definitions/DoAction.php:76
+msgid "The hook that will be executed."
+msgstr "Le crochet qui sera exécuté."
+
+#: src/Views/menu-diagnostics.php:170
+msgid "Spatie Ray Not Detected"
+msgstr "Spatie Ray non détecté"
+
+#: src/Modules/Workflows/Domain/Steps/Actions/Definitions/UserInteraction.php:39
+msgid "This step requires user action before the workflow can proceed. The actions are done via the in-site notification area."
+msgstr "Cette étape nécessite une action de la part de l’internaute avant que le flux de travail puisse continuer Les actions sont effectuées via la zone de notification interne au site."
+
+#: src/Modules/Workflows/Domain/Steps/Actions/Definitions/SendInSiteNotification.php:180
+#: src/Modules/Workflows/Domain/Steps/Actions/Definitions/UserInteraction.php:192
+msgid "Message > Subject"
+msgstr "Message > Objet"
+
+#: src/Modules/Workflows/Domain/Steps/Triggers/Definitions/OnCustomAction.php:39
+msgid "This trigger activates upon a custom WordPress action hook. Use it to integrate with other plugins or custom code."
+msgstr "Ce déclencheur s’active lors d’un crochet d’action WordPress personnalisé. À utiliser pour l’intégrer à d’autres extensions ou à du code personnalisé."
+
+#: src/Modules/Workflows/Domain/Steps/Actions/Definitions/UpdatePost.php:39
+msgid "This step updates key information about each post such as the data, title, content, author, and more."
+msgstr "Cette étape permet de mettre à jour les informations clés relatives à chaque publication, telles que les données, le titre, le contenu, l’auteur/autrice, etc."
+
+#: src/Modules/Workflows/Domain/Steps/Actions/Definitions/UpdatePost.php:34
+msgid "Update post details"
+msgstr "Mettre à jour les détails de la publication"
+
+#: src/Modules/Workflows/Domain/Steps/Actions/Definitions/SendInSiteNotification.php:216
+msgid "Read by"
+msgstr "Lu par"
+
+#: src/Modules/Workflows/Domain/Steps/Actions/Definitions/SendInSiteNotification.php:211
+msgid "The reading time of the admin notification."
+msgstr "Le temps de lecture de la notification de l’administrateur/administratrice."
+
+#: src/Modules/Workflows/Domain/Steps/Actions/Definitions/SendInSiteNotification.php:210
+msgid "Reading time"
+msgstr "Temps de lecture"
+
+#: src/Modules/Workflows/Domain/Steps/Actions/Definitions/SendInSiteNotification.php:85
+msgid "Recipients"
+msgstr "Destinataires"
+
+#: src/Modules/Workflows/Domain/Steps/Actions/Definitions/SendInSiteNotification.php:80
+msgid "The recipient of the in-site notification."
+msgstr "Le destinataire de la notification interne au site."
+
+#: src/Modules/Workflows/Domain/Steps/Actions/Definitions/SendInSiteNotification.php:52
+msgid "This step dispatches a message to the in-site notification."
+msgstr "Cette étape envoie un message à la notification interne au site."
+
+#: src/Modules/Workflows/Domain/Steps/Actions/Definitions/SendInSiteNotification.php:47
+msgid "Send in-site notification"
+msgstr "Envoyer une notification interne au site"
+
+#. translators: %s is the post type singular name.
+#: src/Modules/Workflows/Controllers/WorkflowsList.php:894
+msgid "%s draft updated."
+msgstr "%s brouillon mis à jour."
+
+#. translators: %s is the post type singular name.
+#: src/Modules/Workflows/Controllers/WorkflowsList.php:883
+msgid "%s submitted."
+msgstr "%s envoyé."
+
+#. translators: %s is the post type singular name.
+#: src/Modules/Workflows/Controllers/WorkflowsList.php:878
+msgid "%s saved."
+msgstr "%s enregistré."
+
+#. translators: %s is the post type singular name.
+#: src/Modules/Workflows/Controllers/WorkflowsList.php:873
+msgid "%s published."
+msgstr "%s publié."
+
+#. translators: %s is the post type singular name.
+#: src/Modules/Workflows/Controllers/WorkflowsList.php:855
+#: src/Modules/Workflows/Controllers/WorkflowsList.php:860
+msgid "%s updated."
+msgstr "%s mis à jour."
+
+#. translators: 1: Post type singular label, 2: Scheduled date
+#: src/Modules/Workflows/Controllers/WorkflowsList.php:888
+msgid "%1$s scheduled for: <strong>%2$s</strong>."
+msgstr "%1$s planifié pour : <strong>%2$s</strong>."
+
+#: src/Modules/Workflows/Domain/Steps/Actions/Definitions/SendInSiteNotification.php:86
+msgid "A comma-separated list of user names, ids, emails or user roles to send the message to."
+msgstr "Une liste d’identifiants, d’ids, d’adresses e-mail ou de rôles du compte séparés par des virgules à laquelle envoyer le message."
+
+#: src/Modules/Workflows/Domain/Steps/Actions/Definitions/SendInSiteNotification.php:217
+msgid "The user who read the admin notification."
+msgstr "L’utilisateur/utilisatrice qui a lu la notification de l’administrateur/administratrice."
+
+#: src/Views/tabs-future-actions.php:42 assets/js/backupPanel.js:598
+#: assets/js/backupPanel.js:1213
+msgid "Admin"
+msgstr "Administrateur/administratrice"
+
+#. translators: 1: Post type singular label, 2: Revision title
+#: src/Modules/Workflows/Controllers/WorkflowsList.php:866
+msgid "%1$s restored to revision from %2$s"
+msgstr "%1$s restauré à partir de la révision %2$s"
+
+#: src/Views/expire-column.php:68
+msgid "Overdue: "
+msgstr "En retard : "
+
+#: src/Modules/Workflows/Migrations/V040500OnScheduledStepsSchema.php:58
+msgid "Migrate post_id and repetition_number on scheduled steps schema after v4.5.0"
+msgstr "Migration de post_id et de repetition_number sur le schéma des étapes planifiées après la v4.5.0"
+
+#: src/Modules/Workflows/Domain/Steps/Triggers/Definitions/OnSchedule.php:147
+msgid "When scheduled"
+msgstr "Quand planifié"
+
+#: src/Modules/Workflows/Domain/Steps/Triggers/Definitions/OnPostSchedule.php:124
+msgid "The ID of the post that was scheduled."
+msgstr "L’ID de la publication qui a été planifiée."
+
+#: src/Modules/Workflows/Domain/Steps/Triggers/Definitions/OnPostSave.php:128
+#: src/Modules/Workflows/Domain/Steps/Triggers/Definitions/OnPostWorkflowEnable.php:136
+msgid "The ID of the post that was saved."
+msgstr "L’ID de la publication qui a été enregistrée."
+
+#: src/Modules/Workflows/Domain/Steps/Triggers/Definitions/OnPostSave.php:127
+msgid "Saved post ID"
+msgstr "ID de la publication enregistré"
+
+#: src/Modules/Workflows/Domain/Steps/Triggers/Definitions/OnPostAuthorChange.php:129
+#: src/Modules/Workflows/Domain/Steps/Triggers/Definitions/OnPostMetaChange.php:132
+#: src/Modules/Workflows/Domain/Steps/Triggers/Definitions/OnPostMetaChange.php:150
+#: src/Modules/Workflows/Domain/Steps/Triggers/Definitions/OnPostPublish.php:124
+#: src/Modules/Workflows/Domain/Steps/Triggers/Definitions/OnPostStatusChange.php:124
+#: src/Modules/Workflows/Domain/Steps/Triggers/Definitions/OnPostUpdate.php:124
+msgid "The ID of the post that was updated."
+msgstr "L’ID de la publication qui a été mise à jour."
+
+#: src/Modules/Workflows/Domain/Steps/Triggers/Definitions/OnPostAuthorChange.php:76
+#: src/Modules/Workflows/Domain/Steps/Triggers/Definitions/OnPostCreate.php:76
+#: src/Modules/Workflows/Domain/Steps/Triggers/Definitions/OnPostMetaChange.php:76
+#: src/Modules/Workflows/Domain/Steps/Triggers/Definitions/OnPostPublish.php:76
+#: src/Modules/Workflows/Domain/Steps/Triggers/Definitions/OnPostRowAction.php:79
+#: src/Modules/Workflows/Domain/Steps/Triggers/Definitions/OnPostSave.php:79
+#: src/Modules/Workflows/Domain/Steps/Triggers/Definitions/OnPostSchedule.php:76
+#: src/Modules/Workflows/Domain/Steps/Triggers/Definitions/OnPostStatusChange.php:76
+#: src/Modules/Workflows/Domain/Steps/Triggers/Definitions/OnPostUpdate.php:76
+#: src/Modules/Workflows/Domain/Steps/Triggers/Definitions/OnPostWorkflowEnable.php:94
+#: src/Modules/Workflows/Domain/Steps/Triggers/Definitions/OnTermsAdded.php:76
+msgid "The filter defines the posts that will trigger this action."
+msgstr "Le filtre définit les publications qui déclencheront cette action."
+
+#: src/Modules/Workflows/Domain/Steps/Triggers/Definitions/OnLegacyActionTrigger.php:123
+#: src/Modules/Workflows/Domain/Steps/Triggers/Definitions/OnPostRowAction.php:155
+msgid "The ID of the post that triggered the action."
+msgstr "L’ID de la publication qui a déclenché l’action."
+
+#: src/Modules/Workflows/Domain/Steps/Triggers/Definitions/OnLegacyActionTrigger.php:122
+msgid "Action Post ID"
+msgstr "ID de la publication de l’action"
+
+#: src/Modules/Workflows/Domain/Steps/Actions/Definitions/ScheduleDelay.php:207
+#: src/Modules/Workflows/Domain/Steps/Triggers/Definitions/OnSchedule.php:151
+msgid "After all repetitions"
+msgstr "Après toutes les répétitions"
+
+#: src/Modules/Workflows/Domain/Steps/Actions/Definitions/ScheduleDelay.php:203
+msgid "After delay"
+msgstr "Après le délai"
+
+#: src/Modules/Workflows/Domain/Steps/Actions/Definitions/ScheduleDelay.php:166
+#: src/Modules/Workflows/Domain/Steps/Triggers/Definitions/OnSchedule.php:125
+msgid "The maximum number of times the scheduled action will be repeated."
+msgstr "Le nombre maximum de fois que l’action planifiée sera répétée."
+
+#: src/Modules/Workflows/Domain/Steps/Actions/Definitions/ScheduleDelay.php:160
+#: src/Modules/Workflows/Domain/Steps/Triggers/Definitions/OnSchedule.php:119
+msgid "The number of times the scheduled action has been repeated."
+msgstr "Le nombre de fois que l’action planifiée a été répétée."
+
+#: src/Modules/Workflows/Domain/Steps/Actions/Definitions/ScheduleDelay.php:159
+#: src/Modules/Workflows/Domain/Steps/Triggers/Definitions/OnSchedule.php:118
+msgid "Repeat count"
+msgstr "Répéter le comptage"
+
+#: src/Modules/Workflows/Domain/Steps/Actions/Definitions/ScheduleDelay.php:154
+#: src/Modules/Workflows/Domain/Steps/Triggers/Definitions/OnSchedule.php:113
+msgid "The unique ID hash of the action that will run."
+msgstr "Le hash de l’ID unique de l’action qui sera exécutée."
+
+#: src/Modules/Workflows/Domain/Steps/Actions/Definitions/ScheduleDelay.php:148
+#: src/Modules/Workflows/Domain/Steps/Triggers/Definitions/OnSchedule.php:107
+msgid "The date and time when the step will run."
+msgstr "La date et l’heure auxquelles l’étape sera exécutée."
+
+#: src/Modules/Workflows/Domain/Steps/Actions/Definitions/ScheduleDelay.php:147
+#: src/Modules/Workflows/Domain/Steps/Triggers/Definitions/OnSchedule.php:106
+msgid "Schedule date"
+msgstr "Date planifiée"
+
+#: src/Modules/Workflows/Controllers/ScheduledActions.php:288
+msgid "Unscheduled workflow recurring scheduled step"
+msgstr "Étape planifiée récurrente d’un flux de travail non planifié"
+
+#: src/Framework/System/DateTimeHandler.php:44
+msgid "Invalid date time offset"
+msgstr "Décalage de la date et de l’heure invalide"
+
+#: src/Framework/System/DateTimeHandler.php:36
+msgid "Empty date time offset."
+msgstr "Décalage vide de la date et de l’heure."
+
+#. translators: %1$s is the name of the hook to be cancelled, %2$s is the
+#. exception message.
+#: src/Modules/Expirator/Adapters/CronToWooActionSchedulerAdapter.php:84
+msgid "Caught exception while cancelling action \"%1$s\": %2$s. File: %3$s:%4$d"
+msgstr "Une exception a été détectée lors de l’annulation de l’action « %1$s » : %2$s. Fichier : %3$s : %4$d"
+
+#: src/Modules/Workflows/Domain/Steps/Actions/Definitions/ScheduleDelay.php:165
+#: src/Modules/Workflows/Domain/Steps/Triggers/Definitions/OnSchedule.php:124
+msgid "Repeat limit"
+msgstr "Limite de répétition"
+
+#: src/Modules/Workflows/Domain/Steps/Actions/Definitions/ScheduleDelay.php:153
+#: src/Modules/Workflows/Domain/Steps/Triggers/Definitions/OnSchedule.php:112
+msgid "Action UID hash"
+msgstr "Hash de l’UID de l’action"
+
+#: src/Views/menu-general.php:88 src/Views/menu-general.php:92
+msgid "Choose Which User Roles Can Create Future Actions"
+msgstr "Choisir les rôles du compte qui peuvent créer des actions Future"
+
+#: src/Views/menu-debug-log.php:16
+msgid "Debug Log"
+msgstr "Journal de débogage"
+
+#: src/Modules/Workflows/Models/StepTypesModel.php:110
+#: assets/js/assets_jsx_workflow-editor_components_app_jsx.js:564
+msgid "User"
+msgstr "Utilisateur/utilisatrice"
+
+#: src/Modules/Workflows/Domain/Steps/Triggers/Definitions/OnUserRoleChange.php:137
+msgid "The roles that were removed from the user."
+msgstr "Les rôles qui ont été retirés de l’utilisateur/utilisatrice."
+
+#: src/Modules/Workflows/Domain/Steps/Triggers/Definitions/OnUserRoleChange.php:136
+msgid "Removed roles"
+msgstr "Rôles retirés"
+
+#: src/Modules/Workflows/Domain/Steps/Triggers/Definitions/OnUserRoleChange.php:131
+msgid "The roles that were added to the user."
+msgstr "Les rôles qui ont été ajoutés à l’utilisateur/utilisatrice."
+
+#: src/Modules/Workflows/Domain/Steps/Triggers/Definitions/OnUserRoleChange.php:130
+msgid "Added roles"
+msgstr "Rôles ajoutés"
+
+#: src/Modules/Workflows/Domain/Steps/Triggers/Definitions/OnUserRoleChange.php:125
+msgid "The user that data was changed for."
+msgstr "L’utilisateur/utilisatrice pour lequel/laquelle les données ont été modifiées."
+
+#: src/Modules/Workflows/Domain/Steps/Triggers/Definitions/OnUserRoleChange.php:124
+msgid "User that data was changed for"
+msgstr "Utilisateur/utilisatrice dont les données ont été modifiées"
+
+#: src/Modules/Workflows/Domain/Steps/Triggers/Definitions/OnUserRoleChange.php:82
+msgid "User Role before change"
+msgstr "Rôle de l’utilisateur/utilisatrice avant la modification"
+
+#: src/Modules/Workflows/Domain/Steps/Triggers/Definitions/OnUserRoleChange.php:75
+msgid "User query"
+msgstr "Requête d’utilisateur/utilisatrice"
+
+#: src/Modules/Workflows/Domain/Steps/Triggers/Definitions/OnUserRoleChange.php:67
+msgid "Specify the criteria for users whose role changes will trigger this action."
+msgstr "Spécifier les critères pour les utilisateurs/utilisatrices dont les modifications de rôle déclencheront cette action."
+
+#: src/Modules/Workflows/Domain/Steps/Triggers/Definitions/OnUserRoleChange.php:66
+msgid "User Query"
+msgstr "Requête d’utilisateur/utilisatrice"
+
+#: src/Modules/Workflows/Domain/Steps/Triggers/Definitions/OnUserRoleChange.php:39
+msgid "This trigger activates when a user's role is changed."
+msgstr "Ce déclencheur s’active lorsque le rôle d’un compte est modifié."
+
+#: src/Modules/Workflows/Domain/Steps/Triggers/Definitions/OnUserRoleChange.php:34
+msgid "User role is changed"
+msgstr "Le rôle de l’utilisateur/utilisatrice est modifié"
+
+#: src/Modules/Workflows/Domain/Steps/Triggers/Definitions/OnPostSchedule.php:118
+msgid "The post that was scheduled, with the new properties."
+msgstr "La publication qui a été planifiée avec les nouvelles propriétés."
+
+#: src/Modules/Workflows/Domain/Steps/Triggers/Definitions/OnPostSchedule.php:117
+msgid "Post After Schedule"
+msgstr "La publication après de la planification"
+
+#: src/Modules/Workflows/Domain/Steps/Triggers/Definitions/OnPostSchedule.php:112
+msgid "The post that was scheduled, with the old properties."
+msgstr "La publication qui a été planifiée avec les anciennes propriétés."
+
+#: src/Modules/Workflows/Domain/Steps/Triggers/Definitions/OnPostSchedule.php:111
+msgid "Post Before Schedule"
+msgstr "La publication avant de la planification"
+
+#: src/Modules/Workflows/Domain/Steps/Triggers/Definitions/OnPostSave.php:121
+msgid "Whether the action happened to an existing post or a new post. Enter True for an existing post, or False for a new post."
+msgstr "Indique si l’action s’applique à une publication existante ou à une nouvelle publication. Saisir « Vrai » pour une publication existante ou « Faux » pour une nouvelle publication."
+
+#: src/Modules/Workflows/Domain/Steps/Triggers/Definitions/OnPostSave.php:120
+msgid "Is update"
+msgstr "Est mis à jour"
+
+#: src/Modules/Workflows/Domain/Steps/Triggers/Definitions/OnPostRowAction.php:148
+msgid "Triggered post"
+msgstr "Publication déclenchée"
+
+#: src/Modules/Workflows/Domain/Steps/Triggers/Definitions/OnPostRowAction.php:115
+msgid "If enabled, the user will be asked to confirm the action before it is executed."
+msgstr "Si est activée, l’utilisateur/utilisatrice sera invité à confirmer l’action avant qu’elle ne soit exécutée."
+
+#: src/Modules/Workflows/Domain/Steps/Triggers/Definitions/OnPostRowAction.php:114
+msgid "Ask for confirmation"
+msgstr "Demander une confirmation"
+
+#: src/Modules/Workflows/Domain/Steps/Triggers/Definitions/OnPostRowAction.php:108
+msgid "Run workflow"
+msgstr "Exécuter le flux de travail"
+
+#: src/Modules/Workflows/Domain/Steps/Triggers/Definitions/OnPostRowAction.php:103
+msgid "The label of the action created in the post row for this trigger."
+msgstr "Le libellé de l’action créée dans la rangée de publication pour ce déclencheur."
+
+#: src/Modules/Workflows/Domain/Steps/Triggers/Definitions/OnPostRowAction.php:102
+msgid "Action label"
+msgstr "Libellé de l’action"
+
+#: src/Modules/Workflows/Domain/Steps/Triggers/Definitions/OnPostRowAction.php:94
+msgid "Configure the post row action that will be created in the Posts list screen."
+msgstr "Configurer l’action de la ligne de publication qui sera créée dans l’écran de la liste des publications."
+
+#: src/Modules/Workflows/Domain/Steps/Triggers/Definitions/OnPostRowAction.php:93
+msgid "Row Action"
+msgstr "Action en rangée"
+
+#: src/Modules/Workflows/Domain/Steps/Triggers/Definitions/OnPostRowAction.php:39
+msgid "This trigger creates a custom post row action and activates when the row action is clicked in the Posts list screen."
+msgstr "Ce déclencheur crée une action de rangée de publication personnalisée et s’active lorsque l’action de rangée est cliquée dans l’écran de la liste des publications."
+
+#: src/Modules/Workflows/Domain/Steps/Triggers/Definitions/OnPostRowAction.php:34
+msgid "Manually run via posts row action"
+msgstr "Activée manuellement par l’action « rangée de publication »"
+
+#: src/Modules/Workflows/Domain/Steps/Triggers/Definitions/OnPostPublish.php:118
+msgid "The post that was published, with the new properties."
+msgstr "La publication qui a été publiée avec les nouvelles propriétés."
+
+#: src/Modules/Workflows/Domain/Steps/Triggers/Definitions/OnPostPublish.php:112
+msgid "The post that was published, with the old properties."
+msgstr "La publication qui a été publiée avec les anciennes propriétés."
+
+#: src/Modules/Workflows/Domain/Steps/Triggers/Definitions/OnPostAuthorChange.php:75
+#: src/Modules/Workflows/Domain/Steps/Triggers/Definitions/OnPostCreate.php:75
+#: src/Modules/Workflows/Domain/Steps/Triggers/Definitions/OnPostMetaChange.php:75
+#: src/Modules/Workflows/Domain/Steps/Triggers/Definitions/OnPostPublish.php:75
+#: src/Modules/Workflows/Domain/Steps/Triggers/Definitions/OnPostRowAction.php:78
+#: src/Modules/Workflows/Domain/Steps/Triggers/Definitions/OnPostSave.php:78
+#: src/Modules/Workflows/Domain/Steps/Triggers/Definitions/OnPostSchedule.php:75
+#: src/Modules/Workflows/Domain/Steps/Triggers/Definitions/OnPostStatusChange.php:75
+#: src/Modules/Workflows/Domain/Steps/Triggers/Definitions/OnPostUpdate.php:75
+#: src/Modules/Workflows/Domain/Steps/Triggers/Definitions/OnPostWorkflowEnable.php:93
+#: src/Modules/Workflows/Domain/Steps/Triggers/Definitions/OnTermsAdded.php:75
+msgid "Post filter"
+msgstr "Filtre de la publication"
+
+#: src/Modules/Workflows/Domain/Steps/Triggers/Definitions/OnPostAuthorChange.php:39
+msgid "This trigger activates when an existing post author is changed."
+msgstr "Ce déclencheur s’active lorsqu’un auteur/autrice de publication existant est modifié."
+
+#: src/Modules/Workflows/Domain/Steps/Triggers/Definitions/OnPostAuthorChange.php:34
+msgid "Post author changed"
+msgstr "Auteur/autrice de la publication modifié"
+
+#: src/Modules/Workflows/Domain/Steps/Triggers/Definitions/OnLegacyActionTrigger.php:117
+#: src/Modules/Workflows/Domain/Steps/Triggers/Definitions/OnPostRowAction.php:149
+msgid "The post that triggered the action."
+msgstr "La publication qui a déclenché cette action."
+
+#: src/Modules/Workflows/Domain/Steps/Actions/Definitions/UpdatePost.php:183
+msgid "The post data after the update."
+msgstr "Les données de la publication après la mise à jour."
+
+#: src/Modules/Workflows/Domain/Steps/Actions/Definitions/UpdatePost.php:182
+msgid "Updated post"
+msgstr "Publication mise à jour"
+
+#: src/Modules/Workflows/Domain/Steps/Actions/Definitions/UpdatePost.php:157
+msgid "Post data > Post password"
+msgstr "Données de la publication > mot de passe de la publication"
+
+#: src/Modules/Workflows/Domain/Steps/Actions/Definitions/UpdatePost.php:156
+msgid "Post password"
+msgstr "Mot de passe de la publication"
+
+#: src/Modules/Workflows/Domain/Steps/Actions/Definitions/UpdatePost.php:151
+msgid "Post data > Post name"
+msgstr "Données de la publication > nom de la publication"
+
+#: src/Modules/Workflows/Domain/Steps/Actions/Definitions/UpdatePost.php:150
+msgid "Post name"
+msgstr "Nom de la publication"
+
+#: src/Modules/Workflows/Domain/Steps/Actions/Definitions/UpdatePost.php:145
+msgid "Post data > Post date"
+msgstr "Données de la publication > date de la publication"
+
+#: src/Modules/Workflows/Domain/Steps/Actions/Definitions/UpdatePost.php:144
+msgid "Post date"
+msgstr "Date de la publication"
+
+#: src/Modules/Workflows/Domain/Steps/Actions/Definitions/UpdatePost.php:139
+msgid "Post data > Post excerpt"
+msgstr "Données de la publication > extrait de la publication"
+
+#: src/Modules/Workflows/Domain/Steps/Actions/Definitions/UpdatePost.php:138
+msgid "Post excerpt"
+msgstr "Extrait de la publication"
+
+#: src/Modules/Workflows/Domain/Steps/Actions/Definitions/UpdatePost.php:133
+msgid "Post data > Post content"
+msgstr "Données de la publication > contenu de la publication"
+
+#: src/Modules/Workflows/Domain/Steps/Actions/Definitions/UpdatePost.php:132
+msgid "Post content"
+msgstr "Contenu de la publication"
+
+#: src/Modules/Workflows/Domain/Steps/Actions/Definitions/UpdatePost.php:127
+msgid "Post data > Post title"
+msgstr "Données de la publication > titre de la publication"
+
+#: src/Modules/Workflows/Domain/Steps/Actions/Definitions/UpdatePost.php:126
+msgid "Post title"
+msgstr "Titre de la publication"
+
+#: src/Modules/Workflows/Domain/Steps/Actions/Definitions/UpdatePost.php:94
+msgid "The data to update for the post."
+msgstr "Les données à mettre à jour pour la publication."
+
+#: src/Modules/Workflows/Domain/Steps/Actions/Definitions/UpdatePost.php:93
+msgid "Post data"
+msgstr "Données de la publication"
+
+#: src/Modules/Workflows/Domain/Steps/Actions/Definitions/UpdatePost.php:88
+msgid "Select which data should be updated in the post."
+msgstr "Sélectionner les données à mettre à jour dans la publication."
+
+#: src/Modules/Workflows/Domain/Steps/Actions/Definitions/UpdatePost.php:87
+msgid "Post Data"
+msgstr "Données de la publication"
+
+#: src/Modules/Workflows/Domain/Steps/Actions/Definitions/UpdatePost.php:73
+msgid "Choose the post that will be updated."
+msgstr "Choisir la publication qui sera mise à jour."
+
+#: src/Modules/Workflows/Domain/Steps/Actions/Definitions/UpdatePost.php:72
+msgid "Post to Update"
+msgstr "Publication à mettre à jour"
+
+#: src/Modules/Workflows/Domain/Steps/Actions/Definitions/UpdatePost.php:67
+msgid "Select which post will be updated."
+msgstr "Sélectionner la publication qui sera mise à jour."
+
+#: src/Modules/Workflows/Domain/Steps/Actions/Definitions/Conditional.php:127
+msgid "Shows which path was taken: 'true' if conditions were met, or 'false' if they weren't."
+msgstr "Indique le chemin parcouru : « vrai » si les conditions ont été satisfaites ou « faux » si elles ne l’ont pas été."
+
+#: src/Modules/Expirator/Controllers/SettingsController.php:279
+msgid "This will automatically create an action for new posts, using the default settings on this screen"
+msgstr "Ceci créera automatiquement une action pour les nouvelles publications, en utilisant les réglages par défaut de cet écran"
+
+#: src/Modules/Expirator/Controllers/SettingsController.php:278
+msgid "Automatically create actions"
+msgstr "Créer des actions automatiquement"
+
+#: src/Modules/Expirator/Controllers/ScheduledActionsController.php:314
+msgid "Executed scheduled action"
+msgstr "Action planifiée exécutée"
+
+#: src/Modules/Expirator/Controllers/ScheduledActionsController.php:305
+msgid "Unknown post"
+msgstr "Publication inconnue"
+
+#: src/Modules/Workflows/Controllers/ScheduledActions.php:280
+msgid "Checked for expired actions"
+msgstr "Cochée pour les actions expirées"
+
+#: src/Modules/Workflows/Domain/Steps/Triggers/Definitions/OnPostRowAction.php:121
+msgid "Are you sure you want to run this action?"
+msgstr "Confirmez-vous vouloir exécuter cette action ?"
+
+#: src/Modules/Workflows/Domain/Steps/Triggers/Definitions/OnPostCreate.php:112
+msgid "The post that was created."
+msgstr "La publication qui a été créée."
+
+#. translators: 1: post title, 2: post ID.
+#: src/Modules/Expirator/Controllers/ScheduledActionsController.php:309
+msgid "Executed action for: %1$s (ID: %2$d)"
+msgstr "Action exécutée pour : %1$s (ID : %2$d)"
+
+#. translators: 1: opening code tag, 2: closing code tag.
+#: src/Views/menu-display.php:253
+msgid "Use the %1$s[futureaction]%2$s shortcode to show when the future action will occur. You can add this shortcode anywhere in your post content."
+msgstr "Utiliser le code court %1$s[futureaction]%2$s pour indiquer quand l’action future se produira. Vous pouvez ajouter ce code court n’importe où dans le contenu de votre publication."
+
+#: src/Views/menu-notifications.php:184
+msgid "Enter a comma separate list of emails that you would like to be notified when past-due actions are detected."
+msgstr "Saisir une liste d’e-mails séparés par des virgules que vous souhaitez voir notifiés lorsque des actions échues sont détectées."
+
+#: src/Views/menu-notifications.php:148 src/Views/menu-notifications.php:151
+msgid "Enable Past-due Actions Notification?"
+msgstr "Activer la notification par les actions échues ?"
+
+#: src/Views/menu-notifications.php:140 src/Views/menu-notifications.php:169
+msgid "This will enable or disable the send of email notification on past-due actions."
+msgstr "Ceci vous permet d’activer ou de désactiver l’envoi d’une notification par e-mail pour les actions échues."
+
+#: src/Views/menu-notifications.php:138
+msgid "Past-due Actions Notification"
+msgstr "Notification actions échoues"
+
+#. translators: %s is a code tag that wraps the shortcode attribute value
+#: src/Views/menu-display.php:336
+msgid "%s - Displays time only"
+msgstr "%s - affiche l’heure uniquement"
+
+#. translators: %s is a code tag that wraps the shortcode attribute value
+#: src/Views/menu-display.php:330
+msgid "%s - Displays date only"
+msgstr "%s - affiche la date uniquement"
+
+#. translators: %s is a code tag that wraps the shortcode attribute value
+#: src/Views/menu-display.php:324
+msgid "%s - Displays complete date/time.  Default value."
+msgstr "%s - affiche la date et l’heure complètes.  Valeur par défaut."
+
+#. translators: %s is a code tag that wraps the shortcode attribute name
+#: src/Views/menu-display.php:318
+msgid "%s - Available options:"
+msgstr "%s - options disponibles :"
+
+#. translators: %s is the shortcode code wrapped in code tags
+#: src/Views/menu-display.php:311
+msgid "The following attributes are available for the %s shortcode:"
+msgstr "Les attributs suivants sont disponibles pour le code court %s :"
+
+#: src/Views/menu-display.php:300
+msgid "Add a CSS class to the wrapper element for custom styling."
+msgstr "Ajouter une classe CSS à l’élément conteneur pour personnaliser le style."
+
+#: src/Views/menu-display.php:284
+msgid "The shortcode output will be wrapped in the selected HTML tag, allowing you to control its structure and styling."
+msgstr "La sortie du code court sera enveloppée dans la balise HTML sélectionnée, ce qui vous permettra de contrôler sa structure et son style."
+
+#: src/Views/menu-admin.php:125
+msgid "This controls the time format used to select dates for Future Actions."
+msgstr "Ceci contrôle le format d’heure utilisé pour sélectionner les dates des actions Future."
+
+#: src/Views/menu-admin.php:111
+msgid "Displays only the icon and date/time in the Future Action column on the \"Posts\" screen."
+msgstr "Affiche uniquement l’icône et la date/heure de la colonne « Action de Future » dans l’écran « Publications »."
+
+#: src/Views/menu-admin.php:99
+msgid "Displays all information in the Future Action column on the \"Posts\" screen."
+msgstr "Affiche toutes les informations de la colonne « Action de Future » dans l’écran « Publications »."
+
+#: src/Modules/Workflows/Domain/Steps/Triggers/Definitions/OnSchedule.php:67
+msgid "Choose a schedule to activate the workflow."
+msgstr "Chosir un plan pour activer le flux de travail."
+
+#: src/Modules/Workflows/Domain/Steps/Triggers/Definitions/OnSchedule.php:39
+msgid "This trigger allows you to run a workflow at a specific time, or relative to another date. You can also use this trigger to repeat workflows."
+msgstr "Ce déclencheur vous permet d’exécuter un flux de travail à un moment précis ou par rapport à une autre date. Vous pouvez également utiliser ce déclencheur pour répéter des flux de travail."
+
+#: src/Modules/Workflows/Domain/Steps/Triggers/Definitions/OnSchedule.php:34
+msgid "On schedule"
+msgstr "Selon le plan"
+
+#: src/Modules/Workflows/Domain/Steps/Actions/Definitions/UpdatePostMeta.php:73
+msgid "Choose the post that will have its meta updated."
+msgstr "Choisir la publication dont les métas seront mises a jour."
+
+#: src/Modules/Workflows/Domain/Steps/Actions/Definitions/UpdatePostMeta.php:67
+msgid "Select which post will have post meta updated."
+msgstr "Sélectionner la publication dont les métas de publication seront mises à jour."
+
+#: src/Modules/Workflows/Domain/Steps/Actions/Definitions/UnstickPost.php:73
+msgid "Choose the post that will be unmarked as sticky. You can select a post variable or enter a post ID."
+msgstr "Choisir la publication qui ne sera plus marquée comme épinglée. Vous pouvez sélectionner une variable de publication ou saisir un ID de publication."
+
+#: src/Modules/Workflows/Domain/Steps/Actions/Definitions/UnstickPost.php:72
+msgid "Post to Unstick"
+msgstr "Publication à ne plus épingler"
+
+#: src/Modules/Workflows/Domain/Steps/Actions/Definitions/UnstickPost.php:67
+msgid "Select which post will no longer be marked as sticky."
+msgstr "Sélectionner la publication qui sera ne sera plus marquée comme épinglée."
+
+#: src/Modules/Workflows/Domain/Steps/Actions/Definitions/StickPost.php:73
+msgid "Choose the post that will be marked as sticky. You can select a post variable or enter a post ID."
+msgstr "Choisir la publication qui sera marquée comme épinglée. Vous pouvez sélectionner une variable de publication ou saisir un ID de publication."
+
+#: src/Modules/Workflows/Domain/Steps/Actions/Definitions/StickPost.php:72
+msgid "Post to Stick"
+msgstr "Publication à épingler"
+
+#: src/Modules/Workflows/Domain/Steps/Actions/Definitions/StickPost.php:67
+msgid "Select which post will be marked as sticky."
+msgstr "Sélectionner la publication qui sera sera marquée comme épinglée."
+
+#: src/Modules/Workflows/Domain/Steps/Actions/Definitions/SetPostTerm.php:73
+msgid "Choose the post that will have its terms replaced."
+msgstr "Choisir la publication dont les termes seront remplacés."
+
+#: src/Modules/Workflows/Domain/Steps/Actions/Definitions/SetPostTerm.php:72
+msgid "Post to Replace Terms"
+msgstr "Publication dont remplacer les termes"
+
+#: src/Modules/Workflows/Domain/Steps/Actions/Definitions/SetPostTerm.php:67
+msgid "Select which post will have terms replaced."
+msgstr "Sélectionner la publication dont les termes seront remplacés."
+
+#: src/Modules/Workflows/Domain/Steps/Actions/Definitions/SendRay.php:108
+msgid "Debug output > Custom data > Data to output"
+msgstr "Résultats de débogage > données personnalisées > données à sortir"
+
+#: src/Modules/Workflows/Domain/Steps/Actions/Definitions/SendEmail.php:151
+msgid "Email Message > Message"
+msgstr "Message e-mail > message"
+
+#: src/Modules/Workflows/Domain/Steps/Actions/Definitions/SendEmail.php:145
+msgid "Email Message > Subject"
+msgstr "Message e-mail > sujet"
+
+#: src/Modules/Workflows/Domain/Steps/Actions/Definitions/SendEmail.php:139
+msgid "Email Message > Recipient"
+msgstr "Message e-mail > destinataire"
+
+#: src/Modules/Workflows/Domain/Steps/Actions/Definitions/ScheduleDelay.php:101
+msgid "Schedule > Unique ID Expression"
+msgstr "Planifier > expression de I’ID unique"
+
+#: src/Modules/Workflows/Domain/Steps/Actions/Definitions/ScheduleDelay.php:39
+msgid "This step allows you to run the next part of a workflow at a specific time, or relative to another date. You can also use this step to repeat the next part of the workflow."
+msgstr "Cette étape vous permet d’exécuter la partie suivante d’un flux de travail à un moment précis ou par rapport à une autre date. Vous pouvez également utiliser cette étape pour répéter la partie suivante du flux de travail."
+
+#: src/Modules/Workflows/Domain/Steps/Actions/Definitions/ScheduleDelay.php:34
+msgid "Schedule delay"
+msgstr "Retard dans la planification"
+
+#: src/Modules/Workflows/Domain/Steps/Actions/Definitions/RemovePostTerm.php:73
+msgid "Choose the post that will have its terms removed."
+msgstr "Choisir la publication dont les termes seront rétirés."
+
+#: src/Modules/Workflows/Domain/Steps/Actions/Definitions/RemovePostTerm.php:72
+msgid "Post to Remove Terms"
+msgstr "Publication dont retirer les termes"
+
+#: src/Modules/Workflows/Domain/Steps/Actions/Definitions/RemovePostTerm.php:67
+msgid "Select which post will have terms removed."
+msgstr "Sélectionner la publication dont les termes seront retirés."
+
+#: src/Modules/Workflows/Domain/Steps/Actions/Definitions/DeletePostMeta.php:73
+msgid "Choose the post that will have its meta deleted."
+msgstr "Choisir la publication dont les métas seront supprimées."
+
+#: src/Modules/Workflows/Domain/Steps/Actions/Definitions/DeletePostMeta.php:67
+msgid "Select which post will have post meta deleted."
+msgstr "Sélectionner la publication dont les métas de publication seront supprimées."
+
+#: src/Modules/Workflows/Domain/Steps/Actions/Definitions/DeletePost.php:73
+msgid "Choose the post that will be deleted."
+msgstr "Choisir la publication qui sera supprimée."
+
+#: src/Modules/Workflows/Domain/Steps/Actions/Definitions/DeletePost.php:72
+msgid "Post to Delete"
+msgstr "Publication à supprimer"
+
+#: src/Modules/Workflows/Domain/Steps/Actions/Definitions/DeletePost.php:67
+msgid "Select which post will be deleted."
+msgstr "Sélectionner la publication qui sera supprimée."
+
+#: src/Modules/Workflows/Domain/Steps/Actions/Definitions/DeactivatePostWorkflow.php:96
+msgid "Workflow to Deactivate"
+msgstr "Flux de travail à désactiver"
+
+#: src/Modules/Workflows/Domain/Steps/Actions/Definitions/DeactivatePostWorkflow.php:76
+msgid "Choose the post that will have its workflow deactivated."
+msgstr "Choisir la publication dont le flux de travail sera désactivé."
+
+#: src/Modules/Workflows/Domain/Steps/Actions/Definitions/DeactivatePostWorkflow.php:70
+msgid "Select which post will have its workflow deactivated."
+msgstr "Sélectionner la publication dont le flux de travail sera désactivé."
+
+#: src/Modules/Workflows/Domain/Steps/Actions/Definitions/Conditional.php:39
+msgid "This step allows you to continue the workflow only if certain conditions are met. It is not required to have both a True and a False option."
+msgstr "Cette étape vous permet de poursuivre le flux de travail uniquement si certaines conditions sont satisfaites. Il n’est pas nécessaire d’avoir une option « Vrai » et une option « Faux »."
+
+#: src/Modules/Workflows/Domain/Steps/Actions/Definitions/Conditional.php:34
+msgid "Conditional"
+msgstr "Conditionnel"
+
+#: src/Modules/Workflows/Domain/Steps/Actions/Definitions/ChangePostStatus.php:73
+msgid "Choose the post that will be moved to a different status."
+msgstr "Choisir la publication qui sera déplacée vers un état différent."
+
+#: src/Modules/Workflows/Domain/Steps/Actions/Definitions/ChangePostStatus.php:67
+msgid "Select which post will be moved to a different status."
+msgstr "Sélectionner la publication qui sera déplacée vers un état différent."
+
+#: src/Modules/Workflows/Domain/Steps/Actions/Definitions/AppendDebugLog.php:100
+msgid "Debug output > Message"
+msgstr "Résultats de débogage > message"
+
+#: src/Modules/Workflows/Domain/Steps/Actions/Definitions/AddPostTerm.php:73
+msgid "Choose the post that will have its terms added."
+msgstr "Choisir la publication pour laquelle les termes seront ajoutés."
+
+#: src/Modules/Workflows/Domain/Steps/Actions/Definitions/AddPostTerm.php:67
+msgid "Select which post will have terms added."
+msgstr "Sélectionner la publication pour laquelle des termes seront ajoutées."
+
+#: src/Modules/Workflows/Domain/Steps/Actions/Definitions/AddPostMeta.php:94
+msgid "If enabled, only one meta value will be allowed. If disabled, multiple meta values can be added as an array."
+msgstr "Si est activée, une seule valeur méta sera autorisée. Si elle est désactivée, plusieurs valeurs méta peuvent être ajoutées sous la forme d’un tableau."
+
+#: src/Modules/Workflows/Domain/Steps/Actions/Definitions/AddPostMeta.php:73
+msgid "Choose the post that will have its meta added."
+msgstr "Choisir la publication pour laquelle les métas seront ajoutées."
+
+#: src/Modules/Workflows/Domain/Steps/Actions/Definitions/AddPostMeta.php:72
+msgid "Post to Add Meta"
+msgstr "Publication à ajouter les métas"
+
+#: src/Modules/Workflows/Domain/Steps/Actions/Definitions/AddPostMeta.php:67
+msgid "Select which post will have post meta added."
+msgstr "Sélectionner la publication pour laquelle des métas de publication seront ajoutées."
+
+#: src/Modules/Workflows/Domain/Steps/Actions/Definitions/AddPostMeta.php:66
+#: src/Modules/Workflows/Domain/Steps/Actions/Definitions/AddPostTerm.php:66
+#: src/Modules/Workflows/Domain/Steps/Actions/Definitions/ChangePostStatus.php:66
+#: src/Modules/Workflows/Domain/Steps/Actions/Definitions/DeletePost.php:66
+#: src/Modules/Workflows/Domain/Steps/Actions/Definitions/DeletePostMeta.php:66
+#: src/Modules/Workflows/Domain/Steps/Actions/Definitions/DuplicatePost.php:66
+#: src/Modules/Workflows/Domain/Steps/Actions/Definitions/RemovePostTerm.php:66
+#: src/Modules/Workflows/Domain/Steps/Actions/Definitions/SetPostTerm.php:66
+#: src/Modules/Workflows/Domain/Steps/Actions/Definitions/StickPost.php:66
+#: src/Modules/Workflows/Domain/Steps/Actions/Definitions/UnstickPost.php:66
+#: src/Modules/Workflows/Domain/Steps/Actions/Definitions/UpdatePost.php:66
+#: src/Modules/Workflows/Domain/Steps/Actions/Definitions/UpdatePostMeta.php:66
+msgid "Target Post"
+msgstr "Publication cible"
+
+#: src/Modules/Workflows/Controllers/ScheduledActions.php:357
+msgid "Schedule step is required for this workflow."
+msgstr "L’étape de planification est obligatoire pour ce flux de travail."
+
+#: src/Modules/Workflows/Controllers/PastDueActions.php:155
+msgid "[PublishPress Future] Past-due Actions Found"
+msgstr "[PublishPress Future] actions échues trouvées"
+
+#. translators: %s is the admin URL to the scheduled actions page
+#: src/Modules/Workflows/Controllers/PastDueActions.php:148
+msgid ""
+"You have past-due scheduled actions in PublishPress Future.\n"
+"\n"
+"Please check them at %s"
+msgstr ""
+"Vous avez des actions programmées échues dans PublishPress Future.\n"
+"\n"
+"Veuillez les vérifier sur %s"
+
+#: src/Modules/Workflows/Controllers/PastDueActions.php:118
+msgid "Check and warn about past-due actions"
+msgstr "Vérifier et avertir des actions échues"
+
+#: src/Modules/Workflows/Domain/Steps/Actions/Definitions/SendRay.php:34
+msgid "Send to Ray"
+msgstr "Envoyer à Ray"
+
+#: src/Modules/Workflows/Domain/Steps/Actions/Definitions/DeactivatePostWorkflow.php:75
+msgid "Post to Deactivate Workflow"
+msgstr "Publication pour laquelle désactiver le flux de travail"
+
+#: src/Modules/Workflows/Domain/Steps/Actions/Definitions/ChangePostStatus.php:72
+msgid "Post to Change Status"
+msgstr "Publication pour la quelle modifier l’état"
+
+#: src/Modules/Workflows/Domain/Steps/Actions/Definitions/AddPostTerm.php:72
+msgid "Post to Add Terms"
+msgstr "Publication pour laquelle ajouter des termes"
+
+#: src/Modules/Workflows/Domain/Steps/Actions/Definitions/DeletePostMeta.php:72
+msgid "Post to Delete Meta"
+msgstr "Publication pour la quelle supprimer les métas"
+
+#: src/Modules/Workflows/Domain/Steps/Actions/Definitions/UpdatePostMeta.php:72
+msgid "Post to Update Meta"
+msgstr "Publication pour la quelle mettre à jour les métas"
+
+#: src/Modules/Workflows/Domain/Steps/Actions/Definitions/SendRay.php:39
+msgid "This step transmits the workflow's data to Ray (by Spatie)."
+msgstr "Cette étape transmet les données du flux de travail à Ray (de Spatie)."
+
+#: src/Modules/Workflows/Domain/Steps/Actions/Definitions/AppendDebugLog.php:34
+msgid "Send to debug log"
+msgstr "Envoyer au journal de débogage"
+
+#: src/Views/menu-display.php:306
+msgid "Attributes"
+msgstr "Attributs"
+
+#: src/Views/menu-display.php:294
+msgid "Wrapper Class"
+msgstr "Classe du conteneur"
+
+#: src/Views/menu-display.php:263
+msgid "Shortcode Wrapper"
+msgstr "Conteneur du code court"
+
+#: src/Modules/Workflows/Rest/RestApiV1.php:92
+msgid "The post type"
+msgstr "Le type de publication"
+
+#: src/Modules/Workflows/Domain/Steps/Triggers/Definitions/OnPostStatusChange.php:39
+msgid "This trigger activates when a post status changes."
+msgstr "Ce déclencheur s’active lorsque l’état d’une publication change."
+
+#: src/Modules/Workflows/Domain/Steps/Triggers/Definitions/OnPostStatusChange.php:34
+msgid "Post status changed"
+msgstr "État de la publication modifié"
+
+#: src/Modules/Workflows/Domain/Steps/Triggers/Definitions/OnPostMetaChange.php:180
+msgid "The meta value before the change."
+msgstr "La valeur méta avant la modification."
+
+#: src/Modules/Workflows/Domain/Steps/Triggers/Definitions/OnPostMetaChange.php:174
+msgid "The new meta value."
+msgstr "La nouvelle valeur méta."
+
+#: src/Modules/Workflows/Domain/Steps/Triggers/Definitions/OnPostMetaChange.php:168
+msgid "The meta key that was changed."
+msgstr "La clé méta qui a été modifiée."
+
+#: src/Modules/Workflows/Domain/Steps/Triggers/Definitions/OnPostMetaChange.php:144
+msgid "The post that triggered this action."
+msgstr "La publication qui a déclenché cette action."
+
+#: src/Modules/Workflows/Domain/Steps/Triggers/Definitions/OnPostMetaChange.php:96
+msgid "Meta keys"
+msgstr "Clés méta"
+
+#: src/Modules/Workflows/Domain/Steps/Triggers/Definitions/OnPostMetaChange.php:34
+msgid "Post meta changed"
+msgstr "Méta de la publication modifiée"
+
+#: src/Modules/Workflows/Domain/Steps/Triggers/Definitions/OnPostAuthorChange.php:67
+#: src/Modules/Workflows/Domain/Steps/Triggers/Definitions/OnPostCreate.php:67
+#: src/Modules/Workflows/Domain/Steps/Triggers/Definitions/OnPostMetaChange.php:67
+#: src/Modules/Workflows/Domain/Steps/Triggers/Definitions/OnPostPublish.php:67
+#: src/Modules/Workflows/Domain/Steps/Triggers/Definitions/OnPostRowAction.php:70
+#: src/Modules/Workflows/Domain/Steps/Triggers/Definitions/OnPostSave.php:70
+#: src/Modules/Workflows/Domain/Steps/Triggers/Definitions/OnPostSchedule.php:67
+#: src/Modules/Workflows/Domain/Steps/Triggers/Definitions/OnPostStatusChange.php:67
+#: src/Modules/Workflows/Domain/Steps/Triggers/Definitions/OnPostUpdate.php:67
+#: src/Modules/Workflows/Domain/Steps/Triggers/Definitions/OnPostWorkflowEnable.php:85
+#: src/Modules/Workflows/Domain/Steps/Triggers/Definitions/OnTermsAdded.php:67
+msgid "Specify the criteria for posts that will trigger this action."
+msgstr "Spécifier les critères pour les publications qui déclencheront cette action."
+
+#: src/Modules/Workflows/Domain/Steps/Actions/Definitions/SendEmail.php:86
+msgid "A comma-separated list of email addresses to send the message to."
+msgstr "Une liste d’adresses e-mail séparées par des virgules à laquelle envoyer le message."
+
+#: src/Modules/Workflows/Domain/Steps/Actions/Definitions/SendEmail.php:80
+msgid "The email message configuration"
+msgstr "La configuration du message e-mail"
+
+#: src/Modules/Workflows/Domain/Steps/Actions/Definitions/SendEmail.php:79
+msgid "Email Message"
+msgstr "Message e-mail"
+
+#: src/Modules/Workflows/Domain/Steps/Actions/Definitions/UpdatePostMeta.php:156
+msgid "The ID of the meta updated for the post."
+msgstr "L’ID de la méta mise à jour pour la publication."
+
+#: src/Modules/Workflows/Domain/Steps/Actions/Definitions/UpdatePostMeta.php:100
+msgid "The meta value to update for the post."
+msgstr "La valeur méta à mettre à jour pour la publication."
+
+#: src/Modules/Workflows/Domain/Steps/Actions/Definitions/UpdatePostMeta.php:94
+msgid "The meta key to update for the post."
+msgstr "La clé méta à mettre à jour pour la publication."
+
+#: src/Modules/Workflows/Domain/Steps/Actions/Definitions/UpdatePostMeta.php:88
+msgid "The meta to update for the post."
+msgstr "La méta à mettre à jour pour la publication."
+
+#: src/Modules/Workflows/Domain/Steps/Actions/Definitions/DeletePostMeta.php:88
+msgid "The meta to delete from the post."
+msgstr "La méta à supprimer de la publication."
+
+#: src/Modules/Workflows/Domain/Steps/Actions/Definitions/AddPostMeta.php:163
+#: src/Modules/Workflows/Domain/Steps/Actions/Definitions/DeletePostMeta.php:156
+msgid "The ID of the meta added to the post."
+msgstr "L’ID de la méta ajoutée à la publication."
+
+#: src/Modules/Workflows/Domain/Steps/Actions/Definitions/AddPostMeta.php:106
+#: src/Modules/Workflows/Domain/Steps/Actions/Definitions/DeletePostMeta.php:99
+#: src/Modules/Workflows/Domain/Steps/Actions/Definitions/UpdatePostMeta.php:99
+msgid "Meta value"
+msgstr "Valeur de méta"
+
+#: src/Modules/Workflows/Domain/Steps/Actions/Definitions/AddPostMeta.php:93
+msgid "Is single"
+msgstr "Est unique"
+
+#: src/Modules/Workflows/Domain/Steps/Actions/Definitions/AddPostMeta.php:87
+#: src/Modules/Workflows/Domain/Steps/Actions/Definitions/DeletePostMeta.php:87
+#: src/Modules/Workflows/Domain/Steps/Actions/Definitions/UpdatePostMeta.php:87
+msgid "Meta"
+msgstr "Méta"
+
+#: src/Modules/Workflows/Domain/Steps/Triggers/Definitions/OnPostMetaChange.php:173
+msgid "New meta value"
+msgstr "Nouvelle valeur de métadonnées"
+
+#: src/Modules/Workflows/Domain/Steps/Triggers/Definitions/OnPostMetaChange.php:90
+msgid "Meta settings"
+msgstr "Réglages des métadonnées"
+
+#: src/Modules/Workflows/Domain/Steps/Actions/Definitions/DeletePostMeta.php:34
+msgid "Delete post meta"
+msgstr "Supprimer les métadonnées de la publication"
+
+#: src/Modules/Workflows/Domain/Steps/Actions/Definitions/AddPostMeta.php:34
+msgid "Add post meta"
+msgstr "Ajouter les métadonnées de la publication"
+
+#: src/Modules/Workflows/Domain/Steps/Actions/Definitions/AddPostMeta.php:88
+msgid "The meta to add to the post."
+msgstr "La méta à ajouter à la publication."
+
+#: src/Modules/Workflows/Domain/Steps/Actions/Definitions/DeletePostMeta.php:39
+msgid "This step deletes post meta from a post."
+msgstr "Cette étape supprime les métadonnées de une publication."
+
+#: src/Modules/Workflows/Domain/Steps/Actions/Definitions/AddPostMeta.php:39
+msgid "This step adds post meta to a post."
+msgstr "Cette étape ajoute des métadonnées à une publication."
+
+#: src/Modules/Workflows/Domain/Steps/Actions/Definitions/UpdatePostMeta.php:34
+msgid "Update post meta"
+msgstr "Mettre à jour les métadonnées de la publication"
+
+#: src/Modules/Workflows/Domain/Steps/Triggers/Definitions/OnPostMetaChange.php:179
+msgid "Old meta value"
+msgstr "Ancienne valeur de méta"
+
+#: src/Modules/Workflows/Domain/Steps/Triggers/Definitions/OnPostMetaChange.php:162
+msgid "The meta ID."
+msgstr "L’ID de la méta."
+
+#: src/Modules/Workflows/Domain/Steps/Triggers/Definitions/OnPostMetaChange.php:97
+msgid "This field allow you to choose the post meta that will trigger this action."
+msgstr "Ce champ vous permet de choisir la méta de la publication qui déclenchera cette action."
+
+#: src/Modules/Workflows/Domain/Steps/Actions/Definitions/DeletePostMeta.php:100
+msgid "Specify the meta value to delete from the post. If empty, all meta with the same key will be deleted."
+msgstr "Spécifier la valeur méta à supprimer de la publication. Si vide, toutes les métas ayant la même clé seront supprimées."
+
+#: src/Modules/Workflows/Domain/Steps/Actions/Definitions/DeletePostMeta.php:94
+msgid "The meta key to delete from the post."
+msgstr "La clé de méta à supprimer de la publication."
+
+#: src/Modules/Workflows/Domain/Steps/Actions/Definitions/AddPostMeta.php:162
+#: src/Modules/Workflows/Domain/Steps/Actions/Definitions/DeletePostMeta.php:155
+#: src/Modules/Workflows/Domain/Steps/Actions/Definitions/UpdatePostMeta.php:155
+#: src/Modules/Workflows/Domain/Steps/Triggers/Definitions/OnPostMetaChange.php:161
+msgid "Meta ID"
+msgstr "ID de méta"
+
+#: src/Modules/Workflows/Domain/Steps/Actions/Definitions/AddPostMeta.php:107
+msgid "The meta value to add to the post."
+msgstr "La valeur de méta à ajouter à la publication."
+
+#: src/Modules/Workflows/Domain/Steps/Actions/Definitions/AddPostMeta.php:101
+msgid "The meta key to add to the post."
+msgstr "La clé de méta à ajouter à la publication."
+
+#: src/Modules/Workflows/Domain/Steps/Actions/Definitions/AddPostMeta.php:100
+#: src/Modules/Workflows/Domain/Steps/Actions/Definitions/DeletePostMeta.php:93
+#: src/Modules/Workflows/Domain/Steps/Actions/Definitions/UpdatePostMeta.php:93
+#: src/Modules/Workflows/Domain/Steps/Triggers/Definitions/OnPostMetaChange.php:167
+msgid "Meta key"
+msgstr "Clé de méta"
+
+#: src/Modules/Workflows/Domain/Steps/Triggers/Definitions/OnPostSchedule.php:34
+msgid "Post is scheduled"
+msgstr "La publication est planifiée"
+
+#: src/Modules/Workflows/Domain/Steps/Triggers/Definitions/OnPostPublish.php:39
+msgid "This trigger activates when a post is published."
+msgstr "Ce déclencheur s’active lorsqu’une publication est publiée."
+
+#: src/Modules/Workflows/Domain/Steps/Triggers/Definitions/OnPostSchedule.php:39
+msgid "This trigger activates when a post is scheduled."
+msgstr "Ce déclencheur s’active lorsqu’une publication est planifiée."
+
+#: src/Modules/Workflows/Domain/Steps/Triggers/Definitions/OnPostPublish.php:34
+msgid "Post is published"
+msgstr "La publication est publiée"
+
+#: src/Modules/Workflows/Domain/Steps/Triggers/Definitions/OnPostMetaChange.php:156
+msgid "The action taken when the meta key is changed: 'added', 'updated' or 'deleted'."
+msgstr "L’action entreprise lorsque la clé méta est modifiée : « ajoutée », « mise à jour » ou « supprimée »."
+
+#: src/Modules/Workflows/Domain/Steps/Triggers/Definitions/OnPostMetaChange.php:39
+msgid "This trigger activates when a post meta field is changed."
+msgstr "Ce déclencheur s’active lorsqu’un champ méta de la publication est modifié."
+
+#: src/Modules/Workflows/Domain/Steps/Triggers/Definitions/OnPostMetaChange.php:91
+msgid "Specify the criteria for the meta to watch for changes."
+msgstr "Spécifiez les critères pour les métadonnées à surveiller pour les modifications."
+
+#: src/Modules/Workflows/Domain/Steps/Actions/Definitions/UpdatePostMeta.php:39
+msgid "This step updates post meta for a post."
+msgstr "Cette étape met à jour les métadonnées pour une publication."
+
+#: src/Views/menu-debug-log.php:179 assets/js/backupPanel.js:779
+msgid "Download"
+msgstr "Télécharger"
+
+#: src/Modules/Backup/Controllers/BackupAdminPage.php:171
+#: assets/js/backupPanel.js:41 assets/js/backupPanel.js:480
+#: assets/js/backupPanel.js:1220
+msgid "Import"
+msgstr "Importer"
+
+#: src/Modules/Backup/Controllers/BackupAdminPage.php:166
+#: assets/js/backupPanel.js:38 assets/js/backupPanel.js:629
+#: assets/js/backupPanel.js:659
+msgid "Export"
+msgstr "Exporter"
+
+#: src/Views/menu-admin.php:71
+msgid "The label of the checkbox field that will be displayed in the metabox."
+msgstr "Le libellé du champ de la case à cocher qui sera affiché dans la boîte méta."
+
+#: src/Views/menu-admin.php:58
+msgid "Checkbox Field Label"
+msgstr "Libellé du champ de la case à cocher"
+
+#: src/Views/menu-admin.php:49
+msgid "The title of the metabox that will be displayed in the post edit screen."
+msgstr "Le titre de la boîte méta que sera affiché dans l’écran de modification de la publication."
+
+#: src/Views/menu-admin.php:35
+msgid "Metabox Title"
+msgstr "Titre de la boîte méta"
+
+#: src/Views/menu-admin.php:28
+msgid "Metabox"
+msgstr "Boîte méta"
+
+#: src/Modules/Backup/Controllers/BackupRestApi.php:365
+msgid "Failed to import the file. Check the logs for more details."
+msgstr "Échec de l’importation du fichier. Vérifier les journaux pour plus de détails."
+
+#: src/Modules/Backup/Controllers/BackupRestApi.php:196
+msgid "Failed to export the file. Check the logs for more details."
+msgstr "Échec de l’exportation du fichier. Vérifier les journaux pour plus de détails."
+
+#: src/Modules/Backup/Controllers/BackupRestApi.php:144
+msgid "Failed to get workflows. Check the logs for more details."
+msgstr "Échec de la récupération des flux de travail. Vérifier les journaux pour plus de détails."
+
+#: src/Modules/Workflows/Controllers/ManualPostTrigger.php:428
+msgid "Workflow Manual Trigger"
+msgstr "Déclencheur manuel du flux de travail"
+
+#: src/Modules/Workflows/Domain/Steps/Actions/Definitions/SendInSiteNotification.php:128
+#: src/Modules/Workflows/Domain/Steps/Actions/Definitions/UserInteraction.php:118
+#: assets/js/assets_jsx_workflow-editor_components_app_jsx.js:2915
+msgid "Warning"
+msgstr "Avertissement"
+
+#: src/Modules/Workflows/Domain/Steps/Actions/Definitions/SendInSiteNotification.php:120
+#: src/Modules/Workflows/Domain/Steps/Actions/Definitions/UserInteraction.php:110
+#: assets/js/assets_jsx_workflow-editor_components_app_jsx.js:2909
+msgid "Info"
+msgstr "Info"
+
+#: src/Views/menu-debug-log.php:193
+msgid "Debug log copied to clipboard!"
+msgstr "Le journal de débogage est copié dans le presse-papiers !"
+
+#: src/Views/menu-debug-log.php:176
+msgid "Copy Debug Log"
+msgstr "Copier le journal de débogage"
+
+#: src/Views/menu-debug-log.php:85
+msgid "Number of logs to display:"
+msgstr "Nombre de journaux à afficher :"
+
+#: src/Modules/Workflows/Domain/Steps/Actions/Definitions/AppendDebugLog.php:77
+#: assets/js/assets_jsx_workflow-editor_components_app_jsx.js:2935
+msgid "Level"
+msgstr "Niveau"
+
+#: src/Modules/Workflows/Domain/Steps/Actions/Definitions/AppendDebugLog.php:67
+msgid "The message to be sent to the debug log."
+msgstr "Le message à envoyer au journal de débogage."
+
+#: src/Modules/Workflows/Controllers/WorkflowsList.php:787
+msgid "Action Workflow Editor"
+msgstr "Éditeur de flux de travail d’action"
+
+#: src/Modules/Expirator/Models/ExpirationActionsModel.php:152
+msgid "Published"
+msgstr "Publié"
+
+#: src/Modules/Debug/Controllers/Controller.php:106
+msgid "You do not have sufficient permissions to access this page."
+msgstr "Vous n’avez pas les droits suffisants pour accéder à cette page."
+
+#: src/Modules/Debug/Controllers/Controller.php:111
+msgid "Invalid nonce."
+msgstr "Nonce invalide."
+
+#: src/Modules/Workflows/Domain/Steps/Actions/Definitions/AppendDebugLog.php:39
+msgid "This step transmits the workflow's data to the debug log."
+msgstr "Cette étape transmet les données du flux de travail au journal de débogage."
+
+#: src/Modules/Workflows/Domain/Steps/Actions/Definitions/UserInteraction.php:131
+#: src/Modules/Workflows/Domain/Steps/Actions/Definitions/UserInteraction.php:203
+#: assets/js/assets_jsx_workflow-editor_components_app_jsx.js:10721
+msgid "Options"
+msgstr "Options"
+
+#: src/Modules/Workflows/Controllers/WorkflowEditor.php:208
+msgid "Back"
+msgstr "Retour"
+
+#: src/Modules/Workflows/Domain/Steps/Actions/Definitions/SendRay.php:72
+#: src/Modules/Workflows/Domain/Steps/Actions/Definitions/SendRay.php:107
+msgid "Data to output"
+msgstr "Données vers la sortie"
+
+#: src/Modules/Workflows/Domain/Steps/Triggers/Definitions/OnCustomAction.php:85
+msgid "Priority"
+msgstr "Priorité"
+
+#: src/Modules/Workflows/Domain/Steps/Actions/Definitions/ScheduleDelay.php:100
+msgid "Unique ID Expression"
+msgstr "Expression de l’ID unique"
+
+#: src/Modules/Workflows/Domain/Steps/Actions/Definitions/ScheduleDelay.php:75
+msgid "When to run"
+msgstr "Quand exécuter"
+
+#: src/Modules/Workflows/Domain/Steps/Actions/Definitions/Conditional.php:66
+#: assets/js/assets_jsx_workflow-editor_components_app_jsx.js:1246
+msgid "Condition"
+msgstr "Condition"
+
+#: src/Views/tabs-future-actions.php:32 assets/js/backupPanel.js:592
+#: assets/js/backupPanel.js:1207 assets/js/blockEditor.js:3291
+#: assets/js/bulkEdit.js:3291 assets/js/classicEditor.js:3291
+#: assets/js/quickEdit.js:3291 assets/js/settingsGeneral.js:3005
+#: assets/js/settingsPostTypes.js:3005
+msgid "Notifications"
+msgstr "Notifications"
+
+#: src/Views/menu-general.php:83
+msgid "Permissions"
+msgstr "Droits"
+
+#: src/Views/menu-advanced.php:51
+msgid "Enable experimental features that are still in development and may not be fully functional."
+msgstr "Activer les fonctionnalités expérimentales qui sont encore en cours de développement et qui peuvent ne pas être totalement fonctionnelles."
+
+#: src/Views/menu-advanced.php:49
+msgid "Enable experimental features"
+msgstr "Activer les fonctionnalités expérimentales"
+
+#: src/Views/menu-advanced.php:40
+msgid "Experimental Features"
+msgstr "Fonctionnalités expérimentales"
+
+#: src/Modules/Workflows/Views/editor.html.php:18
+msgid "You need to enable JavaScript to run this app."
+msgstr "Vous devez activer JavaScript pour utiliser cette application."
+
+#: src/Modules/Workflows/Views/editor.html.php:13
+msgid "Loading the workflow editor..."
+msgstr "Chargement de l’éditeur de flux de travail en cours…"
+
+#: src/Modules/Workflows/Rest/RestApiV1.php:255
+#: src/Modules/Workflows/Rest/RestApiV1.php:281
+#: src/Modules/Workflows/Rest/RestApiV1.php:379
+msgid "Workflow not found"
+msgstr "Flux de travail non trouvé"
+
+#: src/Modules/Workflows/Rest/RestApiV1.php:200
+msgid "The post ID"
+msgstr "L’ID de la publication"
+
+#: src/Modules/Workflows/Rest/RestApiV1.php:177
+msgid "The taxonomy name"
+msgstr "Le nom de la taxonomie"
+
+#: src/Modules/Workflows/Rest/RestApiV1.php:68
+#: src/Modules/Workflows/Rest/RestApiV1.php:131
+#: src/Modules/Workflows/Rest/RestApiV1.php:154
+msgid "The ID of the workflow"
+msgstr "L’ID du flux de travail"
+
+#: src/Modules/Workflows/Models/StepTypesModel.php:164
+msgid "Messages"
+msgstr "Messages"
+
+#: src/Modules/Workflows/Models/StepTypesModel.php:155
+msgid "Data Query"
+msgstr "Requête de données"
+
+#: src/Modules/Workflows/Models/StepTypesModel.php:137
+msgid "Asynchronous"
+msgstr "Asynchrone"
+
+#: src/Modules/Workflows/Models/StepTypesModel.php:128
+msgid "Flow Control"
+msgstr "Contrôler le flux"
+
+#: src/Modules/Workflows/Models/StepTypesModel.php:119
+#: assets/js/assets_jsx_workflow-editor_components_app_jsx.js:17991
+msgid "Site"
+msgstr "Site"
+
+#: src/Modules/Workflows/Domain/Steps/Triggers/Definitions/OnLegacyActionTrigger.php:116
+msgid "Action Post"
+msgstr "Publication de l’action"
+
+#: src/Modules/Workflows/Domain/Steps/Triggers/Definitions/OnPostSave.php:39
+msgid "This trigger activates whenever a post is saved, regardless of whether it's newly created, imported, or updated."
+msgstr "Ce déclencheur s’active à chaque fois qu’une publication est enregistrée, qu’elle soit nouvellement créée, importée ou mise à jour."
+
+#: src/Modules/Workflows/Domain/Steps/Triggers/Definitions/OnPostSave.php:34
+msgid "Post is saved"
+msgstr "La publication a été enregistrée"
+
+#: src/Modules/Workflows/Domain/Steps/Triggers/Definitions/OnPostAuthorChange.php:117
+#: src/Modules/Workflows/Domain/Steps/Triggers/Definitions/OnPostStatusChange.php:112
+#: src/Modules/Workflows/Domain/Steps/Triggers/Definitions/OnPostUpdate.php:112
+msgid "The post that was saved, with the old properties."
+msgstr "La publication qui a été enregistrée avec les vieilles propriétés."
+
+#: src/Modules/Workflows/Domain/Steps/Triggers/Definitions/OnPostUpdate.php:39
+msgid "This trigger activates when an existing post is updated."
+msgstr "Ce déclencheur s’active lorsqu’une publication existante est mise à jour."
+
+#: src/Modules/Workflows/Domain/Steps/Triggers/Definitions/OnPostUpdate.php:34
+msgid "Post is updated"
+msgstr "La publication a été mise a jour"
+
+#: src/Modules/Workflows/Domain/Steps/Triggers/Definitions/OnPostAuthorChange.php:123
+#: src/Modules/Workflows/Domain/Steps/Triggers/Definitions/OnPostMetaChange.php:126
+#: src/Modules/Workflows/Domain/Steps/Triggers/Definitions/OnPostSave.php:115
+#: src/Modules/Workflows/Domain/Steps/Triggers/Definitions/OnPostStatusChange.php:118
+#: src/Modules/Workflows/Domain/Steps/Triggers/Definitions/OnPostUpdate.php:118
+#: src/Modules/Workflows/Domain/Steps/Triggers/Definitions/OnPostWorkflowEnable.php:130
+msgid "The post that was saved, with the new properties."
+msgstr "La publication qui a été enregistrée avec les nouvelles propriétés."
+
+#: src/Modules/Workflows/Domain/Steps/Triggers/Definitions/OnPostMetaChange.php:125
+#: src/Modules/Workflows/Domain/Steps/Triggers/Definitions/OnPostSave.php:114
+#: src/Modules/Workflows/Domain/Steps/Triggers/Definitions/OnPostWorkflowEnable.php:129
+msgid "Saved post"
+msgstr "Publication enregistrée"
+
+#: src/Modules/Workflows/Domain/Steps/Triggers/Definitions/OnPostWorkflowEnable.php:76
+msgid "The label of the checkbox that enables the trigger."
+msgstr "Le libellé de la case à cocher qui active le déclencheur."
+
+#: src/Modules/Workflows/Domain/Steps/Triggers/Definitions/OnPostWorkflowEnable.php:75
+msgid "Checkbox label"
+msgstr "Libellé de la case à cocher"
+
+#: src/Modules/Workflows/Domain/Steps/Triggers/Definitions/OnPostWorkflowEnable.php:39
+msgid "This trigger activates when the option is manually enabled. It can be enabled via the post editing screen or the Quick Edit panel."
+msgstr "Ce déclencheur s’active lorsque l’option est activée manuellement. Il peut être activé à partir de l’écran de modification de la publication ou du panneau de « Modification rapide »."
+
+#: src/Modules/Workflows/Domain/Steps/Triggers/Definitions/OnInit.php:39
+msgid "This trigger activates upon site initialization."
+msgstr "Ce déclencheur est activé lors de l’initialisation du site."
+
+#: src/Modules/Workflows/Domain/Steps/Triggers/Definitions/OnInit.php:34
+msgid "On site init"
+msgstr "Lors de l’initialisation du site"
+
+#: src/Modules/Workflows/Domain/Steps/Triggers/Definitions/OnAdminInit.php:39
+msgid "This trigger activates upon the initialization of the admin site."
+msgstr "Ce déclencheur s’active lors de l’initialisation du site d’administration."
+
+#: src/Modules/Workflows/Domain/Steps/Actions/Definitions/SendRay.php:85
+msgid "Color"
+msgstr "Couleur"
+
+#: src/Modules/Workflows/Domain/Steps/Actions/Definitions/SendRay.php:80
+#: assets/js/assets_jsx_workflow-editor_components_app_jsx.js:2458
+msgid "Label"
+msgstr "Libellé"
+
+#: src/Modules/Workflows/Domain/Steps/Actions/Definitions/SendRay.php:67
+msgid "The data to be sent to Ray."
+msgstr "Les données à envoyer à Ray."
+
+#: src/Modules/Workflows/Domain/Steps/Actions/Definitions/AppendDebugLog.php:66
+#: src/Modules/Workflows/Domain/Steps/Actions/Definitions/AppendDebugLog.php:99
+#: src/Modules/Workflows/Domain/Steps/Actions/Definitions/SendRay.php:66
+msgid "Debug output"
+msgstr "Résultats de débogage"
+
+#: src/Modules/Mcp/Services/PostTypeSettingsService.php:118
+#: src/Modules/Workflows/Domain/Steps/Triggers/Definitions/OnSchedule.php:72
+msgid "Date offset"
+msgstr "Décalage de date"
+
+#: src/Modules/Workflows/Domain/Steps/Actions/Definitions/ScheduleDelay.php:70
+msgid "A scheduled delay between steps."
+msgstr "Un délai planifié entre les étapes."
+
+#: src/Modules/Workflows/Domain/Steps/Actions/Definitions/ScheduleDelay.php:69
+#: src/Modules/Workflows/Domain/Steps/Triggers/Definitions/OnSchedule.php:66
+msgid "Schedule"
+msgstr "Planifier"
+
+#: src/Modules/Workflows/Domain/Steps/Actions/Definitions/QueryPosts.php:115
+#: src/Modules/Workflows/Domain/Steps/Actions/Definitions/QueryPosts.php:128
+msgid "The posts found following the criteria of the query."
+msgstr "Les publications trouvées suivant les critères de la requête."
+
+#: src/Modules/Workflows/Domain/Steps/Triggers/Definitions/OnPostAuthorChange.php:128
+#: src/Modules/Workflows/Domain/Steps/Triggers/Definitions/OnPostMetaChange.php:131
+#: src/Modules/Workflows/Domain/Steps/Triggers/Definitions/OnPostMetaChange.php:149
+#: src/Modules/Workflows/Domain/Steps/Triggers/Definitions/OnPostPublish.php:123
+#: src/Modules/Workflows/Domain/Steps/Triggers/Definitions/OnPostRowAction.php:154
+#: src/Modules/Workflows/Domain/Steps/Triggers/Definitions/OnPostSchedule.php:123
+#: src/Modules/Workflows/Domain/Steps/Triggers/Definitions/OnPostStatusChange.php:123
+#: src/Modules/Workflows/Domain/Steps/Triggers/Definitions/OnPostUpdate.php:123
+#: src/Modules/Workflows/Domain/Steps/Triggers/Definitions/OnPostWorkflowEnable.php:135
+#: src/Modules/Workflows/Domain/Steps/Triggers/Definitions/OnTermsAdded.php:157
+#: assets/js/assets_jsx_workflow-editor_components_app_jsx.js:5387
+#: assets/js/assets_jsx_workflow-editor_components_app_jsx.js:5635
+msgid "Post ID"
+msgstr "ID de la publication"
+
+#: src/Modules/Workflows/Domain/Steps/Actions/Definitions/QueryPosts.php:75
+msgid "The query defines the posts that will be retrieved by this action."
+msgstr "La requête définit les publications qui seront récupérées par cette action."
+
+#: src/Modules/Workflows/Domain/Steps/Actions/Definitions/QueryPosts.php:74
+msgid "Post query"
+msgstr "Requête de publication"
+
+#: src/Modules/Workflows/Domain/Steps/Actions/Definitions/QueryPosts.php:39
+msgid "This step defines the posts that will be passed to the next step in the workflow."
+msgstr "Cette étape définit les publications qui seront transmises à l’action suivante dans le flux de travail."
+
+#: src/Modules/Workflows/Domain/Steps/Actions/Definitions/QueryPosts.php:34
+msgid "Query posts"
+msgstr "Requête de publications"
+
+#: src/Modules/Workflows/Domain/Steps/Actions/Definitions/Conditional.php:153
+msgid "False"
+msgstr "Faux"
+
+#: src/Modules/Workflows/Domain/Steps/Actions/Definitions/Conditional.php:149
+msgid "True"
+msgstr "Vrai"
+
+#: src/Modules/Workflows/Domain/Steps/Actions/Definitions/Conditional.php:126
+msgid "Branch"
+msgstr "Branche"
+
+#: src/Modules/Workflows/Domain/Steps/Actions/Definitions/Conditional.php:76
+msgid "The conditions that must be met for deciding which branch to take."
+msgstr "Les conditions qui doivent être satisfaites pour décider de la branche à prendre."
+
+#: src/Modules/Workflows/Domain/Steps/Actions/Definitions/Conditional.php:75
+#: src/Modules/Workflows/Domain/Steps/Actions/Definitions/Conditional.php:101
+#: src/Modules/Workflows/Domain/Steps/Actions/Definitions/Conditional.php:102
+msgid "Conditions"
+msgstr "Conditions"
+
+#: src/Modules/Workflows/Domain/Steps/Actions/Definitions/SendEmail.php:94
+#: src/Modules/Workflows/Domain/Steps/Actions/Definitions/SendEmail.php:144
+#: src/Modules/Workflows/Domain/Steps/Actions/Definitions/SendInSiteNotification.php:99
+#: src/Modules/Workflows/Domain/Steps/Actions/Definitions/SendInSiteNotification.php:163
+#: src/Modules/Workflows/Domain/Steps/Actions/Definitions/SendInSiteNotification.php:179
+#: src/Modules/Workflows/Domain/Steps/Actions/Definitions/UserInteraction.php:89
+#: src/Modules/Workflows/Domain/Steps/Actions/Definitions/UserInteraction.php:175
+#: src/Modules/Workflows/Domain/Steps/Actions/Definitions/UserInteraction.php:191
+msgid "Subject"
+msgstr "Sujet"
+
+#: src/Modules/Workflows/Domain/Steps/Actions/Definitions/SendEmail.php:85
+#: src/Modules/Workflows/Domain/Steps/Actions/Definitions/SendEmail.php:127
+#: src/Modules/Workflows/Domain/Steps/Actions/Definitions/SendEmail.php:132
+#: src/Modules/Workflows/Domain/Steps/Actions/Definitions/SendEmail.php:138
+#: src/Modules/Workflows/Domain/Steps/Actions/Definitions/SendInSiteNotification.php:79
+#: src/Modules/Workflows/Domain/Steps/Actions/Definitions/SendInSiteNotification.php:158
+#: src/Modules/Workflows/Domain/Steps/Actions/Definitions/SendInSiteNotification.php:173
+msgid "Recipient"
+msgstr "Destinataire"
+
+#: src/Modules/Workflows/Domain/Steps/Actions/Definitions/SendEmail.php:52
+msgid "This step dispatches a message via email."
+msgstr "Cette étape envoie un message par e-mail."
+
+#: src/Modules/Workflows/Domain/Steps/Actions/Definitions/SendEmail.php:24
+#: src/Modules/Workflows/Domain/Steps/Actions/Definitions/SendInSiteNotification.php:24
+msgid "This is a message sent by PublishPress Workflow: {{global.workflow.title}}."
+msgstr "Ceci est un message envoyé par le flux de travail de PublishPress : {{global.workflow.title}}."
+
+#: src/Modules/Workflows/Domain/Steps/Actions/Definitions/SendEmail.php:19
+#: src/Modules/Workflows/Domain/Steps/Actions/Definitions/SendInSiteNotification.php:19
+#: src/Modules/Workflows/Domain/Steps/Actions/Definitions/UserInteraction.php:91
+msgid "PublishPress Workflow: {{global.workflow.title}}"
+msgstr "Flux de travail de PublishPress : {{global.workflow.title}}"
+
+#: src/Modules/Workflows/Domain/Steps/Actions/Definitions/UnstickPost.php:39
+msgid "This step unsticks a post."
+msgstr "Cette étape désépingle une publication."
+
+#: src/Modules/Workflows/Domain/Steps/Actions/Definitions/UnstickPost.php:34
+msgid "Unstick post"
+msgstr "Désépingler publication"
+
+#: src/Modules/Workflows/Domain/Steps/Actions/Definitions/SetPostTerm.php:85
+msgid "The terms that will be added to the posts after removing all the others."
+msgstr "Les termes qui seront ajoutés aux publications après avoir retiré tous les autres."
+
+#: src/Modules/Workflows/Domain/Steps/Actions/Definitions/SetPostTerm.php:84
+msgid "New terms"
+msgstr "Nouveaux termes"
+
+#: src/Modules/Workflows/Domain/Steps/Actions/Definitions/SetPostTerm.php:39
+msgid "This step removes the current taxonomy terms and adds new terms."
+msgstr "Cette étape retire les termes de la taxonomie actuelle et en ajoute de nouveaux."
+
+#: src/Modules/Workflows/Domain/Steps/Actions/Definitions/RemovePostTerm.php:97
+msgid "Remove all terms"
+msgstr "Retirer tous les termes"
+
+#: src/Modules/Workflows/Domain/Steps/Actions/Definitions/RemovePostTerm.php:85
+#: src/Modules/Workflows/Domain/Steps/Actions/Definitions/RemovePostTerm.php:91
+msgid "The terms that will be removed from the posts."
+msgstr "Les termes qui seront retirés des publications."
+
+#: src/Modules/Workflows/Domain/Steps/Actions/Definitions/RemovePostTerm.php:84
+msgid "Terms to remove"
+msgstr "Termes à retirer"
+
+#: src/Modules/Workflows/Domain/Steps/Actions/Definitions/RemovePostTerm.php:39
+msgid "This step removes current taxonomy terms."
+msgstr "Cette étape retire les termes de la taxonomie actuelle."
+
+#: src/Modules/Workflows/Domain/Steps/Actions/Definitions/AddPostTerm.php:88
+#: src/Modules/Workflows/Domain/Steps/Actions/Definitions/AddPostTerm.php:94
+#: src/Modules/Workflows/Domain/Steps/Actions/Definitions/SetPostTerm.php:94
+msgid "The terms that will be added to the posts."
+msgstr "Les termes qui seront ajoutés aux publications."
+
+#: src/Modules/Workflows/Domain/Steps/Actions/Definitions/AddPostTerm.php:87
+msgid "Extra terms"
+msgstr "Termes supplémentaires"
+
+#: src/Modules/Workflows/Domain/Steps/Actions/Definitions/AddPostTerm.php:39
+msgid "This step keeps the current taxonomy terms and adds additional terms."
+msgstr "Cette étape maintient les termes de la taxonomie actuelle et ajoute des termes supplémentaires."
+
+#: src/Modules/Workflows/Domain/Steps/Actions/Definitions/AddPostTerm.php:34
+msgid "Add extra terms to post"
+msgstr "Ajouter des termes supplémentaires à la publication"
+
+#: src/Modules/Workflows/Domain/Steps/Actions/Definitions/StickPost.php:39
+msgid "This step sticks a post."
+msgstr "Cette étape épingle une publication."
+
+#: src/Modules/Workflows/Domain/Steps/Actions/Definitions/DeletePost.php:39
+msgid "This step deletes a post."
+msgstr "Cette étape supprime une publication."
+
+#: src/Modules/Workflows/Domain/Steps/Actions/Definitions/DeletePost.php:34
+msgid "Delete post"
+msgstr "Supprimer la publication"
+
+#: src/Modules/Workflows/Domain/Steps/Actions/Definitions/DeactivatePostWorkflow.php:127
+#: assets/js/assets_jsx_workflow-editor_components_app_jsx.js:18000
+msgid "Workflow"
+msgstr "Flux de travail"
+
+#: src/Modules/Workflows/Domain/Steps/Actions/Definitions/DeactivatePostWorkflow.php:39
+msgid "This step enables you to deactivate the \"Manually enabled via checkbox\" workflow after use."
+msgstr "Cette étape vous permet désactiver le flux de travail « Activé manuellement via une case à cocher » après l’utilisation."
+
+#: src/Modules/Workflows/Domain/Steps/Actions/Definitions/ChangePostStatus.php:88
+#: src/Modules/Workflows/Domain/Steps/Actions/Definitions/ChangePostStatus.php:94
+msgid "The new status that the post will be moved to."
+msgstr "Le nouvel état dans lequel la publication sera déplacée."
+
+#: src/Modules/Workflows/Domain/Steps/Actions/Definitions/ChangePostStatus.php:39
+msgid "This step transitions a post to a different status."
+msgstr "Cette étape fait passer une publication à un état différent."
+
+#: src/Modules/Workflows/Domain/Steps/Actions/Definitions/ChangePostStatus.php:34
+msgid "Move post to status"
+msgstr "Déplacer la publication vers l’état"
+
+#: src/Modules/Workflows/Domain/LegacyAction/TriggerWorkflow.php:82
+msgid "Trigger workflow"
+msgstr "Déclencher le flux de travail"
+
+#: src/Modules/Workflows/Domain/LegacyAction/TriggerWorkflow.php:69
+msgid "The workflow was triggered by the legacy action"
+msgstr "Le flux de travail a été déclenché par l’ancienne action"
+
+#: src/Modules/Workflows/Domain/LegacyAction/TriggerWorkflow.php:64
+msgid "The workflow was not triggered."
+msgstr "Le flux de travail n’a pas été déclenché."
+
+#: src/Modules/Workflows/Domain/Engine/VariableResolvers/BooleanResolver.php:33
+#: src/Modules/Workflows/Domain/Engine/VariableResolvers/BooleanResolver.php:79
+#: assets/js/workflowsListCancelAction.js:668
+msgid "No"
+msgstr "Non"
+
+#: src/Modules/Workflows/Domain/Engine/VariableResolvers/BooleanResolver.php:33
+#: src/Modules/Workflows/Domain/Engine/VariableResolvers/BooleanResolver.php:79
+msgid "Yes"
+msgstr "Oui"
+
+#: src/Modules/Workflows/Domain/DataType/PostQuery.php:18
+#: src/Modules/Workflows/Domain/Steps/Actions/Definitions/QueryPosts.php:69
+msgid "Post Query"
+msgstr "Requête de publication"
+
+#: src/Modules/Workflows/Domain/Steps/Actions/Definitions/AddPostMeta.php:184
+#: src/Modules/Workflows/Domain/Steps/Actions/Definitions/AddPostTerm.php:166
+#: src/Modules/Workflows/Domain/Steps/Actions/Definitions/AppendDebugLog.php:140
+#: src/Modules/Workflows/Domain/Steps/Actions/Definitions/ChangePostStatus.php:164
+#: src/Modules/Workflows/Domain/Steps/Actions/Definitions/DeactivatePostWorkflow.php:173
+#: src/Modules/Workflows/Domain/Steps/Actions/Definitions/DeletePost.php:149
+#: src/Modules/Workflows/Domain/Steps/Actions/Definitions/DeletePostMeta.php:177
+#: src/Modules/Workflows/Domain/Steps/Actions/Definitions/DoAction.php:161
+#: src/Modules/Workflows/Domain/Steps/Actions/Definitions/DuplicatePost.php:204
+#: src/Modules/Workflows/Domain/Steps/Actions/Definitions/QueryPosts.php:155
+#: src/Modules/Workflows/Domain/Steps/Actions/Definitions/RemovePostTerm.php:174
+#: src/Modules/Workflows/Domain/Steps/Actions/Definitions/SendEmail.php:191
+#: src/Modules/Workflows/Domain/Steps/Actions/Definitions/SendInSiteNotification.php:238
+#: src/Modules/Workflows/Domain/Steps/Actions/Definitions/SendRay.php:151
+#: src/Modules/Workflows/Domain/Steps/Actions/Definitions/SetPostTerm.php:166
+#: src/Modules/Workflows/Domain/Steps/Actions/Definitions/StickPost.php:149
+#: src/Modules/Workflows/Domain/Steps/Actions/Definitions/UnstickPost.php:149
+#: src/Modules/Workflows/Domain/Steps/Actions/Definitions/UpdatePost.php:204
+#: src/Modules/Workflows/Domain/Steps/Actions/Definitions/UpdatePostMeta.php:177
+#: src/Modules/Workflows/Domain/Steps/Triggers/Definitions/OnAdminInit.php:102
+#: src/Modules/Workflows/Domain/Steps/Triggers/Definitions/OnCustomAction.php:166
+#: src/Modules/Workflows/Domain/Steps/Triggers/Definitions/OnInit.php:102
+#: src/Modules/Workflows/Domain/Steps/Triggers/Definitions/OnLegacyActionTrigger.php:140
+#: src/Modules/Workflows/Domain/Steps/Triggers/Definitions/OnPostAuthorChange.php:146
+#: src/Modules/Workflows/Domain/Steps/Triggers/Definitions/OnPostCreate.php:140
+#: src/Modules/Workflows/Domain/Steps/Triggers/Definitions/OnPostMetaChange.php:197
+#: src/Modules/Workflows/Domain/Steps/Triggers/Definitions/OnPostPublish.php:146
+#: src/Modules/Workflows/Domain/Steps/Triggers/Definitions/OnPostRowAction.php:177
+#: src/Modules/Workflows/Domain/Steps/Triggers/Definitions/OnPostSave.php:151
+#: src/Modules/Workflows/Domain/Steps/Triggers/Definitions/OnPostSchedule.php:146
+#: src/Modules/Workflows/Domain/Steps/Triggers/Definitions/OnPostStatusChange.php:146
+#: src/Modules/Workflows/Domain/Steps/Triggers/Definitions/OnPostUpdate.php:146
+#: src/Modules/Workflows/Domain/Steps/Triggers/Definitions/OnPostWorkflowEnable.php:158
+#: src/Modules/Workflows/Domain/Steps/Triggers/Definitions/OnTermsAdded.php:180
+#: src/Modules/Workflows/Domain/Steps/Triggers/Definitions/OnUserRoleChange.php:154
+msgid "Next"
+msgstr "Suivante"
+
+#: src/Modules/Workflows/Domain/Steps/Actions/Definitions/AddPostMeta.php:157
+#: src/Modules/Workflows/Domain/Steps/Actions/Definitions/AddPostTerm.php:145
+#: src/Modules/Workflows/Domain/Steps/Actions/Definitions/AppendDebugLog.php:119
+#: src/Modules/Workflows/Domain/Steps/Actions/Definitions/ChangePostStatus.php:143
+#: src/Modules/Workflows/Domain/Steps/Actions/Definitions/Conditional.php:121
+#: src/Modules/Workflows/Domain/Steps/Actions/Definitions/DeactivatePostWorkflow.php:152
+#: src/Modules/Workflows/Domain/Steps/Actions/Definitions/DeletePost.php:128
+#: src/Modules/Workflows/Domain/Steps/Actions/Definitions/DeletePostMeta.php:150
+#: src/Modules/Workflows/Domain/Steps/Actions/Definitions/DuplicatePost.php:183
+#: src/Modules/Workflows/Domain/Steps/Actions/Definitions/QueryPosts.php:134
+#: src/Modules/Workflows/Domain/Steps/Actions/Definitions/RemovePostTerm.php:153
+#: src/Modules/Workflows/Domain/Steps/Actions/Definitions/ScheduleDelay.php:178
+#: src/Modules/Workflows/Domain/Steps/Actions/Definitions/SendEmail.php:170
+#: src/Modules/Workflows/Domain/Steps/Actions/Definitions/SendInSiteNotification.php:205
+#: src/Modules/Workflows/Domain/Steps/Actions/Definitions/SendRay.php:130
+#: src/Modules/Workflows/Domain/Steps/Actions/Definitions/SetPostTerm.php:145
+#: src/Modules/Workflows/Domain/Steps/Actions/Definitions/StickPost.php:128
+#: src/Modules/Workflows/Domain/Steps/Actions/Definitions/UnstickPost.php:128
+#: src/Modules/Workflows/Domain/Steps/Actions/Definitions/UpdatePost.php:177
+#: src/Modules/Workflows/Domain/Steps/Actions/Definitions/UpdatePostMeta.php:150
+#: src/Modules/Workflows/Domain/Steps/Actions/Definitions/UserInteraction.php:223
+msgid "The input data for this step."
+msgstr "Les données d’entrée pour cette étape."
+
+#: src/Modules/Workflows/Domain/Steps/Actions/Definitions/AddPostMeta.php:156
+#: src/Modules/Workflows/Domain/Steps/Actions/Definitions/AddPostTerm.php:144
+#: src/Modules/Workflows/Domain/Steps/Actions/Definitions/AppendDebugLog.php:118
+#: src/Modules/Workflows/Domain/Steps/Actions/Definitions/ChangePostStatus.php:142
+#: src/Modules/Workflows/Domain/Steps/Actions/Definitions/Conditional.php:120
+#: src/Modules/Workflows/Domain/Steps/Actions/Definitions/DeactivatePostWorkflow.php:151
+#: src/Modules/Workflows/Domain/Steps/Actions/Definitions/DeletePost.php:127
+#: src/Modules/Workflows/Domain/Steps/Actions/Definitions/DeletePostMeta.php:149
+#: src/Modules/Workflows/Domain/Steps/Actions/Definitions/DuplicatePost.php:182
+#: src/Modules/Workflows/Domain/Steps/Actions/Definitions/QueryPosts.php:133
+#: src/Modules/Workflows/Domain/Steps/Actions/Definitions/RemovePostTerm.php:152
+#: src/Modules/Workflows/Domain/Steps/Actions/Definitions/ScheduleDelay.php:177
+#: src/Modules/Workflows/Domain/Steps/Actions/Definitions/SendEmail.php:169
+#: src/Modules/Workflows/Domain/Steps/Actions/Definitions/SendInSiteNotification.php:204
+#: src/Modules/Workflows/Domain/Steps/Actions/Definitions/SendRay.php:129
+#: src/Modules/Workflows/Domain/Steps/Actions/Definitions/SetPostTerm.php:144
+#: src/Modules/Workflows/Domain/Steps/Actions/Definitions/StickPost.php:127
+#: src/Modules/Workflows/Domain/Steps/Actions/Definitions/UnstickPost.php:127
+#: src/Modules/Workflows/Domain/Steps/Actions/Definitions/UpdatePost.php:176
+#: src/Modules/Workflows/Domain/Steps/Actions/Definitions/UpdatePostMeta.php:149
+#: src/Modules/Workflows/Domain/Steps/Actions/Definitions/UserInteraction.php:222
+msgid "Step input"
+msgstr "Entrée par étapes"
+
+#: src/Modules/Workflows/Controllers/WorkflowsList.php:576
+#: src/Modules/Workflows/Controllers/WorkflowsList.php:607
+#: src/Modules/Workflows/Controllers/WorkflowsList.php:608
+msgid "Deactivate"
+msgstr "Désactiver"
+
+#: src/Modules/Workflows/Controllers/WorkflowsList.php:576
+#: src/Modules/Workflows/Controllers/WorkflowsList.php:601
+#: src/Modules/Workflows/Controllers/WorkflowsList.php:602
+msgid "Activate"
+msgstr "Activer"
+
+#: src/Modules/Workflows/Controllers/WorkflowsList.php:282
+msgid "—"
+msgstr "—"
+
+#: src/Modules/Workflows/Controllers/WorkflowEditor.php:318
+msgid "If you have any questions or need help, click the help button in the top right corner to access the support resources."
+msgstr "Si vous avez des questions ou si vous avez besoin d’aide, cliquez sur le bouton d’aide dans le coin supérieur droit pour accéder aux ressources de support."
+
+#: src/Modules/Workflows/Controllers/WorkflowEditor.php:317
+msgid "Need help?"
+msgstr "Besoin d’aide ?"
+
+#: src/Modules/Workflows/Controllers/WorkflowEditor.php:313
+msgid "When you're ready, click the publish button to make your workflow live."
+msgstr "Lorsque vous êtes prêt, cliquez sur le bouton « Publier » pour mettre votre flux de travail en ligne."
+
+#: src/Modules/Workflows/Controllers/WorkflowEditor.php:312
+msgid "Publish your workflow"
+msgstr "Publier votre flux de travail"
+
+#: src/Modules/Workflows/Controllers/WorkflowEditor.php:307
+msgid "Workflow validation"
+msgstr "Validation du flux de travail"
+
+#: src/Modules/Workflows/Controllers/WorkflowEditor.php:302
+msgid "Customize the workflow"
+msgstr "Personnaliser le flux de travail"
+
+#: src/Modules/Workflows/Controllers/WorkflowEditor.php:298
+msgid "Linked steps can pass data forward as input to the next step."
+msgstr "Les étapes liées peuvent transmettre des données à l’étape suivante."
+
+#: src/Modules/Workflows/Controllers/WorkflowEditor.php:297
+msgid "Output and input"
+msgstr "Sortie et entrée"
+
+#: src/Modules/Workflows/Controllers/WorkflowEditor.php:293
+msgid "Drag and drop steps to add them to your workflow. Connect the steps to create a workflow."
+msgstr "Glisser-déposer des étapes pour les ajouter à votre flux de travail. Relier les étapes pour créer un flux de travail."
+
+#: src/Modules/Workflows/Controllers/WorkflowEditor.php:292
+msgid "Add steps to your workflow"
+msgstr "Ajouter des étapes à votre flux de travail"
+
+#: src/Modules/Workflows/Controllers/WorkflowEditor.php:288
+msgid "Every workflow requires at least two steps connected to each other: one trigger and one action."
+msgstr "Chaque flux de travail nécessite au moins deux étapes reliées entre elles : un déclencheur et une action."
+
+#: src/Modules/Workflows/Controllers/WorkflowEditor.php:287
+msgid "A basic workflow"
+msgstr "Un flux de travail de base"
+
+#: src/Modules/Workflows/Controllers/WorkflowEditor.php:283
+msgid "You're free to create very distinct workflows in your site, according to your needs."
+msgstr "Vous êtes libre de créer des flux de travail très distincts dans votre site, en fonction de vos besoins."
+
+#: src/Modules/Workflows/Controllers/WorkflowEditor.php:282
+msgid "Use your imagination"
+msgstr "Utilisez votre imagination"
+
+#: src/Modules/Workflows/Controllers/WorkflowEditor.php:278
+msgid "In the PublishPress Workflow Editor, each workflow step is presented as a distinct 'node' in the workflow."
+msgstr "Dans l’éditeur de flux de travail de PublishPress, chaque étape du flux de travail est présentée comme un « nœud » distinct dans le flux de travail."
+
+#: src/Modules/Workflows/Controllers/WorkflowEditor.php:277
+#: assets/js/assets_jsx_workflow-editor_components_app_jsx.js:15733
+msgid "Welcome to the workflow editor"
+msgstr "Bienvenue dans l’éditeur de flux de travail"
+
+#. translators: %1$s is the executed times, %2$d is the total repeat times
+#: src/Modules/Workflows/Controllers/ScheduledActions.php:532
+msgid "[%1$s/%2$d]"
+msgstr "[%1$s/%2$d]"
+
+#. translators: %1$s is the recurrence, %2$d is the repeat times
+#: src/Modules/Workflows/Controllers/ScheduledActions.php:522
+msgid "%1$s for %2$d times"
+msgstr "%1$s pour %2$d fois"
+
+#. translators: %1$s is the recurrence, %2$s is the date
+#: src/Modules/Workflows/Controllers/ScheduledActions.php:512
+msgid "%1$s until %2$s"
+msgstr "%1$s jusqu’à %2$s"
+
+#: src/Modules/Workflows/Controllers/ScheduledActions.php:460
+msgid "Workflow recurring scheduled action"
+msgstr "Action récurrente planifiée du flux de travail"
+
+#: src/Modules/Workflows/Controllers/ScheduledActions.php:453
+msgid "Steps:"
+msgstr "Étapes :"
+
+#: src/Modules/Workflows/Controllers/ScheduledActions.php:442
+msgid "Post:"
+msgstr "Publication :"
+
+#: src/Modules/Workflows/Controllers/ScheduledActions.php:414
+#: src/Modules/Workflows/Controllers/ScheduledActions.php:449
+msgid "Trigger: "
+msgstr "Déclencheur : "
+
+#: src/Modules/Workflows/Controllers/ScheduledActions.php:363
+msgid "Step:"
+msgstr "Étape :"
+
+#: src/Modules/Workflows/Controllers/ScheduledActions.php:360
+#: src/Modules/Workflows/Controllers/ScheduledActions.php:410
+msgid "Workflow:"
+msgstr "Flux de travail :"
+
+#. translators: %d is the number of days.
+#: src/Modules/Workflows/Controllers/ScheduledActions.php:220
+msgid "Clean up completed scheduled steps older than %d days"
+msgstr "Nettoyer les étapes planifiées terminées depuis plus de %d jours"
+
+#: src/Modules/Workflows/Controllers/ScheduledActions.php:214
+msgid "Cleanup orphan workflow scheduled step arguments"
+msgstr "Nettoyer les arguments des étapes planifiées orphelines du flux de travail"
+
+#: src/Modules/Workflows/Controllers/ScheduledActions.php:210
+msgid "Unschedule workflow recurring scheduled step"
+msgstr "Déplanifier l’action récurrente planifiée d’un flux de travail"
+
+#: src/Modules/Workflows/Controllers/ScheduledActions.php:204
+msgid "Workflow scheduled step"
+msgstr "Étape planifiée du flux de travail"
+
+#: src/Modules/Workflows/Controllers/ScheduledActions.php:203
+msgid "Workflow repeating scheduled step"
+msgstr "Étape planifiée répétée dans le flux de travail"
+
+#: src/Modules/Workflows/Controllers/SampleWorkflows.php:52
+msgid "Sample workflow to add extra categories one month after publishing"
+msgstr "Exemple de flux de travail pour ajouter des catégories supplémentaires un mois après la publication"
+
+#: src/Modules/Workflows/Controllers/SampleWorkflows.php:51
+msgid "Add extra categories one month after publishing"
+msgstr "Ajouter des catégories supplémentaires un mois après la publication"
+
+#: src/Modules/Workflows/Controllers/SampleWorkflows.php:47
+msgid "Move the post to draft and add a category after 15 days."
+msgstr "Déplacer la publication vers le brouillon et ajouter une catégorie après 15 jours."
+
+#: src/Modules/Workflows/Controllers/SampleWorkflows.php:42
+msgid "Change the post status to Draft a week after it was published."
+msgstr "Modifier l’état de la publication en « Brouillon » une semaine après sa publication."
+
+#: src/Modules/Workflows/Controllers/SampleWorkflows.php:41
+msgid "Unpublish to Draft after a week"
+msgstr "Dépublier au brouillon après une semaine"
+
+#: src/Modules/Workflows/Controllers/SampleWorkflows.php:37
+msgid "Notify the site admin when a post is updated."
+msgstr "Notifier l’administrateur/administratrice du site lorsqu’une publication est mise à jour."
+
+#: src/Modules/Workflows/Controllers/SampleWorkflows.php:36
+msgid "Notify when a post is updated"
+msgstr "Notifier lorsqu’une publication est mise à jour."
+
+#: src/Modules/Workflows/Controllers/PostType.php:74
+msgid "Workflow updated."
+msgstr "Flux de travail mis à jour."
+
+#: src/Modules/Workflows/Controllers/PostType.php:73
+msgid "Workflow scheduled."
+msgstr "Flux de travail planifié."
+
+#: src/Modules/Workflows/Controllers/PostType.php:72
+msgid "Workflow reverted to draft."
+msgstr "Le flux de travail a été rétabli à l’état de brouillon."
+
+#: src/Modules/Workflows/Controllers/PostType.php:71
+msgid "Workflow published privately."
+msgstr "Flux de travail publié en privé."
+
+#: src/Modules/Workflows/Controllers/PostType.php:70
+#: assets/js/assets_jsx_workflow-editor_components_app_jsx.js:17444
+msgid "Workflow published."
+msgstr "Flux de travail publié."
+
+#: src/Modules/Workflows/Controllers/PostType.php:69
+msgid "Action Workflows list"
+msgstr "Liste de flux de travail d’action"
+
+#: src/Modules/Workflows/Controllers/PostType.php:68
+msgid "Workflows list navigation"
+msgstr "Navigation dans la liste des flux de travail"
+
+#: src/Modules/Workflows/Controllers/PostType.php:67
+msgid "Filter workflows list"
+msgstr "Filtrer la liste des flux de travail"
+
+#: src/Modules/Workflows/Controllers/PostType.php:66
+msgid "Uploaded to this workflow"
+msgstr "Téléversé dans ce flux de travail"
+
+#: src/Modules/Workflows/Controllers/PostType.php:65
+msgid "Insert into workflow"
+msgstr "Insérer dans le flux de travail"
+
+#: src/Modules/Workflows/Controllers/PostType.php:64
+msgid "Workflow Archives"
+msgstr "Archives des flux de travail"
+
+#: src/Modules/Workflows/Controllers/PostType.php:63
+msgid "All Workflows"
+msgstr "Tous les flux de travail"
+
+#: src/Modules/Workflows/Controllers/PostType.php:62
+msgid "Parent Workflow:"
+msgstr "Flux de travail parent :"
+
+#: src/Modules/Workflows/Controllers/PostType.php:61
+msgid "No Workflows found in Trash"
+msgstr "Aucun flux de travail trouvé dans la corbeille"
+
+#: src/Modules/Workflows/Controllers/PostType.php:60
+msgid "No Workflows found"
+msgstr "Aucun flux de travail trouvé"
+
+#: src/Modules/Workflows/Controllers/PostType.php:59
+msgid "Search Workflows"
+msgstr "Recherche de flux de travail"
+
+#: src/Modules/Workflows/Controllers/PostType.php:57
+msgid "View Workflow"
+msgstr "Voir le flux de travail"
+
+#: src/Modules/Workflows/Controllers/PostType.php:56
+#: src/Modules/Workflows/Models/WorkflowModel.php:468
+msgid "New Workflow"
+msgstr "Nouveau flux de travail"
+
+#: src/Modules/Workflows/Controllers/PostType.php:55
+msgid "Edit Workflow"
+msgstr "Modifier le flux de travail"
+
+#: src/Modules/Workflows/Controllers/PostType.php:54
+msgid "Add New Workflow"
+msgstr "Ajouter un nouveau flux de travail"
+
+#: src/Modules/Workflows/Controllers/PostType.php:52
+msgid "Future Workflow"
+msgstr "Flux de travail de Future"
+
+#: src/Modules/Settings/Controllers/Controller.php:274
+msgid "days"
+msgstr "jours"
+
+#: src/Modules/Settings/Controllers/Controller.php:269
+msgid "Retention"
+msgstr "Conservation"
+
+#: src/Modules/Settings/Controllers/Controller.php:261
+msgid "Retain all scheduled workflow steps"
+msgstr "Conserver toutes les étapes planifiées du flux de travail"
+
+#: src/Modules/Settings/Controllers/Controller.php:253
+msgid "Automatically remove scheduled workflow steps"
+msgstr "Supprimer automatiquement les étapes planifiées du flux de travail"
+
+#: src/Modules/Settings/Controllers/Controller.php:252
+msgid "Scheduled Workflow Steps Cleanup"
+msgstr "Nettoyage des étapes planifiées du flux de travail"
+
+#: src/Modules/Workflows/Controllers/ScheduledActions.php:284
+msgid "Cleaned up orphan workflow scheduled step arguments"
+msgstr "Nettoyage des arguments d’étapes planifiées orphelines du flux de travail"
+
+#. translators: %d is the number of days.
+#: src/Modules/Workflows/Controllers/ScheduledActions.php:274
+msgid "Cleaned up completed scheduled steps older than %d days"
+msgstr "Nettoyage les étapes programmées terminées depuis plus de %d jours"
+
+#: src/Modules/Workflows/Controllers/ScheduledActions.php:266
+msgid "Executed workflow scheduled step"
+msgstr "Étape planifiée du flux de travail exécutée"
+
+#: src/Modules/Workflows/Migrations/V40000WorkflowScheduledStepsSchema.php:58
+msgid "Migrate workflow scheduled steps schema after v4.0.0"
+msgstr "Migrer le schéma des étapes planifiées du flux de travail après la v4.0.0"
+
+#: src/Modules/Workflows/Domain/Steps/Triggers/Definitions/OnPostAuthorChange.php:116
+#: src/Modules/Workflows/Domain/Steps/Triggers/Definitions/OnPostPublish.php:111
+#: src/Modules/Workflows/Domain/Steps/Triggers/Definitions/OnPostStatusChange.php:111
+#: src/Modules/Workflows/Domain/Steps/Triggers/Definitions/OnPostUpdate.php:111
+#: src/Modules/Workflows/Domain/Steps/Triggers/Definitions/OnTermsAdded.php:145
+msgid "Post Before Update"
+msgstr "La publication avant la mis à jour"
+
+#: src/Modules/Workflows/Domain/Steps/Triggers/Definitions/OnPostWorkflowEnable.php:70
+msgid "Settings for the trigger."
+msgstr "Réglages pour le déclencheur."
+
+#: src/Modules/Workflows/Domain/Steps/Triggers/Definitions/OnAdminInit.php:34
+msgid "On admin init"
+msgstr "Lors de l’initialisation de l’administration"
+
+#: src/Modules/Workflows/Controllers/PostType.php:53
+msgid "Add New"
+msgstr "Ajouter"
+
+#: src/Modules/Workflows/Domain/DataType/PostQuery.php:23
+msgid "A query to select posts"
+msgstr "Une requête pour sélectionner les publications"
+
+#: src/Modules/Workflows/Domain/Steps/Actions/Definitions/StickPost.php:34
+msgid "Stick post"
+msgstr "Épingler la publication"
+
+#. translators: Blocks tab title in the block inserter.
+#: src/Modules/Workflows/Controllers/WorkflowsList.php:238
+#: assets/js/assets_jsx_workflow-editor_components_app_jsx.js:15166
+msgid "Triggers"
+msgstr "Déclencheurs"
+
+#: src/Modules/Workflows/Controllers/WorkflowEditor.php:308
+msgid "Error messages will appear for any unfilled required settings, missed connections, or invalid values. Select the step to view the corresponding error in the sidebar."
+msgstr "Des messages d’erreur s’afficheront pour tout réglage obligatoire non effectué, toute connexion manquée ou toute valeur invalide. Sélectionner l’étape pour voir l’erreur correspondante dans la colonne latérale."
+
+#: src/Modules/Workflows/Controllers/WorkflowEditor.php:303
+msgid "Click on a step to customize it. You can change the step's settings in the right sidebar."
+msgstr "Cliquer sur une étape pour la personnaliser. Vous pouvez modifier les réglages de l’étape dans la colonne latérale droite."
+
+#: src/Modules/Settings/Controllers/Controller.php:270
+msgid "The duration, in days, for which completed, failed, and canceled scheduled workflow steps will be preserved before automatic removal."
+msgstr "La durée, en jours, pendant laquelle les étapes terminées, échouées et annulées du flux de travail planifié seront conservées avant d’être supprimées automatiquement."
+
+#: src/Modules/Workflows/Domain/Steps/Actions/Definitions/SendEmail.php:47
+msgid "Send email"
+msgstr "Envoyer l’e-mail"
+
+#: src/Modules/Settings/Controllers/Controller.php:265
+msgid "Retain all scheduled workflow steps indefinitely, including those marked as failed, completed, or cancelled. This may impact database performance over time."
+msgstr "Conserver indéfiniment toutes les étapes planifiées du flux de travail, y compris ceux qui sont marqués comme échoués, terminés ou annulés. Cela peut avoir un impact sur les performances de la base de données au fil du temps."
+
+#: src/Modules/Settings/Controllers/Controller.php:257
+msgid "Automatically remove scheduled workflow steps that have been marked as failed, completed, or cancelled."
+msgstr "Retirer automatiquement les étapes du flux de travail planifiées qui sont marqués comme échoués, terminés ou annulés."
+
+#: src/Modules/Workflows/Domain/Steps/Triggers/Definitions/OnPostAuthorChange.php:122
+#: src/Modules/Workflows/Domain/Steps/Triggers/Definitions/OnPostPublish.php:117
+#: src/Modules/Workflows/Domain/Steps/Triggers/Definitions/OnPostStatusChange.php:117
+#: src/Modules/Workflows/Domain/Steps/Triggers/Definitions/OnPostUpdate.php:117
+#: src/Modules/Workflows/Domain/Steps/Triggers/Definitions/OnTermsAdded.php:151
+msgid "Post After Update"
+msgstr "La publication après de la mis à jour"
+
+#: src/Modules/Workflows/Domain/Steps/Triggers/Definitions/OnLegacyActionTrigger.php:61
+msgid "This trigger allows users to choose the workflow from the dropdown menu in the Future Actions options."
+msgstr "Ce déclencheur permet aux utilisateurs/utilisatrices de choisir le flux de travail dans le menu déroulant des options « Actions Future »."
+
+#: src/Views/menu-admin.php:122
+msgid "Future Actions Editor"
+msgstr "Éditeur d’actions Future"
+
+#: src/Views/menu-admin.php:79
+msgid "Future Actions Column"
+msgstr "Colonne d’actions Future"
+
+#: src/Modules/Workflows/Domain/Steps/Actions/Definitions/SetPostTerm.php:34
+msgid "Replace all terms on post"
+msgstr "Remplacer tous les termes de la publication"
+
+#: src/Modules/Workflows/Domain/Steps/Actions/Definitions/RemovePostTerm.php:34
+msgid "Remove terms from post"
+msgstr "Retirer les termes de la publication"
+
+#: src/Modules/Workflows/Domain/Steps/Actions/Definitions/DeactivatePostWorkflow.php:97
+msgid "Choose the manually enabling workflow that will be deactivated for the selected post."
+msgstr "Choisir le flux de travail d’activation manuelle qui sera désactivé pour la publication sélectionnée."
+
+#: src/Modules/Workflows/Domain/Steps/Actions/Definitions/DeactivatePostWorkflow.php:34
+msgid "Deactivate workflow for post"
+msgstr "Désactiver le flux de travail pour la publication"
+
+#: src/Modules/Workflows/Domain/Steps/Triggers/Definitions/OnUserRoleChange.php:76
+msgid "The query defines the users that will trigger this action."
+msgstr "La requête définit les utilisateurs/utilisatrices qui déclencheront cette action."
+
+#: src/Modules/Workflows/Domain/Steps/Triggers/Definitions/OnLegacyActionTrigger.php:56
+msgid "Manually run via Future Actions box"
+msgstr "Activé manuellement par la boîte des « Actions Futures »"
+
+#: src/Modules/Workflows/Controllers/SampleWorkflows.php:46
+msgid "Unpublish and change category after 15 days"
+msgstr "Dépublier et modifier la catégorie après 15 jours"
+
+#: src/Views/menu-general.php:69
+msgid "Shows or hides the calendar based on the last user interaction."
+msgstr "Affiche ou masque le calendrier en fonction de la dernière interaction de l’utilisateur/utilisatrice."
+
+#: src/Views/menu-general.php:67
+msgid "Remember last state"
+msgstr "Se souvenir du dernier état"
+
+#: src/Views/menu-general.php:59 src/Views/menu-general.php:62
+msgid "Calendar Visibility"
+msgstr "Visibilité du calendrier"
+
+#. translators: %s is the action description.
+#: src/Modules/Workflows/Controllers/ScheduledActions.php:259
+msgid "Successfully executed action: %s"
+msgstr "L’action a bien été exécutée : %s"
+
+#: src/Views/menu-general.php:76
+msgid "The calendar is always hidden by default."
+msgstr "Le calendrier est toujours masqué par défaut."
+
+#: src/Views/menu-general.php:74
+msgid "Always hidden"
+msgstr "Toujours masqué"
+
+#: src/Views/menu-diagnostics.php:115
+msgid "Try to Fix Database"
+msgstr "Essayer de corriger la base de données"
+
+#: src/Framework/Logger/DBTableSchemas/DebugLogSchema.php:92
+msgid "The table indexes are invalid: "
+msgstr "Les index de table sont invalides : "
+
+#. translators: %s is the database table name.
+#: src/Framework/Logger/DBTableSchemas/DebugLogSchema.php:79
+#: src/Modules/Expirator/DBTableSchemas/ActionArgsSchema.php:85
+#: src/Modules/Workflows/DBTableSchemas/WorkflowScheduledStepsSchema.php:94
+msgid "The table %s does not exist."
+msgstr "La table %s n’existe pas."
+
+#: src/Modules/Expirator/Controllers/SettingsController.php:302
+#: src/Modules/Expirator/Controllers/SettingsController.php:360
+#: src/Modules/Workflows/Domain/Steps/Actions/Definitions/SendInSiteNotification.php:132
+#: src/Modules/Workflows/Domain/Steps/Actions/Definitions/UserInteraction.php:122
+#: assets/js/assets_jsx_workflow-editor_components_app_jsx.js:2918
+msgid "Error"
+msgstr "Erreur"
+
+#: src/Modules/Expirator/Controllers/SettingsController.php:301
+#: src/Modules/Expirator/Controllers/SettingsController.php:359
+#: assets/js/assets_jsx_workflow-editor_components_app_jsx.js:2745
+msgid "Computed Date"
+msgstr "Date calculée"
+
+#: src/Modules/Expirator/Controllers/SettingsController.php:300
+#: src/Modules/Expirator/Controllers/SettingsController.php:358
+#: assets/js/assets_jsx_workflow-editor_components_app_jsx.js:2744
+msgid "Current Date"
+msgstr "Date actuelle"
+
+#: src/Modules/Expirator/Controllers/PluginsListController.php:69
+#: src/Modules/Workflows/Controllers/ManualPostTrigger.php:497
+#: src/Modules/Workflows/Controllers/PostType.php:51
+#: src/Modules/Workflows/Controllers/WorkflowsList.php:183
+#: assets/js/backupPanel.js:449 assets/js/backupPanel.js:635
+#: assets/js/workflowManualSelectionBlockEditor.js:2157
+#: assets/js/workflowManualSelectionBulkEdit.js:167
+#: assets/js/workflowManualSelectionQuickEdit.js:2175
+msgid "Action Workflows"
+msgstr "Flux de travail d’action"
+
+#: src/Modules/Expirator/Tables/ScheduledActionsTable.php:872
+msgid "No Scheduled Actions."
+msgstr "Aucune action planifiée."
+
+#: src/Modules/Expirator/Controllers/ShortcodeController.php:95
+msgid "The shortcode [futureaction] must be used inside the loop or with the post_id attribute."
+msgstr "Le code court [futureaction] doit être utilisé à l’intérieur de la boucle ou avec l’attribut post_id."
+
+#. translators: 1: date/time offset, 2: post type.
+#: src/Modules/Expirator/Models/PostTypeDefaultDataModel.php:156
+msgid "Invalid date/time offset \"%1$s\" for post type \"%2$s\". Please ensure you use only English terms for the date/time offset, such as \"3 months\" or \"1 week\"."
+msgstr "Le décalage de date/heure « %1$s » est invalide pour le type de publication « %2$s ». Veuillez vous assurer que vous utilisez uniquement des termes anglais pour le décalage de date/heure, tels que « 3 months » (3 mois) ou « 1 week » (1 semaine)."
+
+#: src/Modules/Expirator/Controllers/ScheduledActionsController.php:140
+#: src/Modules/Expirator/Controllers/ScheduledActionsController.php:141
+#: src/Modules/Expirator/Controllers/ScheduledActionsController.php:325
+#: src/Modules/Expirator/Tables/ScheduledActionsTable.php:47
+#: src/Modules/Workflows/Controllers/WorkflowsList.php:814
+msgid "Scheduled Actions"
+msgstr "Actions planifiées"
+
+#: legacy/classes/Display.class.php:157
+msgid "Debug is disabled"
+msgstr "Débogage désactivé"
+
+#: src/Modules/Expirator/Controllers/SettingsController.php:299
+#: src/Modules/Expirator/Controllers/SettingsController.php:357
+#: assets/js/assets_jsx_workflow-editor_components_app_jsx.js:2743
+msgid "Date Preview"
+msgstr "Aperçu de la date"
+
+#: src/Modules/Expirator/Controllers/SettingsController.php:296
+msgid "Wait for the validation..."
+msgstr "Attendre la validation…"
+
+#. translators: %s is the new status
+#: src/Modules/Expirator/Tables/ScheduledActionsTable.php:570
+msgid "New Status: %s"
+msgstr "Nouvel état : %s"
+
+#. translators: %1$s: post title placeholder, %2$s: notification text, %3$s:
+#. action date placeholder, %4$s: post link placeholder
+#: src/Modules/Expirator/Models/ExpirablePostModel.php:644
+msgid "%1$s. %2$s on %3$s. The post link is %4$s"
+msgstr "%1$s. %2$s le %3$s. Le lien de la publication est %4$s"
+
+#: src/Modules/Expirator/ExpirationActions/ChangePostStatus.php:93
+msgid "Change status"
+msgstr "Modifier l’état"
+
+#: src/Modules/Expirator/Controllers/RestAPIController.php:257
+msgid "Invalid date time offset."
+msgstr "Décalage de la date et de l’heure invalide."
+
+#: src/Modules/Expirator/Controllers/BlockEditorController.php:221
+#: src/Modules/Expirator/Controllers/BulkEditController.php:268
+#: src/Modules/Expirator/Controllers/ClassicEditorController.php:492
+#: src/Modules/Expirator/Controllers/QuickEditController.php:399
+#: src/Modules/Mcp/Services/PostTypeSettingsService.php:111
+#: src/Modules/Workflows/Domain/Steps/Actions/Definitions/ChangePostStatus.php:87
+#: src/Modules/Workflows/Domain/Steps/Actions/Definitions/ChangePostStatus.php:93
+#: assets/js/blockEditor.js:1680 assets/js/bulkEdit.js:1680
+#: assets/js/classicEditor.js:1680 assets/js/quickEdit.js:1680
+#: assets/js/settingsGeneral.js:1680 assets/js/settingsPostTypes.js:1680
+msgid "New status"
+msgstr "Nouvel état"
+
+#. translators: %s is the name of the taxonomy in singular form.
+#: src/Modules/Expirator/Controllers/BlockEditorController.php:218
+#: src/Modules/Expirator/Controllers/BulkEditController.php:265
+#: src/Modules/Expirator/Controllers/ClassicEditorController.php:489
+#: src/Modules/Expirator/Controllers/QuickEditController.php:396
+#: src/Modules/Expirator/Controllers/SettingsController.php:298
+msgid "Please select one or more %s"
+msgstr "Veuillez sélectionner un ou plusieurs %s"
+
+#: src/Modules/Expirator/Controllers/BlockEditorController.php:215
+#: src/Modules/Expirator/Controllers/BulkEditController.php:262
+#: src/Modules/Expirator/Controllers/ClassicEditorController.php:486
+#: src/Modules/Expirator/Controllers/QuickEditController.php:393
+msgid "Date cannot be in the past"
+msgstr "La date ne peut pas être dans le passé"
+
+#: src/Modules/Expirator/Controllers/BlockEditorController.php:213
+#: src/Modules/Expirator/Controllers/BulkEditController.php:260
+#: src/Modules/Expirator/Controllers/ClassicEditorController.php:484
+#: src/Modules/Expirator/Controllers/QuickEditController.php:391
+msgid "Select an action"
+msgstr "Sélectionner une action"
+
+#. translators: %s is the name of the taxonomy in plural form.
+#: src/Modules/Expirator/Controllers/BlockEditorController.php:207
+#: src/Modules/Expirator/Controllers/BulkEditController.php:254
+#: src/Modules/Expirator/Controllers/ClassicEditorController.php:478
+#: src/Modules/Expirator/Controllers/QuickEditController.php:388
+msgid "%s to add"
+msgstr "%s à ajouter"
+
+#. translators: %s is the name of the taxonomy in plural form.
+#: src/Modules/Expirator/Controllers/BlockEditorController.php:205
+#: src/Modules/Expirator/Controllers/BulkEditController.php:252
+#: src/Modules/Expirator/Controllers/ClassicEditorController.php:476
+#: src/Modules/Expirator/Controllers/QuickEditController.php:386
+msgid "%s to remove"
+msgstr "%s à retirer"
+
+#. translators: %s is the name of the taxonomy in plural form.
+#: src/Modules/Expirator/Controllers/BlockEditorController.php:203
+#: src/Modules/Expirator/Controllers/BulkEditController.php:250
+#: src/Modules/Expirator/Controllers/ClassicEditorController.php:474
+#: src/Modules/Expirator/Controllers/QuickEditController.php:384
+msgid "New %s"
+msgstr "Nouveau %s"
+
+#. translators: %1$s: post type label, %2$d: post ID, %3$s: post link tag
+#. start, %4$s: post title, %5$s: post link tag end
+#: src/Modules/Expirator/Tables/ScheduledActionsTable.php:535
+msgid "%1$s: [%2$d] %3$s%4$s%5$s"
+msgstr "%1$s : [%2$d] %3$s%4$s%5$s"
+
+#: src/Modules/Expirator/Controllers/BlockEditorController.php:214
+#: src/Modules/Expirator/Controllers/BulkEditController.php:261
+#: src/Modules/Expirator/Controllers/ClassicEditorController.php:485
+#: src/Modules/Expirator/Controllers/QuickEditController.php:392
+msgid "Select a date"
+msgstr "Sélectionner une date"
+
+#. translators: %s is the name of the taxonomy in singular form.
+#: src/Modules/Expirator/Controllers/BlockEditorController.php:210
+#: src/Modules/Expirator/Controllers/BulkEditController.php:257
+#: src/Modules/Expirator/Controllers/ClassicEditorController.php:481
+#: src/Modules/Expirator/Controllers/QuickEditController.php:390
+msgid "Search for %s"
+msgstr "Rechercher %s"
+
+#. translators: %s is the taxonomy name (plural)
+#: src/Modules/Expirator/ExpirationActions/PostCategoryAdd.php:120
+msgid "Add extra %s"
+msgstr "Ajouter des %s supplémentaires"
+
+#. translators: %s is the taxonomy name (plural)
+#: src/Modules/Expirator/ExpirationActions/PostCategoryRemove.php:112
+msgid "Remove selected %s"
+msgstr "Retirer les %s sélectionnés"
+
+#. translators: %s is the taxonomy name (plural)
+#: src/Modules/Expirator/ExpirationActions/PostCategorySet.php:109
+msgid "Replace all %s"
+msgstr "Remplacer tous les %s"
+
+#: src/Modules/Expirator/Tables/ScheduledActionsTable.php:53
+#: src/Modules/Workflows/Controllers/WorkflowsList.php:236
+msgid "Status"
+msgstr "État"
+
+#: src/Modules/Expirator/Tables/ScheduledActionsTable.php:55
+msgid "Arguments"
+msgstr "Arguments"
+
+#: src/Modules/Expirator/Tables/ScheduledActionsTable.php:56
+msgid "Logs"
+msgstr "Journaux"
+
+#: src/Modules/Expirator/Tables/ScheduledActionsTable.php:57
+msgid "Scheduled Date"
+msgstr "Date planifiée"
+
+#: src/Modules/Expirator/Tables/ScheduledActionsTable.php:58
+msgid "Recurrence"
+msgstr "Récurrence"
+
+#: src/Modules/Expirator/Tables/ScheduledActionsTable.php:315
+msgid "Uninitialized"
+msgstr "Non initialisé"
+
+#: src/Modules/Expirator/Tables/ScheduledActionsTable.php:318
+msgid "Failed"
+msgstr "Échec"
+
+#: src/Modules/Expirator/Tables/ScheduledActionsTable.php:320
+msgid "Running"
+msgstr "En cours d’exécution"
+
+#: src/Modules/Expirator/Tables/ScheduledActionsTable.php:321
+msgid "All"
+msgstr "Tout"
+
+#: src/Modules/Expirator/Tables/ScheduledActionsTable.php:358
+msgid "Search hook, args and claim ID"
+msgstr "Rechercher le crochet, les arguments et l’ID de la demande"
+
+#: src/Modules/Expirator/Tables/ScheduledActionsTable.php:316
+#: src/Modules/Expirator/Tables/ScheduledActionsTable.php:385
+msgid "Scheduled"
+msgstr "Planifié"
+
+#: src/Modules/Expirator/Tables/ScheduledActionsTable.php:389
+msgid "Completed"
+msgstr "Terminé"
+
+#. translators: %s: time interval
+#: src/Modules/Expirator/Tables/ScheduledActionsTable.php:856
+msgid "Every %s"
+msgstr "Tous les %s"
+
+#: src/Modules/Expirator/Tables/ScheduledActionsTable.php:862
+#: assets/js/assets_jsx_workflow-editor_components_app_jsx.js:5872
+msgid "Non-repeating"
+msgstr "Pas de répétition"
+
+#: src/Modules/Expirator/Controllers/SettingsController.php:269
+msgid "Default Action"
+msgstr "Action par défaut"
+
+#: src/Modules/Expirator/Controllers/SettingsController.php:274
+#: src/Views/taxonomy-field.php:14
+msgid "Select the taxonomy to be used for actions."
+msgstr "Sélectionner la taxonomie à utiliser pour les actions."
+
+#: src/Views/menu-display.php:35
+msgid "Default Formats"
+msgstr "Formats par défaut"
+
+#: src/Modules/Expirator/Tables/ScheduledActionsTable.php:319
+msgid "Canceled"
+msgstr "Annulé"
+
+#. translators: %1$s is the taxonomy name, %2$s is the post type singular
+#. label, %3$s is the list of term names
+#: src/Modules/Expirator/ExpirationActions/PostCategoryRemoveAll.php:67
+msgid "The following terms (%1$s) were removed from the %2$s: %3$s."
+msgstr "Les termes suivants (%1$s) ont été retirés des %2$s : %3$s."
+
+#: src/Modules/Expirator/Tables/ScheduledActionsTable.php:317
+msgid "Complete"
+msgstr "Terminer"
+
+#. translators: %s is the taxonomy name (plural)
+#: src/Modules/Expirator/ExpirationActions/PostCategoryRemoveAll.php:106
+msgid "Remove all %s"
+msgstr "Retirer tous les %s"
+
+#: src/Views/menu-admin.php:168
+msgid "AM/PM"
+msgstr "AM/PM"
+
+#: src/Views/menu-admin.php:132 src/Views/menu-admin.php:137
+msgid "Time format in the date picker"
+msgstr "Format de l’heure dans le sélecteur de date"
+
+#: src/Views/menu-admin.php:157
+msgid "24 hours"
+msgstr "24 heures"
+
+#: src/Modules/Expirator/Controllers/SettingsController.php:281
+msgid "No taxonomies found for this post type. Taxonomy actions will not be available."
+msgstr "Aucune taxonomie n’a été trouvée pour ce type de publication. Les actions de taxonomie ne seront pas disponibles."
+
+#: src/Views/menu-admin.php:146
+msgid "Inherit from Site Settings"
+msgstr "Hérite de réglages du site"
+
+#: src/Modules/Expirator/DBTableSchemas/ActionArgsSchema.php:97
+msgid "The column args length was not updated to 1000."
+msgstr "La longueur de la colonne des arguments n’a pas été mise à jour à 1000."
+
+#: src/Views/menu-diagnostics.php:84
+msgid "Error found on the database schema:"
+msgid_plural "Errors found on the database schema:"
+msgstr[0] "Erreur détectée dans le schéma de la base de données :"
+msgstr[1] "Erreurs détectées dans le schéma de la base de données :"
+
+#: src/Modules/Expirator/Migrations/V30104ArgsColumnLength.php:62
+msgid "Change args column length to 1000 in the table _ppfuture_actions_args after v3.1.4"
+msgstr "Modifier la longueur de la colonne des arguments à 1000 dans la table _ppfuture_actions_args après la v3.1.4"
+
+#: src/Modules/Expirator/Controllers/BulkEditController.php:244
+#: assets/js/workflowManualSelectionBulkEdit.js:154
+msgid "— No Change —"
+msgstr "— Aucune modification —"
+
+#: src/Modules/Expirator/Controllers/BulkEditController.php:239
+msgid "Future Action Update"
+msgstr "Mise à jour des actions Future"
+
+#: src/Modules/Expirator/Controllers/BlockEditorController.php:186
+#: src/Modules/Expirator/Controllers/BulkEditController.php:226
+#: src/Modules/Expirator/Controllers/ClassicEditorController.php:456
+#: src/Modules/Expirator/Controllers/QuickEditController.php:372
+msgid "Hide Calendar"
+msgstr "Masquer le calendrier"
+
+#: src/Modules/Expirator/Controllers/BlockEditorController.php:185
+#: src/Modules/Expirator/Controllers/BulkEditController.php:225
+#: src/Modules/Expirator/Controllers/ClassicEditorController.php:455
+#: src/Modules/Expirator/Controllers/QuickEditController.php:371
+msgid "Show Calendar"
+msgstr "Afficher le calendrier"
+
+#: src/Modules/Expirator/Controllers/BlockEditorController.php:180
+#: src/Modules/Expirator/Controllers/BulkEditController.php:221
+#: src/Modules/Expirator/Controllers/QuickEditController.php:367
+msgid "Categories"
+msgstr "Catégories"
+
+#. translators: the text between {} is the link to the settings page.
+#: src/Modules/Expirator/Controllers/BlockEditorController.php:188
+#: src/Modules/Expirator/Controllers/BulkEditController.php:229
+#: src/Modules/Expirator/Controllers/ClassicEditorController.php:459
+#: src/Modules/Expirator/Controllers/QuickEditController.php:375
+msgid "Timezone is controlled by the {WordPress Settings}."
+msgstr "Le fuseau horaire est contrôlé par les {Réglages de WordPress}."
+
+#: src/Modules/Expirator/Controllers/SettingsController.php:268
+msgid "Activate the PublishPress Future actions for this post type"
+msgstr "Activer la boîte méta de PublishPress Future pour ce type de publication"
+
+#: src/Modules/Expirator/Controllers/BulkActionController.php:126
+msgid "Update Future Actions from Post Metadata"
+msgstr "Mettre à jour les actions de Future à partir des métadonnées de la publication"
+
+#: src/Modules/Expirator/Controllers/BulkActionController.php:105
+msgid "Future Actions successfully synced with Post Metadata."
+msgstr "Les actions de Future ont été bien synchronisées avec les métadonnées de la publication."
+
+#: src/Modules/Expirator/Controllers/BulkActionController.php:100
+msgid "No posts selected. Unable to sync Future Actions."
+msgstr "Aucune publication n’a été sélectionnée. Impossible de synchroniser les actions de Future."
+
+#. translators: %s is the name of the taxonomy in plural form.
+#: src/Modules/Expirator/Controllers/BlockEditorController.php:195
+#: src/Modules/Expirator/Controllers/BulkEditController.php:236
+#: src/Modules/Expirator/Controllers/ClassicEditorController.php:466
+#: src/Modules/Expirator/Controllers/QuickEditController.php:379
+msgid "No %s found."
+msgstr "Aucune %s trouvée"
+
+#: src/Modules/Expirator/Tables/ScheduledActionsTable.php:759
+msgid "Async"
+msgstr "Asynchrone"
+
+#: src/Views/menu-admin.php:84 src/Views/menu-admin.php:89
+msgid "Future Action Column Style"
+msgstr "Style de colonne de l’action Future"
+
+#: src/Views/menu-admin.php:96
+msgid "Detailed"
+msgstr "Détaillé"
+
+#: src/Views/menu-admin.php:109
+msgid "Simplified"
+msgstr "Simplifié"
+
+#: src/Views/menu-diagnostics.php:53
+msgid "Advanced Diagnostics and Tools"
+msgstr "Diagnostics et outils avancés"
+
+#: src/Views/menu-diagnostics.php:57
+msgid "WP-Cron Status Check"
+msgstr "Vérification de l’état de WP-Cron"
+
+#: src/Views/menu-diagnostics.php:61 src/Views/menu-diagnostics.php:80
+msgid "Passed"
+msgstr "Succès"
+
+#: src/Views/menu-diagnostics.php:64
+msgid "WP Cron Disabled"
+msgstr "WP Cron désactivé"
+
+#: src/Views/menu-diagnostics.php:70
+msgid "Database Schema Check"
+msgstr "Vérification du schéma de la base de données"
+
+#: src/Views/menu-diagnostics.php:188
+msgid "Run Migration"
+msgstr "Exécuter la migration"
+
+#: src/Views/menu-diagnostics.php:205
+msgid "Run Data Restoration"
+msgstr "Exécuter la restauration des données"
+
+#: src/Views/tabs-future-actions.php:27 assets/js/backupPanel.js:589
+#: assets/js/backupPanel.js:1204
+msgid "General"
+msgstr "Général"
+
+#: src/Views/tabs-settings.php:30
+msgid "Diagnostics and Tools"
+msgstr "Diagnostics et outils"
+
+#: src/Modules/Expirator/Tables/ScheduledActionsTable.php:806
+msgid "Now!"
+msgstr "Maintenant !"
+
+#. translators: %s is the date interval in human readable format in the present
+#. or future
+#: src/Modules/Expirator/Tables/ScheduledActionsTable.php:782
+msgid " (%s)"
+msgstr " (%s)"
+
+#. translators: %s is the date interval in human readable format in the past
+#: src/Modules/Expirator/Tables/ScheduledActionsTable.php:776
+msgid " (%s ago)"
+msgstr " (il y a %s)"
+
+#. translators: %s: amount of time
+#: src/Modules/Expirator/Tables/ScheduledActionsTable.php:101
+msgid "%s month"
+msgid_plural "%s months"
+msgstr[0] "%s mois"
+msgstr[1] "%s mois"
+
+#. translators: %s: amount of time
+#: src/Modules/Expirator/Tables/ScheduledActionsTable.php:121
+msgid "%s minute"
+msgid_plural "%s minutes"
+msgstr[0] "%s minute"
+msgstr[1] "%s minutes"
+
+#. translators: %s: amount of time
+#: src/Modules/Expirator/Tables/ScheduledActionsTable.php:96
+msgid "%s year"
+msgid_plural "%s years"
+msgstr[0] "%s année"
+msgstr[1] "%s années"
+
+#. translators: %s: amount of time
+#: src/Modules/Expirator/Tables/ScheduledActionsTable.php:106
+msgid "%s week"
+msgid_plural "%s weeks"
+msgstr[0] "%s semaine"
+msgstr[1] "%s semaines"
+
+#. translators: %s: amount of time
+#: src/Modules/Expirator/Tables/ScheduledActionsTable.php:111
+msgid "%s day"
+msgid_plural "%s days"
+msgstr[0] "%s jour"
+msgstr[1] "%s jours"
+
+#. translators: %s: amount of time
+#: src/Modules/Expirator/Tables/ScheduledActionsTable.php:116
+msgid "%s hour"
+msgid_plural "%s hours"
+msgstr[0] "%s heure"
+msgstr[1] "%s heures"
+
+#. translators: %s: amount of time
+#: src/Modules/Expirator/Tables/ScheduledActionsTable.php:126
+msgid "%s second"
+msgid_plural "%s seconds"
+msgstr[0] "%s seconde"
+msgstr[1] "%s secondes"
+
+#. translators: %1$s is the link to the PHP strtotime function documentation,
+#. %2$s and %3$s are the opening and closing code tags. Please, do not
+#. translate the date format text, since PHP will not be able to calculate
+#. using non-english terms.
+#: src/Modules/Expirator/Controllers/SettingsController.php:252
+#: src/Views/menu-general.php:41
+msgid "Set the offset to use for the default action date and time. For information on formatting, see %1$s. For example, you could enter %2$s+1 month%3$s or %2$s+1 week 2 days 4 hours 2 seconds%3$s or %2$snext Thursday%3$s. Please, use only terms in English."
+msgstr "Définir le décalage à utiliser pour la date et l’heure de l’action par défaut. Pour plus d’informations sur le formatage, voir %1$s. Par exemple, vous pouvez saisir %2$s+1 mois%3$s ou %2$s+1 semaine 2 jours 4 heures 2 secondes%3$s ou %2$sprochain jeudi%3$s. Veuillez utiliser uniquement des termes en anglais."
+
+#: src/Views/expire-column.php:115
+msgid "Action was not scheduled due to a configuration issue. Please attempt to schedule it again."
+msgstr "L’action n’a pas pu être planifiée en raison d’un problème de configuration. Veuillez essayer de la replanifier."
+
+#: legacy/classes/Display.class.php:328
+msgid "The database schema could not be fixed. Please, contact the support team."
+msgstr "Le schéma de la base de données n’a pas pu être corrigé. Veuillez contacter l’équipe de support."
+
+#: legacy/classes/Display.class.php:323
+msgid "The database schema was fixed."
+msgstr "Le schéma de la base de données a été corrigé."
+
+#: src/Modules/Expirator/Migrations/V30001RestorePostMeta.php:147
+msgid "Restore post meta data after v3.0.1"
+msgstr "Restaurer les méta-données des publications après la v3.0.1"
+
+#: legacy/classes/Display.class.php:308
+msgid "The legacy actions arguments restoration has been enqueued and will run asynchronously."
+msgstr "La restauration des arguments des actions héritées a été mise en file d’attente et s’exécutera de manière asynchrone."
+
+#: src/Views/menu-diagnostics.php:201
+msgid "Restore Legacy Action Arguments"
+msgstr "Restaurer les arguments d’action hérités"
+
+#: src/Views/menu-diagnostics.php:208
+msgid "Restore legacy action arguments as Post Meta. This is useful if you have issues with 3rd party plugins that read that data. This will run in the background and may take a while."
+msgstr "Restaure les arguments d’action hérités en tant que métas de la publication. Cela est utile si vous avez des problèmes avec des extensions tierces qui lisent ces données. Ceci est effectué en arrière-plan et peut prendre un certain temps."
+
+#: src/Views/menu-diagnostics.php:191
+msgid "Migrate legacy future actions from WP Cron to the new Action Scheduler. This will run in the background and may take a while."
+msgstr "Migrer les actions futures héritées de WP Cron vers le nouveau planificateur d’actions. Cette opération s’effectuera en arrière-plan et peut prendre un certain temps."
+
+#: src/Views/menu-notifications.php:50
+msgid "Email Notification"
+msgstr "Notification par e-mail"
+
+#: src/Views/menu-display.php:235
+msgid "Example: "
+msgstr "Exemple : "
+
+#: src/Views/menu-diagnostics.php:302
+msgid "This is a legacy feature and will be removed in a future version."
+msgstr "Il s’agit d’une fonctionnalité héritée du passé qui sera supprimée dans une prochaine version."
+
+#: src/Views/menu-diagnostics.php:221
+msgid "Legacy Cron Schedule"
+msgstr "Calendrier Cron hérité"
+
+#: src/Modules/Expirator/Controllers/PostListController.php:235
+#: src/Modules/Workflows/Controllers/PostsList.php:93
+msgid "No future action"
+msgstr "Aucune action future"
+
+#. translators: %1$s opens a span tag, %2$s is the action name, %3$s ends a
+#. span tag, %4$s is the a span tag, %5$s is the a span tag, %6$s is the a span
+#. tag
+#: src/Views/expire-column.php:77
+msgid "%1$s%2$s%3$s on %5$s%4$s%6$s"
+msgstr "%1$s%2$s%3$s sur %5$s%4$s%6$s"
+
+#: src/Modules/Expirator/Controllers/SettingsController.php:262
+msgid "Default Values"
+msgstr "Valeurs par défaut"
+
+#: src/Modules/Expirator/Tables/ScheduledActionsTable.php:710
+msgid "Scheduled date: "
+msgstr "Date planifiée : "
+
+#: src/Modules/Expirator/Tables/ScheduledActionsTable.php:704
+msgid "Arguments: "
+msgstr "Arguments : "
+
+#: src/Modules/Expirator/Tables/ScheduledActionsTable.php:698
+msgid "Status: "
+msgstr "État : "
+
+#: src/Modules/Expirator/Tables/ScheduledActionsTable.php:692
+msgid "Action: "
+msgstr "Action : "
+
+#: src/Modules/Expirator/Tables/ScheduledActionsTable.php:681
+msgid "View log"
+msgstr "Voir le journal"
+
+#: src/Modules/Expirator/Tables/ScheduledActionsTable.php:156
+msgid "Action Logs"
+msgstr "Journaux des actions"
+
+#: src/Modules/Expirator/Tables/ScheduledActionsTable.php:77
+msgid "Cancel the action. This will prevent the action from running in the future"
+msgstr "Annuler l’action. Cela empêchera l’exécution de l’action à l’avenir"
+
+#: src/Modules/Expirator/Tables/ScheduledActionsTable.php:488
+msgid "Process the action now"
+msgstr "Traiter l’action maintenant"
+
+#: src/Modules/Expirator/Tables/ScheduledActionsTable.php:88
+#: src/Modules/Expirator/Tables/ScheduledActionsTable.php:489
+msgid "Run"
+msgstr "Exécuter"
+
+#: src/Modules/Expirator/Controllers/BlockEditorController.php:183
+#: src/Modules/Expirator/Controllers/BulkEditController.php:224
+#: src/Modules/Expirator/Controllers/ClassicEditorController.php:454
+#: src/Modules/Expirator/Controllers/QuickEditController.php:370
+#: src/Modules/Expirator/Tables/ScheduledActionsTable.php:50
+#: src/Modules/Mcp/Services/PostTypeSettingsService.php:110
+#: src/Modules/Workflows/Domain/Steps/Actions/Definitions/DoAction.php:66
+#: src/Modules/Workflows/Domain/Steps/Triggers/Definitions/OnCustomAction.php:66
+#: src/Modules/Workflows/Domain/Steps/Triggers/Definitions/OnPostMetaChange.php:155
+#: assets/js/assets_jsx_workflow-editor_components_app_jsx.js:8138
+#: assets/js/assets_jsx_workflow-editor_components_app_jsx.js:12283
+msgid "Action"
+msgstr "Action"
+
+#. translators: %s is the post title
+#: src/Modules/Expirator/Models/ExpirablePostModel.php:662
+msgid "Future Action Complete \"%s\""
+msgstr "Action Future terminée « %s »"
+
+#: src/Modules/Expirator/Migrations/V30000WPCronToActionsScheduler.php:121
+msgid "Migrate legacy scheduled actions after v3.0.0"
+msgstr "Migration des actions planifiées héritées après la version 3.0.0"
+
+#: src/Modules/Expirator/Migrations/V30000ReplaceFooterPlaceholders.php:71
+msgid "Migrate legacy footer placeholders after v3.0.0"
+msgstr "Migration des textes indicatifs hérités du pied de page après la v3.0.0"
+
+#: src/Modules/Expirator/Migrations/V30000ActionArgsSchema.php:61
+msgid "Migrate legacy actions arguments schema after v3.0.0"
+msgstr "Migration du schéma des arguments des actions héritées après la v3.0.0"
+
+#. translators: %s: new post status
+#: src/Modules/Expirator/ExpirationActions/PostStatusToDraft.php:90
+#: src/Modules/Expirator/ExpirationActions/PostStatusToPrivate.php:90
+#: src/Modules/Expirator/ExpirationActions/PostStatusToTrash.php:90
+msgid "Change status to %s"
+msgstr "Modifier l’état en %s"
+
+#: src/Modules/Expirator/ExpirationActions/ChangePostStatus.php:54
+#: src/Modules/Expirator/ExpirationActions/PostStatusToDraft.php:52
+#: src/Modules/Expirator/ExpirationActions/PostStatusToPrivate.php:52
+#: src/Modules/Expirator/ExpirationActions/PostStatusToTrash.php:52
+msgid "Status didn't change."
+msgstr "L’état n’a pas été modifié."
+
+#: src/Modules/Expirator/Controllers/ScheduledActionsController.php:237
+msgid "Popup"
+msgstr "Fenêtre surgissante"
+
+#: src/Modules/Expirator/Controllers/ScheduledActionsController.php:227
+msgid "List"
+msgstr "Liste"
+
+#: src/Modules/Expirator/Controllers/ScheduledActionsController.php:219
+msgid "Log format"
+msgstr "Format du journal"
+
+#: src/Modules/Expirator/Controllers/BlockEditorController.php:149
+#: src/Modules/Expirator/Controllers/BulkEditController.php:188
+#: src/Modules/Expirator/Controllers/ClassicEditorController.php:150
+#: src/Modules/Expirator/Controllers/ClassicEditorController.php:408
+#: src/Modules/Expirator/Controllers/QuickEditController.php:334
+#: src/Modules/Expirator/Controllers/ScheduledActionsController.php:131
+#: src/Modules/Expirator/Controllers/ScheduledActionsController.php:132
+#: src/Modules/Expirator/Controllers/SettingsController.php:570
+#: src/Views/menu-admin.php:45 src/Views/tabs-future-actions.php:53
+msgid "Future Actions"
+msgstr "Actions Future"
+
+#: src/Modules/Expirator/Controllers/PostListController.php:89
+#: src/Modules/Workflows/Controllers/PostsList.php:77
+msgid "Future Action"
+msgstr "Action Future"
+
+#: src/Modules/Workflows/Domain/Steps/Actions/Definitions/AddPostTerm.php:93
+#: src/Modules/Workflows/Domain/Steps/Actions/Definitions/AddPostTerm.php:120
+#: src/Modules/Workflows/Domain/Steps/Actions/Definitions/RemovePostTerm.php:90
+#: src/Modules/Workflows/Domain/Steps/Actions/Definitions/RemovePostTerm.php:124
+#: src/Modules/Workflows/Domain/Steps/Actions/Definitions/SetPostTerm.php:93
+#: src/Modules/Workflows/Domain/Steps/Actions/Definitions/SetPostTerm.php:120
+#: src/Modules/Workflows/Domain/Steps/Triggers/Definitions/OnTermsAdded.php:125
+#: assets/js/assets_jsx_workflow-editor_components_app_jsx.js:6210
+#: assets/js/assets_jsx_workflow-editor_components_app_jsx.js:6222
+msgid "Terms"
+msgstr "Termes"
+
+#: src/Modules/Expirator/Controllers/BlockEditorController.php:150
+#: src/Modules/Expirator/Controllers/BulkEditController.php:189
+#: src/Modules/Expirator/Controllers/ClassicEditorController.php:409
+#: src/Modules/Expirator/Controllers/QuickEditController.php:335
+#: src/Views/menu-admin.php:68
+msgid "Enable Future Action"
+msgstr "Activer l’action Future"
+
+#: src/Views/menu-notifications.php:52
+msgid "Whenever an action runs, an email can be sent to alert users."
+msgstr "Chaque fois qu’une action est exécutée, un e-mail peut être envoyé pour alerter les utilisateurs/utilisatrices."
+
+#. translators: %s is the list of terms
+#: src/Modules/Expirator/Tables/ScheduledActionsTable.php:578
+msgid "Terms: %s"
+msgstr "Termes : %s"
+
+#. Description of the plugin
+#: post-expirator.php
+msgid "PublishPress Future allows you to schedule automatic changes to posts, pages and other content types."
+msgstr "PublishPress Future vous permet de planifier des changements automatiques sur les publications, les pages et d’autres types de publication."
+
+#: legacy/classes/Display.class.php:299
+msgid "The legacy future actions migration has been enqueued and will run asynchronously."
+msgstr "La migration des actions Future héritées a été mise en file d’attente et s’exécutera de manière asynchrone."
+
+#: src/Views/menu-diagnostics.php:184
+msgid "Migrate Legacy Future Actions"
+msgstr "Migrer les actions Future héritées"
+
+#: src/Modules/Expirator/Controllers/BulkEditController.php:247
+msgid "Update the existing actions for posts"
+msgstr "Mise à jour des actions existantes pour les publications"
+
+#: src/Modules/Expirator/Controllers/BulkEditController.php:246
+msgid "Add action if none exists for posts"
+msgstr "Ajouter une action si aucune n’existe pour les publications"
+
+#: src/Modules/Expirator/Controllers/BulkEditController.php:245
+msgid "Add or update action for posts"
+msgstr "Ajouter ou mettre à jour l’action pour les publications"
+
+#: src/Modules/Expirator/Controllers/BulkEditController.php:248
+msgid "Remove action from posts"
+msgstr "Retirer l’action des publications"
+
+#. translators: 1: old post status, 2: new post status
+#: src/Modules/Expirator/ExpirationActions/ChangePostStatus.php:62
+#: src/Modules/Expirator/ExpirationActions/PostStatusToDraft.php:60
+#: src/Modules/Expirator/ExpirationActions/PostStatusToPrivate.php:60
+#: src/Modules/Expirator/ExpirationActions/PostStatusToTrash.php:60
+msgid "Status has been successfully changed from \"%1$s\" to \"%2$s\"."
+msgstr "L’état a bien été modifié de « %1$s » à « %2$s »."
+
+#: src/Modules/Expirator/Tables/ScheduledActionsTable.php:76
+#: src/Modules/Expirator/Tables/ScheduledActionsTable.php:89
+#: assets/js/backupPanel.js:663
+msgid "Cancel"
+msgstr "Annuler"
+
+#: src/Views/menu-display.php:69 src/Views/menu-display.php:107
+msgid "PHP Date Function"
+msgstr "Fonction date de PHP"
+
+#. translators: %1$s and %2$s are placeholders for the link to by the Pro
+#. version
+#: src/Modules/VersionNotices/Module.php:95
+msgid "You're using PublishPress Future Free. The Pro version has more features and support. %1$sUpgrade to Pro%2$s"
+msgstr "Vous utilisez PublishPress Future Free. La version Pro offre plus de fonctionnalités et de support. %1$sPasser à la version Pro%2$s"
+
+#: src/Modules/Workflows/Models/StepTypesModel.php:146
+#: src/Views/tabs-settings.php:38
+#: assets/js/assets_jsx_workflow-editor_components_app_jsx.js:2906
+msgid "Debug"
+msgstr "Débogage"
+
+#: src/Views/ad-banner-right-sidebar.php:42
+msgid "View Knowledge Base"
+msgstr "Voir la base de connaissances"
+
+#: src/Views/ad-banner-right-sidebar.php:35
+msgid "Detailed documentation is also available on the plugin website."
+msgstr "Une documentation détaillée est également disponible sur le site de l’extension."
+
+#: src/Views/ad-banner-right-sidebar.php:24
+msgid "Request Support"
+msgstr "Demande de support"
+
+#: src/Views/ad-banner-right-sidebar.php:18
+msgid "If you need help or have a new feature request, let us know."
+msgstr "Si vous avez besoin d’aide ou si vous avez une nouvelle demande de fonctionnalité, faites-le nous savoir."
+
+#: src/Modules/Expirator/Controllers/SettingsController.php:481
+#: src/Modules/Settings/Controllers/Controller.php:302
+msgid "Form Validation Failure: Sorry, your nonce did not verify."
+msgstr "Échec de la validation du formulaire : Désolé, votre nonce n’a pas été vérifié."
+
+#: src/Modules/Expirator/Controllers/SettingsController.php:295
+msgid "Save changes"
+msgstr "Enregistrer les modifications"
+
+#: src/Modules/Expirator/Controllers/SettingsController.php:294
+msgid "Default terms:"
+msgstr "Termes par défaut :"
+
+#: src/Modules/Expirator/Controllers/SettingsController.php:290
+#: src/Views/menu-general.php:48
+msgid "PHP strtotime function"
+msgstr "Fonction strtotime de PHP"
+
+#: src/Views/ad-banner-right-sidebar.php:12
+msgid "Need PublishPress Future Support?"
+msgstr "Vous avez besoin du support de PublishPress Future ?"
+
+#. translators: %s: post type singular label
+#: src/Modules/Expirator/ExpirationActions/StickPost.php:46
+#: src/Modules/Expirator/ExpirationActions/UnstickPost.php:46
+msgid "%s didn't change."
+msgstr "%s n’a pas été modifié."
+
+#. translators: %s is the post type singular label
+#: src/Modules/Expirator/ExpirationActions/PostCategorySet.php:58
+msgid "No terms were changed on the %s."
+msgstr "Aucun terme n’a été modifié dans la %s."
+
+#. translators: %s is the post type singular label
+#: src/Modules/Expirator/ExpirationActions/PostCategoryRemove.php:56
+#: src/Modules/Expirator/ExpirationActions/PostCategoryRemoveAll.php:56
+msgid "No terms were removed from the %s."
+msgstr "Aucun terme n’a été supprimé des %s."
+
+#. translators: %s is the post type singular label
+#: src/Modules/Expirator/ExpirationActions/PostCategoryAdd.php:65
+msgid "No terms were added to the %s."
+msgstr "Aucun terme n’a été ajouté à la %s."
+
+#. translators: %s: post type singular label
+#: src/Modules/Expirator/ExpirationActions/DeletePost.php:47
+msgid "%s was not deleted."
+msgstr "%s n’a pas été supprimée."
+
+#: src/Modules/Expirator/Models/ExpirablePostModel.php:493
+msgid "Email not sent."
+msgstr "E-mail non envoyé."
+
+#: src/Modules/Expirator/Models/ExpirablePostModel.php:493
+msgid "Email sent."
+msgstr "E-mail envoyé."
+
+#: src/Modules/Expirator/Models/ExpirablePostModel.php:489
+msgid "Email is disabled."
+msgstr "L’e-mail est désactivé."
+
+#: src/Modules/Expirator/Controllers/PluginsListController.php:50
+#: src/Modules/VersionNotices/Module.php:137
+#: assets/js/assets_jsx_workflow-editor_components_app_jsx.js:10235
+msgid "Upgrade to Pro"
+msgstr "Passer à la version Pro"
+
+#: src/Modules/Expirator/Controllers/SettingsController.php:287
+#: src/Views/menu-general.php:29
+msgid "Default Date/Time Offset"
+msgstr "Décalage date/heure par défaut"
+
+#. translators: %s: post type singular label
+#: src/Modules/Expirator/ExpirationActions/UnstickPost.php:53
+msgid "%s has been removed from stickies list."
+msgstr "%s a été retirée de la liste des épinglées."
+
+#. translators: %s: post type singular label
+#: src/Modules/Expirator/ExpirationActions/StickPost.php:53
+msgid "%s has been added to stickies list."
+msgstr "%s a été ajoutée à la liste des épinglées."
+
+#. translators: %s: post type singular label
+#: src/Modules/Expirator/ExpirationActions/DeletePost.php:54
+msgid "%s has been successfully deleted."
+msgstr "%s a bien été supprimée."
+
+#. translators: 1: taxonomy name, 2: post type singular label, 3: updated
+#. terms, 4: original terms
+#: src/Modules/Expirator/ExpirationActions/PostCategorySet.php:69
+msgid "The following terms (%1$s) were set to the %2$s: \"%3$s\". The old list of terms on the post was: %4$s."
+msgstr "Les termes suivants (%1$s) ont été définis dans les %2$s : %3$s. L’ancienne liste de termes de la publication était : %4$s."
+
+#. translators: %1$s is the taxonomy name, %2$s is the post type singular
+#. label, %3$s is the removed terms list, %4$s is the updated terms list
+#: src/Modules/Expirator/ExpirationActions/PostCategoryRemove.php:67
+msgid "The following terms (%1$s) were removed from the %2$s: %3$s. The new list of terms on the post is: %4$s."
+msgstr "Les termes suivants (%1$s) ont été retirés des %2$s : %3$s. La nouvelle liste de termes dans la publication est la suivante : %4$s."
+
+#. translators: %1$s is the taxonomy label, %2$s is the post type singular
+#. label, %3$s is the list of terms added, %4$s is the list of terms on the
+#. post
+#: src/Modules/Expirator/ExpirationActions/PostCategoryAdd.php:77
+msgid "The following terms (%1$s) were added to the %2$s: \"%3$s\". The full list of terms on the post is: %4$s."
+msgstr "Les termes suivants (%1$s) ont été ajoutés aux %2$s : « %3$s ». La liste complète des termes de la publication est la suivante : %4$s."
+
+#: src/Modules/Expirator/Controllers/BlockEditorController.php:120
+#: src/Modules/Expirator/Controllers/BulkEditController.php:157
+#: src/Modules/Expirator/Controllers/ClassicEditorController.php:379
+#: src/Modules/Expirator/Controllers/QuickEditController.php:303
+#: src/Modules/Expirator/Controllers/SettingsController.php:280
+#: assets/js/assets_jsx_workflow-editor_components_app_jsx.js:6184
+msgid "Taxonomy"
+msgstr "Taxonomie"
+
+#: src/Views/menu-diagnostics.php:247
+msgid "Posts and expiration settings"
+msgstr "Réglages des publications et de l’expiration"
+
+#: legacy/classes/Display.class.php:113 legacy/classes/Display.class.php:141
+msgid "You do not have permission to configure PublishPress Future."
+msgstr "Vous n’avez pas les droits nécessaires pour configurer PublishPress Future."
+
+#: src/Views/tabs-settings.php:25
+#: assets/js/assets_jsx_workflow-editor_components_app_jsx.js:8140
+#: assets/js/assets_jsx_workflow-editor_components_app_jsx.js:12285
+#: assets/js/backupPanel.js:601 assets/js/backupPanel.js:1216
+msgid "Advanced"
+msgstr "Avancé"
+
+#: src/Views/tabs-future-actions.php:37 assets/js/backupPanel.js:595
+#: assets/js/backupPanel.js:1210
+msgid "Display"
+msgstr "Afficher"
+
+#: legacy/classes/Display.class.php:604
+msgid "Contact"
+msgstr "Contact"
+
+#: legacy/classes/Display.class.php:602
+msgid "Contact the PublishPress team"
+msgstr "Contacter l’équipe PublishPress"
+
+#: legacy/classes/Display.class.php:595
+msgid "Documentation"
+msgstr "Documentation"
+
+#: legacy/classes/Display.class.php:593
+msgid "Future Documentation"
+msgstr "Documentation de Future"
+
+#: legacy/classes/Display.class.php:586
+msgid "About"
+msgstr "À propos"
+
+#: legacy/classes/Display.class.php:584
+msgid "About PublishPress Future"
+msgstr "À propos de PublishPress Future"
+
+#: src/Modules/Workflows/Models/StepTypesModel.php:101
+msgid "PublishPress Future"
+msgstr "PublishPress Future"
+
+#. translators: %1$s is the plugin name, %2$s is the star rating markup
+#: legacy/classes/Display.class.php:567
+msgid "If you like %1$s, please leave us a %2$s rating. Thank you!"
+msgstr "Si vous appréciez %1$s, veuillez nous laisser une note de %2$s. Merci !"
+
+#: src/Views/menu-advanced.php:90
+msgid "Toggle between preserving or deleting data after the plugin is deactivated."
+msgstr "Permutez entre la conservation ou la suppression des données après la désactivation de l’extension."
+
+#: src/Views/menu-advanced.php:85
+msgid "Delete data"
+msgstr "Supprimer les données"
+
+#: src/Views/menu-advanced.php:75
+msgid "Preserve data"
+msgstr "Conserver les données"
+
+#: src/Views/menu-advanced.php:63 src/Views/menu-advanced.php:67
+msgid "Preserve Data After Deactivating the Plugin"
+msgstr "Conserver les données après la désactivation de l’extension"
+
+#: src/Modules/Workflows/Domain/Steps/Actions/Definitions/AddPostMeta.php:137
+#: src/Modules/Workflows/Domain/Steps/Actions/Definitions/AddPostTerm.php:125
+#: src/Modules/Workflows/Domain/Steps/Actions/Definitions/ChangePostStatus.php:123
+#: src/Modules/Workflows/Domain/Steps/Actions/Definitions/DeactivatePostWorkflow.php:122
+#: src/Modules/Workflows/Domain/Steps/Actions/Definitions/DeactivatePostWorkflow.php:132
+#: src/Modules/Workflows/Domain/Steps/Actions/Definitions/DeletePost.php:108
+#: src/Modules/Workflows/Domain/Steps/Actions/Definitions/DeletePostMeta.php:130
+#: src/Modules/Workflows/Domain/Steps/Actions/Definitions/DuplicatePost.php:148
+#: src/Modules/Workflows/Domain/Steps/Actions/Definitions/RemovePostTerm.php:133
+#: src/Modules/Workflows/Domain/Steps/Actions/Definitions/SetPostTerm.php:125
+#: src/Modules/Workflows/Domain/Steps/Actions/Definitions/StickPost.php:108
+#: src/Modules/Workflows/Domain/Steps/Actions/Definitions/UnstickPost.php:108
+#: src/Modules/Workflows/Domain/Steps/Actions/Definitions/UpdatePost.php:120
+#: src/Modules/Workflows/Domain/Steps/Actions/Definitions/UpdatePostMeta.php:130
+#: src/Modules/Workflows/Domain/Steps/Triggers/Definitions/OnPostMetaChange.php:143
+#: src/Modules/Workflows/Models/StepTypesModel.php:92
+#: assets/js/assets_jsx_workflow-editor_components_app_jsx.js:561
+msgid "Post"
+msgstr "Publication"
+
+#: legacy/deprecated-functions.php:423
+msgid "No taxonomies found"
+msgstr "Aucune taxonomie trouvée"
+
+#: src/Views/menu-diagnostics.php:124
+msgid "Debug Logging"
+msgstr "Journalisation de débogage"
+
+#: src/Views/menu-display.php:247
+msgid "Shortcode"
+msgstr "Code court"
+
+#: src/Views/menu-advanced.php:26
+msgid "Advanced Options"
+msgstr "Options avancées"
+
+#: src/Modules/Expirator/Controllers/ClassicEditorController.php:451
+msgid "Category"
+msgstr "Catégorie"
+
+#: src/Modules/Expirator/Controllers/BlockEditorController.php:184
+#: src/Modules/Expirator/Controllers/BulkEditController.php:227
+#: src/Modules/Expirator/Controllers/ClassicEditorController.php:457
+#: src/Modules/Expirator/Controllers/QuickEditController.php:373
+msgid "Loading"
+msgstr "Chargement"
+
+#. translators: %s is a link to the PHP date function documentation
+#: src/Views/menu-display.php:103
+msgid "The default format to use when displaying the action time within a post using the shortcode or within the footer.  For information on valid formatting options, see: %s."
+msgstr "Format par défaut à utiliser pour afficher l’heure de l’action dans une publication à l’aide du code court ou dans le pied de page.  Pour plus d’informations sur les options de formatage valides, voir : %s."
+
+#. translators: %s is a link to the PHP date function documentation
+#: src/Views/menu-display.php:65
+msgid "The default format to use when displaying the action date within a post using the shortcode or within the footer.  For information on valid formatting options, see: %s."
+msgstr "Format par défaut à utiliser pour afficher la date de l’action dans une publication à l’aide du code court ou dans le pied de page.  Pour plus d’informations sur les options de formatage valides, voir : %s."
+
+#: src/Views/tabs-future-actions.php:22 assets/js/backupPanel.js:586
+#: assets/js/backupPanel.js:1201
+msgid "Post Types"
+msgstr "Types de publication"
+
+#. Author of the plugin
+#: post-expirator.php legacy/classes/Display.class.php:615
+#: src/Framework/WordPress/Facade/McpFacade.php:62
+msgid "PublishPress"
+msgstr "PublishPress"
+
+#. Author URI of the plugin
+#: post-expirator.php
+msgid "http://publishpress.com"
+msgstr "http://publishpress.com"
+
+#. translators: 1: is the blog name, 2: the email subject
+#: src/Modules/Expirator/Models/ExpirablePostModel.php:666
+msgid "[%1$s] %2$s"
+msgstr "[%1$s] %2$s"
+
+#: src/Modules/Expirator/Models/ExpirationActionsModel.php:151
+msgid "Trash"
+msgstr "Corbeille"
+
+#: src/Modules/Expirator/ExpirationActions/StickPost.php:75
+msgid "Stick"
+msgstr "Épingler"
+
+#: src/Modules/Expirator/ExpirationActions/UnstickPost.php:75
+msgid "Unstick"
+msgstr "Ne plus épingler"
+
+#: src/Views/menu-notifications.php:59 src/Views/menu-notifications.php:62
+msgid "Enable Email Notification?"
+msgstr "Activer la notification par e-mail ?"
+
+#: src/Views/menu-notifications.php:129
+msgid "Enter a comma separate list of emails that you would like to be notified when the action runs.  This will be applied to ALL post types.  You can set post type specific emails on the Defaults tab."
+msgstr "Saisissez une liste d’e-mails séparés par des virgules que vous souhaitez voir notifiés lorsque l’action est exécutée.  Cette liste sera appliquée à tous les types de publication.  Vous pouvez définir des e-mails spécifiques à chaque type de publication dans l’onglet Valeurs par défaut."
+
+#: src/Views/menu-notifications.php:112
+msgid "This will include all users with the role of \"Administrator\" in the email."
+msgstr "Tous les utilisateurs et utilisatrices ayant le rôle d’administrateur ou administratrice seront inclus dans l’e-mail."
+
+#: src/Views/menu-notifications.php:80
+msgid "This will enable or disable the send of email notification on future action."
+msgstr "Ceci vous permet d’activer ou de désactiver l’envoi d’une notification par e-mail pour les actions Future."
+
+#: src/Modules/Expirator/Controllers/SettingsController.php:282
+#: src/Views/menu-notifications.php:122 src/Views/menu-notifications.php:178
+msgid "Who to Notify"
+msgstr "Personne à notifier"
+
+#: src/Modules/Expirator/Controllers/SettingsController.php:283
+msgid "Enter a comma separated list of emails that you would like to be notified when the action runs."
+msgstr "Saisir une liste d’e-mails séparés par des virgules que vous souhaitez voir notifiés lorsque l’action est exécutée."
+
+#: src/Views/menu-notifications.php:89 src/Views/menu-notifications.php:92
+msgid "Include Blog Administrators?"
+msgstr "Inclure les administrateurs/administratrices ?"
+
+#: src/Modules/Expirator/Controllers/SettingsController.php:267
+msgid "Active"
+msgstr "Actif"
+
+#: src/Modules/Expirator/ExpirationActions/DeletePost.php:76
+#: src/Modules/Expirator/Tables/ScheduledActionsTable.php:87
+#: assets/js/assets_jsx_workflow-editor_components_app_jsx.js:7430
+#: assets/js/assets_jsx_workflow-editor_components_app_jsx.js:12337
+#: assets/js/assets_jsx_workflow-editor_components_app_jsx.js:15897
+msgid "Delete"
+msgstr "Supprimer"
+
+#: src/Modules/Expirator/Models/ExpirationActionsModel.php:150
+msgid "Private"
+msgstr "Privé"
+
+#: src/Modules/Expirator/Tables/ScheduledActionsTable.php:724
+#: src/Views/menu-diagnostics.php:241
+msgid "Date"
+msgstr "Date"
+
+#: src/Views/menu-admin.php:181 src/Views/menu-advanced.php:102
+#: src/Views/menu-display.php:370 src/Views/menu-general.php:124
+#: src/Views/menu-notifications.php:195
+msgid "Save Changes"
+msgstr "Enregistrer les modifications"
+
+#: src/Modules/Expirator/Models/ExpirationActionsModel.php:149
+#: assets/js/assets_jsx_workflow-editor_components_app_jsx.js:18995
+msgid "Draft"
+msgstr "Brouillon"
+
+#. Plugin URI of the plugin
+#: post-expirator.php
+msgid "http://wordpress.org/extend/plugins/post-expirator/"
+msgstr "http://wordpress.org/extend/plugins/post-expirator/"
+
+#: src/Views/menu-diagnostics.php:151
+msgid "Enable Debugging"
+msgstr "Activer le débogage"
+
+#: src/Views/menu-diagnostics.php:131
+msgid "Disable Debugging"
+msgstr "Désactiver le débogage"
+
+#: legacy/classes/Display.class.php:293
+msgid "Debugging Table Emptied"
+msgstr "Table de débogage vidée"
+
+#: legacy/classes/Display.class.php:285
+msgid "Debugging Enabled"
+msgstr "Débogage activé"
+
+#: legacy/classes/Display.class.php:279
+msgid "Debugging Disabled"
+msgstr "Débogage désactivé"
+
+#: src/Views/menu-display.php:231
+msgid "The inline css which will be used to style the footer text."
+msgstr "Les CSS en ligne qui seront utilisées pour styler le texte de pied de page."
+
+#: src/Views/menu-diagnostics.php:137
+msgid "Purge Debug Log"
+msgstr "Purge le log de débogage"
+
+#: src/Views/menu-debug-log.php:18
+msgid "Below is a dump of the debugging table, this should be useful for troubleshooting."
+msgstr "Ci-dessous une extraction de la table de débogage, cela devrait vous aider."
+
+#: src/Views/menu-display.php:220
+msgid "Footer Style"
+msgstr "Style du pied de page"
+
+#: src/Views/menu-display.php:168
+msgid "Footer Contents"
+msgstr "Contenus du pied de page"
+
+#: src/Modules/Expirator/Controllers/SettingsController.php:263
+msgid "Use the values below to set the default actions/values to be used for each for the corresponding post types.  These values can all be overwritten when creating/editing the post/page."
+msgstr "Utilisez les valeurs ci-dessous pour définir les actions/valeurs par défaut à utiliser pour chaque type de publication correspondant. Ces valeurs peuvent toutes être remplacées lors de la création/modification de la publication/page."
+
+#: src/Views/menu-diagnostics.php:244
+msgid "Event"
+msgstr "Évènement"
+
+#: src/Views/menu-diagnostics.php:229
+msgid "The below table will show all currently scheduled cron events for the plugin with the next run time."
+msgstr "Le tableau ci-dessous affiche tous les évènements cron actuellement planifiés pour l’extension avec la prochaine date d’exécution."
+
+#: src/Views/menu-display.php:179
+msgid "Enter the text you would like to appear at the bottom of every post which has an action scheduled.  The following placeholders will be replaced with the future action date in the following format:"
+msgstr "Saisissez le texte que vous souhaitez voir apparaître au bas de chaque publication pour laquelle une action a été programmée.  Les espaces réservés suivants seront remplacés par la date de l’action future dans le format suivant :"
+
+#: src/Modules/Expirator/Controllers/SettingsController.php:270
+msgid "Select the default action for the post type."
+msgstr "Sélectionner l’action par défaut pour le type de publication."
+
+#: src/Modules/Expirator/Controllers/PluginsListController.php:70
+#: src/Modules/Expirator/Controllers/SettingsController.php:132
+#: src/Modules/Expirator/Controllers/SettingsController.php:133
+#: src/Modules/Workflows/Domain/Steps/Actions/Definitions/DeactivatePostWorkflow.php:69
+#: src/Modules/Workflows/Domain/Steps/Triggers/Definitions/OnPostWorkflowEnable.php:69
+#: src/Views/tabs-settings.php:49
+#: assets/js/assets_jsx_workflow-editor_components_app_jsx.js:15510
+msgid "Settings"
+msgstr "Réglages"
+
+#: src/Modules/Expirator/Tables/ScheduledActionsTable.php:725
+#: src/Modules/Workflows/Domain/Steps/Actions/Definitions/AppendDebugLog.php:72
+#: src/Modules/Workflows/Domain/Steps/Actions/Definitions/SendEmail.php:102
+#: src/Modules/Workflows/Domain/Steps/Actions/Definitions/SendEmail.php:150
+#: src/Modules/Workflows/Domain/Steps/Actions/Definitions/SendInSiteNotification.php:94
+#: src/Modules/Workflows/Domain/Steps/Actions/Definitions/SendInSiteNotification.php:107
+#: src/Modules/Workflows/Domain/Steps/Actions/Definitions/SendInSiteNotification.php:168
+#: src/Modules/Workflows/Domain/Steps/Actions/Definitions/SendInSiteNotification.php:185
+#: src/Modules/Workflows/Domain/Steps/Actions/Definitions/UserInteraction.php:83
+#: src/Modules/Workflows/Domain/Steps/Actions/Definitions/UserInteraction.php:97
+#: src/Modules/Workflows/Domain/Steps/Actions/Definitions/UserInteraction.php:180
+#: src/Modules/Workflows/Domain/Steps/Actions/Definitions/UserInteraction.php:197
+msgid "Message"
+msgstr "Message"
+
+#: src/Views/menu-diagnostics.php:148 src/Views/menu-display.php:153
+#: src/Views/menu-notifications.php:77 src/Views/menu-notifications.php:109
+#: src/Views/menu-notifications.php:166
+msgid "Disabled"
+msgstr "Désactivé"
+
+#: src/Views/menu-diagnostics.php:128 src/Views/menu-display.php:142
+#: src/Views/menu-notifications.php:69 src/Views/menu-notifications.php:100
+#: src/Views/menu-notifications.php:158
+msgid "Enabled"
+msgstr "Activé"
+
+#: src/Modules/Debug/DebugLogDisplayHelper.php:91
+#: src/Modules/Debug/Views/raw-debug-log.html.php:41
+#: src/Modules/Settings/Controllers/Controller.php:215
+#: src/Views/menu-debug-log.php:121
+msgid "Debugging table is currently empty."
+msgstr "La table de débogage est actuellement vide."
+
+#: src/Views/menu-general.php:25
+msgid "Defaults"
+msgstr "Défaut"
+
+#: src/Views/menu-diagnostics.php:145
+msgid "View Debug Logs"
+msgstr "Voir les logs de déboguage"
+
+#: legacy/classes/Display.class.php:399 legacy/classes/Display.class.php:453
+#: legacy/classes/Display.class.php:475
+msgid "Saved Options!"
+msgstr "Options enregistrées !"
+
+#: src/Views/menu-display.php:40
+msgid "Date Format"
+msgstr "Format de date"
+
+#: services.php:167 src/Modules/Settings/SettingsFacade.php:123
+msgid "g:ia"
+msgstr "g\\hia"
+
+#: services.php:163 src/Modules/Settings/SettingsFacade.php:122
+msgid "l F jS, Y"
+msgstr "I j F Y"
+
+#: src/Views/menu-display.php:78
+msgid "Time Format"
+msgstr "Format d’heure"
+
+#: src/Views/menu-display.php:117
+msgid "Post Footer Display"
+msgstr "Affichage dans le pied de page"
+
+#: src/Views/menu-display.php:157
+msgid "This will enable or disable displaying the future action date in the post footer."
+msgstr "Cette option permet d’activer ou de désactiver l’affichage de la date de l’action Future dans le pied de page de la publication."
+
+#: src/Views/menu-display.php:119
+msgid "Enabling this below will display the action date automatically at the end of any post which is set to run an action."
+msgstr "En activant cette option ci-dessous, la date de l’action s’affichera automatiquement à la fin de toutes les publications qui sont configurées pour exécuter une action."
+
+#: services.php:168 src/Modules/Settings/SettingsFacade.php:124
+msgid "Post expires at EXPIRATIONTIME on ACTIONDATE"
+msgstr "La publication expire à la date d’expiration (EXPIRATIONTIME) de la date d’action (ACTIONDATE)."
+
+#: src/Views/menu-display.php:128 src/Views/menu-display.php:133
+msgid "Show in Post Footer?"
+msgstr "Afficher dans le pied de page de la publication ?"
+
+#: src/Modules/Expirator/Controllers/BlockEditorController.php:198
+#: src/Modules/Expirator/Controllers/BulkEditController.php:240
+#: src/Modules/Expirator/Controllers/ClassicEditorController.php:469
+#: src/Modules/Expirator/Controllers/QuickEditController.php:382
+msgid "You must assign a taxonomy to this post type to use this feature."
+msgstr "Vous devez assigner une taxonomie à ce type de publication pour utiliser cette fonctionnalité."
+
+#. translators: %s is a code tag that wraps the shortcode attribute name.
+#: src/Views/menu-display.php:348 src/Views/menu-display.php:356
+msgid "%s - Format set here will override the value set on the settings page"
+msgstr "%s - le format défini ici remplacera la valeur définie sur la page des réglages."

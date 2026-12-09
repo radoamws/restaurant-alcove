@@ -1,0 +1,2333 @@
+# Copyright (C) 2026 internal-links
+# This file is distributed under the same license as the internal-links package.
+msgid ""
+msgstr ""
+"Project-Id-Version: internal-links\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Language-Team: Team Updraft <support@internallinkjuicer.com>\n"
+"Last-Translator: Team Updraft <support@internallinkjuicer.com>\n"
+"POT-Creation-Date: 2026-11-04 21:46+0000\n"
+"Report-Msgid-Bugs-To: https://wordpress.org/support/plugin/internal-links\n"
+"X-Poedit-Basepath: ..\n"
+"X-Poedit-KeywordsList: __;_e;_ex:1,2c;_n:1,2;_n_noop:1,2;_nx:1,2,4c;_nx_noop:1,2,3c;_x:1,2c;esc_attr__;esc_attr_e;esc_attr_x:1,2c;esc_html__;esc_html_e;esc_html_x:1,2c\n"
+"X-Poedit-SearchPath-0: .\n"
+"X-Poedit-SearchPathExcluded-0: *.js\n"
+"X-Poedit-SourceCharset: UTF-8\n"
+"Plural-Forms: nplurals=2; plural=(n != 1);\n"
+
+#: src/wp-internal-linkjuicer.php:157
+msgid "The expected file %s is missing from your Internal Link Juicer installation."
+msgstr ""
+
+#: src/wp-internal-linkjuicer.php:157
+msgid "Most likely, WordPress did not correctly unpack the plugin when installing it."
+msgstr ""
+
+#: src/wp-internal-linkjuicer.php:157
+msgid "You should de-install and then re-install the plugin (your settings and data will be retained)."
+msgstr ""
+
+#: src/backend/adminbar.php:66
+msgid "We build your internal links in the background."
+msgstr ""
+
+#: src/backend/adminbar.php:66
+msgid "As soon as 100% is reached, your new links will be visible in the frontend."
+msgstr ""
+
+#: src/backend/adminbar.php:94
+msgid "Delete all caches"
+msgstr ""
+
+#. translators: %s: Post Type
+#: src/backend/adminbar.php:108
+msgid "Delete this %s cache"
+msgstr ""
+
+#: src/backend/adminbar.php:108
+msgid "Delete this term cache"
+msgstr ""
+
+#: src/backend/adminmenu.php:53, src/backend/adminmenu.php:54, src/backend/editor.php:53, src/backend/editor.php:64, src/backend/editor.php:536
+msgid "Internal Links"
+msgstr ""
+
+#: src/backend/column.php:28
+msgid "Configured keywords for internal linking"
+msgstr ""
+
+#: src/backend/editor.php:88
+msgid "The keywords"
+msgstr ""
+
+#: src/backend/editor.php:170, src/helper/help.php:56, src/helper/help.php:71, src/backend/menupage/includes/postboxtrait.php:36
+msgid "Get help"
+msgstr ""
+
+#: src/backend/editor.php:201
+msgid "Delete Cache"
+msgstr ""
+
+#: src/backend/editor.php:439
+msgid "Add Keyword"
+msgstr ""
+
+#: src/backend/editor.php:440, src/backend/menupage/dashboard.php:371
+msgid "Keyword"
+msgstr ""
+
+#: src/backend/editor.php:441
+msgid "Keywords get used <strong>case insensitive</strong>"
+msgstr ""
+
+#: src/backend/editor.php:442
+msgid "Separate multiple keywords by commas"
+msgstr ""
+
+#: src/backend/editor.php:443
+msgid "Configure the gap dimension."
+msgstr ""
+
+#: src/backend/editor.php:443
+msgid "It represents the number of keywords that appear between your other keywords dynamically."
+msgstr ""
+
+#: src/backend/editor.php:443
+msgid "Learn more in our documentation:"
+msgstr ""
+
+#: src/backend/editor.php:443
+msgid "Click here to open"
+msgstr ""
+
+#: src/backend/editor.php:444
+msgid "Keyword gaps"
+msgstr ""
+
+#: src/backend/editor.php:445
+msgid "Add gap"
+msgstr ""
+
+#: src/backend/editor.php:446
+msgid "Gap type"
+msgstr ""
+
+#: src/backend/editor.php:447
+msgid "Minimum"
+msgstr ""
+
+#: src/backend/editor.php:448
+msgid "Exact"
+msgstr ""
+
+#: src/backend/editor.php:449
+msgid "Maximum"
+msgstr ""
+
+#: src/backend/editor.php:450
+msgid "Minimum amount of keywords within the gap."
+msgstr ""
+
+#: src/backend/editor.php:450
+msgid "No upper limits."
+msgstr ""
+
+#: src/backend/editor.php:451
+msgid "Exact amount of keywords within the gap."
+msgstr ""
+
+#: src/backend/editor.php:452
+msgid "Maximum amount of keywords within the gap."
+msgstr ""
+
+#: src/backend/editor.php:453
+msgid "Overrides the general setting for the current asset."
+msgstr ""
+
+#: src/backend/editor.php:454
+msgid "Toggle to add/remove from global blacklist."
+msgstr ""
+
+#: src/backend/editor.php:455
+msgid "Toggle to add/remove incoming links limit."
+msgstr ""
+
+#: src/backend/editor.php:456
+msgid "Toggle to add/remove outgoing links limit."
+msgstr ""
+
+#: src/backend/editor.php:457
+msgid "Insert gaps between keywords"
+msgstr ""
+
+#: src/backend/editor.php:458, src/backend/menupage/dashboard.php:85
+msgid "Configured keywords"
+msgstr ""
+
+#: src/backend/editor.php:459
+msgid "This keyword already exists."
+msgstr ""
+
+#: src/backend/editor.php:460
+msgid "No keyword defined."
+msgstr ""
+
+#: src/backend/editor.php:461
+msgid "Length of given keyword not valid."
+msgstr ""
+
+#: src/backend/editor.php:462
+msgid "Multiple consecutive placeholders are not allowed."
+msgstr ""
+
+#: src/backend/editor.php:463
+msgid "No keywords configured."
+msgstr ""
+
+#: src/backend/editor.php:464
+msgid "Exact keyword gap:"
+msgstr ""
+
+#: src/backend/editor.php:465
+msgid "Maximum keyword gap:"
+msgstr ""
+
+#: src/backend/editor.php:466
+msgid "Minimum keyword gap:"
+msgstr ""
+
+#: src/backend/editor.php:467
+msgid "Limit incoming Links:"
+msgstr ""
+
+#: src/backend/editor.php:468
+msgid "Maximum incoming links:"
+msgstr ""
+
+#: src/backend/editor.php:469
+msgid "Keywords, that don`t get linked in the current content:"
+msgstr ""
+
+#: src/backend/editor.php:470
+msgid "With the free Basic version of the Iternal Link Juicer, you can block 2 keywords from being linked."
+msgstr ""
+
+#: src/backend/editor.php:471
+msgid "Upgrade to Pro and add unlimited keywords"
+msgstr ""
+
+#: src/backend/editor.php:472
+msgid "Configured keyword blacklist:"
+msgstr ""
+
+#: src/backend/editor.php:473
+msgid "Is on global blacklist:"
+msgstr ""
+
+#: src/backend/editor.php:474
+msgid "Limit links per paragraph:"
+msgstr ""
+
+#: src/backend/editor.php:475
+msgid "Maximum links per paragraph:"
+msgstr ""
+
+#: src/backend/editor.php:476
+msgid "Limit outgoing Links:"
+msgstr ""
+
+#: src/backend/editor.php:477
+msgid "Maximum outgoing links:"
+msgstr ""
+
+#: src/backend/editor.php:478
+msgid "Cache cleared."
+msgstr ""
+
+#: src/backend/editor.php:479
+msgid "Upgrade to Pro"
+msgstr ""
+
+#: src/backend/editor.php:481, src/backend/menupage/settings.php:111
+msgid "This is a PRO Feature."
+msgstr ""
+
+#: src/backend/editor.php:482
+msgid "Keyword Duplicate for:"
+msgstr ""
+
+#: src/backend/editor.php:502, src/helper/options.php:40, src/backend/menupage/tools.php:156
+msgid "This feature is part of the Pro version"
+msgstr ""
+
+#: src/backend/notices.php:33
+msgid "Warning"
+msgstr ""
+
+#: src/backend/notices.php:34
+msgid "Your website is hosted using the LiteSpeed web server."
+msgstr ""
+
+#: src/backend/notices.php:36
+msgid "Please consult this FAQ if you have problems building links."
+msgstr ""
+
+#. translators: %1s represents the plugin support link value.
+#: src/backend/notices.php:69
+msgid "Hey - you have been using the Internal Link Juicer for a while now - that's great."
+msgstr ""
+
+#: src/backend/notices.php:69
+msgid "If you like us, please consider leaving a positive review to spread the word."
+msgstr ""
+
+#: src/backend/notices.php:69
+msgid "Or if you have any issues or questions please leave us a support message %s."
+msgstr ""
+
+#: src/backend/notices.php:69
+msgid "here"
+msgstr ""
+
+#: src/backend/notices.php:69
+msgid "Thank you so much!"
+msgstr ""
+
+#: src/backend/notices.php:69
+msgid "Team Internal Link Juicer"
+msgstr ""
+
+#: src/backend/notices.php:211
+msgid "Error:"
+msgstr ""
+
+#: src/backend/notices.php:211
+msgid "template not found"
+msgstr ""
+
+#: src/core/app.php:451
+msgid "Activate custom fields"
+msgstr ""
+
+#: src/core/app.php:452
+msgid "Maximize compatibility with builders, themes and plugins enabling linking from <strong>custom fields</strong>."
+msgstr ""
+
+#: src/core/app.php:1108, src/backend/menupage/settings.php:41, src/backend/menupage/settings.php:160
+msgid "Settings"
+msgstr ""
+
+#: src/core/app.php:1143
+msgid "The security check failed; try refreshing the page."
+msgstr ""
+
+#: src/core/app.php:1153
+msgid "You are not allowed to run this command."
+msgstr ""
+
+#: src/core/compat.php:350, src/core/compat.php:363
+msgid "Yoast focus keywords"
+msgstr ""
+
+#: src/core/compat.php:439, src/core/compat.php:452
+msgid "RankMath focus keywords"
+msgstr ""
+
+#: src/core/compat.php:688
+msgid "You can select the fields created by ACF for posts here"
+msgstr ""
+
+#: src/core/compat.php:698
+msgid "You can select the fields created by ACF for terms here"
+msgstr ""
+
+#: src/core/compat.php:709
+msgid "Full power of ACF"
+msgstr ""
+
+#: src/core/compat.php:709
+msgid "Configure custom fields from ACF and enable automatic linking in your custom created content."
+msgstr ""
+
+#: src/core/options.php:373
+msgid "General settings section"
+msgstr ""
+
+#: src/core/options.php:374
+msgid "All settings related to the use of the plugin."
+msgstr ""
+
+#: src/core/options.php:377
+msgid "Content settings section"
+msgstr ""
+
+#: src/core/options.php:378
+msgid "Configure how the plugin should behave regarding the internal linking."
+msgstr ""
+
+#: src/core/options.php:381
+msgid "Links settings section"
+msgstr ""
+
+#: src/core/options.php:382
+msgid "Setting options for the output of the generated links."
+msgstr ""
+
+#: src/core/options.php:385
+msgid "Actions section"
+msgstr ""
+
+#: src/core/options.php:386
+msgid "Different action buttons related to the use of the plugin"
+msgstr ""
+
+#. translators: %s: Taxonomy Title
+#: src/data/content.php:250, src/data/content.php:247
+msgid "Edit %s"
+msgstr ""
+
+#. translators: %s: Taxonomy Title
+#: src/data/content.php:309, src/data/content.php:306
+msgid "View %s"
+msgstr ""
+
+#. translators: %1$s is the keyword and %2$d is the number of duplicates.
+#: src/database/keywords.php:73
+msgid "Keyword %1$s has %2$d duplicate."
+msgstr ""
+
+#. translators: %1$s is the keyword and %2$d is the number of duplicates.
+#: src/database/keywords.php:75
+msgid "Keyword %1$s has %2$d duplicates."
+msgstr ""
+
+#: src/database/keywords.php:120
+msgid "Show Duplicate Details"
+msgstr ""
+
+#: src/database/keywords.php:126
+msgid "See More"
+msgstr ""
+
+#: src/database/keywords.php:128, src/templates/notices/horizontal-notice.php:65, src/templates/notices/horizontal-notice.php:63
+msgid "Dismiss"
+msgstr ""
+
+#: src/enumeration/keywordorder.php:40
+msgid "First configured keyword gets linked first"
+msgstr ""
+
+#: src/enumeration/keywordorder.php:42
+msgid "Highest word count gets linked first"
+msgstr ""
+
+#: src/enumeration/keywordorder.php:44
+msgid "Lowest word count gets linked first"
+msgstr ""
+
+#: src/enumeration/keywordorder.php:46
+msgid "Highest character count gets linked first"
+msgstr ""
+
+#: src/enumeration/keywordorder.php:48
+msgid "Lowest character count gets linked first"
+msgstr ""
+
+#: src/enumeration/tagexclusion.php:45
+msgid "Headlines"
+msgstr ""
+
+#: src/enumeration/tagexclusion.php:47
+msgid "Strong text"
+msgstr ""
+
+#: src/enumeration/tagexclusion.php:49
+msgid "Div container"
+msgstr ""
+
+#: src/enumeration/tagexclusion.php:51
+msgid "Tables"
+msgstr ""
+
+#: src/enumeration/tagexclusion.php:53
+msgid "Image captions"
+msgstr ""
+
+#: src/enumeration/tagexclusion.php:55
+msgid "Ordered lists"
+msgstr ""
+
+#: src/enumeration/tagexclusion.php:57
+msgid "Unordered lists"
+msgstr ""
+
+#: src/enumeration/tagexclusion.php:59
+msgid "Blockquotes"
+msgstr ""
+
+#: src/enumeration/tagexclusion.php:61
+msgid "Italic text"
+msgstr ""
+
+#: src/enumeration/tagexclusion.php:63
+msgid "Inline quotes"
+msgstr ""
+
+#: src/enumeration/tagexclusion.php:65
+msgid "Sourcecode"
+msgstr ""
+
+#: src/helper/ajax.php:138
+msgid "Index rebuild successfully scheduled."
+msgstr ""
+
+#: src/helper/ajax.php:143
+msgid "There has been an error in initiating the index rebuild."
+msgstr ""
+
+#: src/helper/ajax.php:244, src/backend/menupage/dashboard.php:315, src/backend/menupage/dashboard.php:352
+msgid "Edit"
+msgstr ""
+
+#: src/helper/ajax.php:245, src/backend/menupage/dashboard.php:316, src/backend/menupage/dashboard.php:353
+msgid "Open"
+msgstr ""
+
+#: src/helper/ajax.php:247, src/backend/menupage/dashboard.php:313
+msgid "Show incoming links"
+msgstr ""
+
+#: src/helper/ajax.php:248, src/backend/menupage/dashboard.php:314
+msgid "Show outgoing links"
+msgstr ""
+
+#: src/helper/ajax.php:276
+msgid "Show usage"
+msgstr ""
+
+#: src/helper/ajax.php:312, src/helper/ajax.php:394, src/helper/ajax.php:817
+msgid "Source"
+msgstr ""
+
+#: src/helper/ajax.php:310, src/helper/ajax.php:394, src/posttypes/customlinks.php:287
+msgid "Target"
+msgstr ""
+
+#: src/helper/ajax.php:315, src/helper/export.php:33, src/backend/menupage/dashboard.php:86
+msgid "Type"
+msgstr ""
+
+#: src/helper/ajax.php:315, src/backend/menupage/dashboard.php:78, src/backend/menupage/dashboard.php:293
+msgid "Anchor text"
+msgstr ""
+
+#: src/helper/ajax.php:359
+msgid "With the free basic version you can view the first 3 links in the detail view."
+msgstr ""
+
+#: src/helper/ajax.php:360, src/helper/ajax.php:420
+msgid "Upgrade to Pro and view all"
+msgstr ""
+
+#: src/helper/ajax.php:394, src/helper/ajax.php:818
+msgid "Source type"
+msgstr ""
+
+#: src/helper/ajax.php:394
+msgid "Target type"
+msgstr ""
+
+#: src/helper/ajax.php:419
+msgid "The detail view for anchor texts is part of the Pro version."
+msgstr ""
+
+#: src/helper/ajax.php:483
+msgid "Your web host does not allow file uploads."
+msgstr ""
+
+#: src/helper/ajax.php:483
+msgid "Please fix the problem and try again."
+msgstr ""
+
+#: src/helper/ajax.php:532
+msgid "Timeout."
+msgstr ""
+
+#: src/helper/ajax.php:532
+msgid "Please try to upload again"
+msgstr ""
+
+#: src/helper/ajax.php:549
+msgid "Nothing to import or no data for import found."
+msgstr ""
+
+#: src/helper/ajax.php:627
+msgid "The Caches were cleared."
+msgstr ""
+
+#. translators: %s: Post Type
+#: src/helper/ajax.php:705
+msgid "The cache for the %s has been cleared."
+msgstr ""
+
+#: src/helper/ajax.php:705
+msgid "The cache for the term has been cleared."
+msgstr ""
+
+#: src/helper/ajax.php:762, src/helper/ajax.php:793
+msgid "Unauthorized user"
+msgstr ""
+
+#: src/helper/ajax.php:766, src/helper/ajax.php:797
+msgid "Nonce verification failed"
+msgstr ""
+
+#: src/helper/batchinfo.php:60
+msgid "Build complete"
+msgstr ""
+
+#: src/helper/batchinfo.php:63
+msgid "Currently building..."
+msgstr ""
+
+#: src/helper/batchinfo.php:65
+msgid "Nothing scheduled"
+msgstr ""
+
+#: src/helper/batchinfo.php:67
+msgid "Unknown"
+msgstr ""
+
+#: src/helper/batchinfo.php:153, src/backend/menupage/dashboard.php:239
+msgid "at"
+msgstr ""
+
+#: src/helper/export.php:33
+msgid "ID"
+msgstr ""
+
+#: src/helper/export.php:33
+msgid "Keywords (ILJ)"
+msgstr ""
+
+#: src/helper/export.php:33, src/backend/menupage/dashboard.php:84, src/backend/menupage/keywords-editor/table.php:116, src/backend/menupage/keywords-editor/table.php:221
+msgid "Title"
+msgstr ""
+
+#: src/helper/export.php:33
+msgid "Url"
+msgstr ""
+
+#. translators: %s: Custom Field Name
+#: src/helper/regex-custom-field.php:46
+msgid "Custom field name starts with '%s'"
+msgstr ""
+
+#. translators: %s: Custom Field Name
+#: src/helper/regex-custom-field.php:56
+msgid "Custom field name ends with '%s'"
+msgstr ""
+
+#. translators: %s: Custom Field Name
+#: src/helper/regex-custom-field.php:66
+msgid "Custom field name contains '%s'"
+msgstr ""
+
+#: src/posttypes/customlinks.php:74
+msgid "Open URL"
+msgstr ""
+
+#: src/posttypes/customlinks.php:146, src/posttypes/customlinks.php:144
+msgid "Help"
+msgstr ""
+
+#: src/posttypes/customlinks.php:175, src/posttypes/customlinks.php:185, src/posttypes/customlinks.php:189, src/backend/menupage/customlinks.php:20, src/backend/menupage/dashboard.php:312, src/backend/menupage/keywords-editor/table.php:183
+msgid "Custom Links"
+msgstr ""
+
+#: src/posttypes/customlinks.php:176
+msgid "Custom link"
+msgstr ""
+
+#: src/posttypes/customlinks.php:177, src/posttypes/customlinks.php:179, src/posttypes/customlinks.php:181
+msgid "Add link"
+msgstr ""
+
+#: src/posttypes/customlinks.php:178
+msgid "All links"
+msgstr ""
+
+#: src/posttypes/customlinks.php:180
+msgid "Edit link"
+msgstr ""
+
+#: src/posttypes/customlinks.php:182
+msgid "Search links"
+msgstr ""
+
+#: src/posttypes/customlinks.php:183, src/posttypes/customlinks.php:184
+msgid "No Links Found"
+msgstr ""
+
+#: src/posttypes/customlinks.php:191
+msgid "Custom links for automatic linking."
+msgstr ""
+
+#: src/posttypes/customlinks.php:234
+msgid "Link target"
+msgstr ""
+
+#: src/posttypes/customlinks.php:235
+msgid "Nofollow"
+msgstr ""
+
+#: src/posttypes/customlinks.php:236
+msgid "New window"
+msgstr ""
+
+#: src/posttypes/customlinks.php:256
+msgid "No URL set."
+msgstr ""
+
+#: src/posttypes/customlinks.php:296
+msgid "Link options"
+msgstr ""
+
+#: src/posttypes/customlinks.php:305, src/posttypes/customlinks.php:401, src/backend/menupage/tour/settings.php:40
+msgid "Save"
+msgstr ""
+
+#: src/posttypes/customlinks.php:395
+msgid "No permission to edit links."
+msgstr ""
+
+#: src/posttypes/customlinks.php:407
+msgid "Are you sure?"
+msgstr ""
+
+#: src/posttypes/customlinks.php:415
+msgid "Delete"
+msgstr ""
+
+#: src/posttypes/customlinks.php:440
+msgid "Target URL"
+msgstr ""
+
+#: src/posttypes/customlinks.php:451
+msgid "The URL that should get linked."
+msgstr ""
+
+#: src/posttypes/customlinks.php:456
+msgid "Link status"
+msgstr ""
+
+#: src/posttypes/customlinks.php:461
+msgid "Active"
+msgstr ""
+
+#: src/posttypes/customlinks.php:464, src/posttypes/customlinks.php:612
+msgid "Inactive"
+msgstr ""
+
+#: src/posttypes/customlinks.php:491
+msgid "Add nofollow attribute"
+msgstr ""
+
+#: src/posttypes/customlinks.php:496
+msgid "The custom URL gets linked with <code>rel=\"nofollow\"</code> attribute."
+msgstr ""
+
+#: src/posttypes/customlinks.php:503
+msgid "Open in new window"
+msgstr ""
+
+#: src/posttypes/customlinks.php:507
+msgid "The link to the custom URL gets opened in a new tab."
+msgstr ""
+
+#: src/posttypes/customlinks.php:651, src/posttypes/customlinks.php:652
+msgid "The Custom Link has been updated."
+msgstr ""
+
+#: src/posttypes/customlinks.php:653
+msgid "The Custom Link has been published."
+msgstr ""
+
+#: src/posttypes/customlinks.php:654
+msgid "The Custom Link has been saved."
+msgstr ""
+
+#: src/posttypes/customlinks.php:655
+msgid "The Custom Link draft has been updated."
+msgstr ""
+
+#: src/backend/menupage/dashboard.php:37, src/backend/menupage/dashboard.php:117
+msgid "Dashboard"
+msgstr ""
+
+#: src/backend/menupage/dashboard.php:79
+msgid "Character count"
+msgstr ""
+
+#: src/backend/menupage/dashboard.php:80
+msgid "Word count"
+msgstr ""
+
+#: src/backend/menupage/dashboard.php:81
+msgid "Frequency"
+msgstr ""
+
+#: src/backend/menupage/dashboard.php:87
+msgid "Incoming links"
+msgstr ""
+
+#: src/backend/menupage/dashboard.php:88
+msgid "Outgoing links"
+msgstr ""
+
+#: src/backend/menupage/dashboard.php:89, src/backend/menupage/dashboard.php:332
+msgid "Action"
+msgstr ""
+
+#: src/backend/menupage/dashboard.php:96, src/backend/menupage/dashboard.php:305
+msgid "Loading..."
+msgstr ""
+
+#: src/backend/menupage/dashboard.php:121
+msgid "Installed version"
+msgstr ""
+
+#: src/backend/menupage/dashboard.php:126
+msgid "Plugin related"
+msgstr ""
+
+#: src/backend/menupage/dashboard.php:132
+msgid "Linkindex info"
+msgstr ""
+
+#: src/backend/menupage/dashboard.php:139
+msgid "Statistics"
+msgstr ""
+
+#: src/backend/menupage/dashboard.php:169
+msgid "Docs & how to"
+msgstr ""
+
+#: src/backend/menupage/dashboard.php:169
+msgid "Learn how to use the plugin"
+msgstr ""
+
+#: src/backend/menupage/dashboard.php:173
+msgid "Interactive tour"
+msgstr ""
+
+#: src/backend/menupage/dashboard.php:173
+msgid "A quick guided tutorial"
+msgstr ""
+
+#: src/backend/menupage/dashboard.php:177
+msgid "Request support"
+msgstr ""
+
+#: src/backend/menupage/dashboard.php:177
+msgid "Get help through our forum"
+msgstr ""
+
+#: src/backend/menupage/dashboard.php:196
+msgid "Link statistics"
+msgstr ""
+
+#: src/backend/menupage/dashboard.php:197
+msgid "Anchor text statistics"
+msgstr ""
+
+#: src/backend/menupage/dashboard.php:221
+msgid "Rebuild index"
+msgstr ""
+
+#: src/backend/menupage/dashboard.php:227
+msgid "Index has no entries yet"
+msgstr ""
+
+#: src/backend/menupage/dashboard.php:228
+msgid "Start to set some keywords to your posts"
+msgstr ""
+
+#: src/backend/menupage/dashboard.php:228
+msgid "learn how it works"
+msgstr ""
+
+#: src/backend/menupage/dashboard.php:229
+msgid "Or hit then `Build index` button to start right now"
+msgstr ""
+
+#: src/backend/menupage/dashboard.php:230
+msgid "Build index"
+msgstr ""
+
+#: src/backend/menupage/dashboard.php:237
+msgid "Amount of links in the index"
+msgstr ""
+
+#: src/backend/menupage/dashboard.php:238
+msgid "Amount of configured keywords"
+msgstr ""
+
+#: src/backend/menupage/dashboard.php:239
+msgid "Last built"
+msgstr ""
+
+#: src/backend/menupage/dashboard.php:240
+msgid "Current index status"
+msgstr ""
+
+#: src/backend/menupage/dashboard.php:251
+msgid "Restart index build"
+msgstr ""
+
+#: src/backend/menupage/dashboard.php:291
+msgid "Incoming links to"
+msgstr ""
+
+#: src/backend/menupage/dashboard.php:292
+msgid "Outgoing links from"
+msgstr ""
+
+#: src/backend/menupage/dashboard.php:294
+msgid ": activate to sort column ascending"
+msgstr ""
+
+#: src/backend/menupage/dashboard.php:295
+msgid ": activate to sort column descending"
+msgstr ""
+
+#: src/backend/menupage/dashboard.php:296
+msgid "First"
+msgstr ""
+
+#: src/backend/menupage/dashboard.php:297
+msgid "Last"
+msgstr ""
+
+#: src/backend/menupage/dashboard.php:298
+msgid "Next"
+msgstr ""
+
+#: src/backend/menupage/dashboard.php:299
+msgid "Previous"
+msgstr ""
+
+#: src/backend/menupage/dashboard.php:300
+msgid "No data available in table"
+msgstr ""
+
+#: src/backend/menupage/dashboard.php:301
+msgid "Showing _START_ to _END_ of _TOTAL_ entries"
+msgstr ""
+
+#: src/backend/menupage/dashboard.php:302
+msgid "Showing 0 to 0 of 0 entries"
+msgstr ""
+
+#: src/backend/menupage/dashboard.php:303
+msgid "(filtered from _MAX_ total entries)"
+msgstr ""
+
+#: src/backend/menupage/dashboard.php:304
+msgid "Show _MENU_ entries"
+msgstr ""
+
+#: src/backend/menupage/dashboard.php:306
+msgid "Processing..."
+msgstr ""
+
+#: src/backend/menupage/dashboard.php:307
+msgid "Search:"
+msgstr ""
+
+#: src/backend/menupage/dashboard.php:308
+msgid "No matching records found"
+msgstr ""
+
+#: src/backend/menupage/dashboard.php:309
+msgid "Filter type"
+msgstr ""
+
+#: src/backend/menupage/dashboard.php:310
+msgid "Posts and Pages"
+msgstr ""
+
+#: src/backend/menupage/dashboard.php:311
+msgid "Taxonomies"
+msgstr ""
+
+#: src/backend/menupage/dashboard.php:332
+msgid "Page"
+msgstr ""
+
+#: src/backend/menupage/dashboard.php:332, src/backend/menupage/dashboard.php:371
+msgid "Count"
+msgstr ""
+
+#: src/backend/menupage/dashboard.php:475
+msgid "Note: This will override all pending index builds"
+msgstr ""
+
+#: src/backend/menupage/dashboard.php:473
+msgid "Note: For the case your index build gets stuck, you can restart the index build here"
+msgstr ""
+
+#: src/backend/menupage/keywords-editor.php:25, src/backend/menupage/keywords-editor.php:51
+msgid "Keywords Editor"
+msgstr ""
+
+#: src/backend/menupage/keywords-editor.php:67
+msgid "Search"
+msgstr ""
+
+#: src/backend/menupage/settings.php:46
+msgid "General"
+msgstr ""
+
+#: src/backend/menupage/settings.php:54
+msgid "Content"
+msgstr ""
+
+#: src/backend/menupage/settings.php:62
+msgid "Links"
+msgstr ""
+
+#: src/backend/menupage/settings.php:70
+msgid "Actions"
+msgstr ""
+
+#: src/backend/menupage/settings.php:90
+msgid "The results could not be loaded."
+msgstr ""
+
+#: src/backend/menupage/settings.php:91
+msgid "Minimum characters to start search"
+msgstr ""
+
+#: src/backend/menupage/settings.php:92
+msgid "Loading more results…"
+msgstr ""
+
+#: src/backend/menupage/settings.php:93
+msgid "No results found"
+msgstr ""
+
+#: src/backend/menupage/settings.php:94
+msgid "Searching…"
+msgstr ""
+
+#: src/backend/menupage/settings.php:98, src/backend/menupage/settings.php:107
+msgid "Success"
+msgstr ""
+
+#: src/backend/menupage/settings.php:108
+msgid "This will cancel all pending link building schedules - are you sure you want to do this?"
+msgstr ""
+
+#: src/backend/menupage/settings.php:109
+msgid "It will update the database collation."
+msgstr ""
+
+#: src/backend/menupage/settings.php:109
+msgid "Are you sure you want to do this?"
+msgstr ""
+
+#: src/backend/menupage/settings.php:112
+msgid "Negative numbers are not allowed."
+msgstr ""
+
+#: src/backend/menupage/settings.php:176, src/backend/menupage/tools.php:148
+msgid "Upgrade to Pro now - unlock all features"
+msgstr ""
+
+#: src/backend/menupage/settings.php:195
+msgid "Save changes"
+msgstr ""
+
+#: src/backend/menupage/settings.php:212
+msgid "Reset all keywords"
+msgstr ""
+
+#: src/backend/menupage/settings.php:213
+msgid "This will delete all existing keywords in your site - are you sure you want to do this?"
+msgstr ""
+
+#: src/backend/menupage/settings.php:218
+msgid "Reset options"
+msgstr ""
+
+#: src/backend/menupage/settings.php:219
+msgid "You are going to overwrite the existing settings in this section with the defaults."
+msgstr ""
+
+#: src/backend/menupage/tools.php:39
+msgid "Import / Export"
+msgstr ""
+
+#: src/backend/menupage/tools.php:88
+msgid "Loading"
+msgstr ""
+
+#: src/backend/menupage/tools.php:89
+msgid "An error occurred."
+msgstr ""
+
+#: src/backend/menupage/tools.php:89
+msgid "Please try again."
+msgstr ""
+
+#: src/backend/menupage/tools.php:90
+msgid "Close"
+msgstr ""
+
+#: src/backend/menupage/tools.php:91
+msgid "Start import"
+msgstr ""
+
+#: src/backend/menupage/tools.php:92
+msgid "Cancel"
+msgstr ""
+
+#: src/backend/menupage/tools.php:93
+msgid "The upload was successful."
+msgstr ""
+
+#: src/backend/menupage/tools.php:93
+msgid "You can now start importing the uploaded data."
+msgstr ""
+
+#: src/backend/menupage/tools.php:94
+msgid "Import completed successfully."
+msgstr ""
+
+#: src/backend/menupage/tools.php:95
+msgid "The upload exceeds the maximum allowed file size."
+msgstr ""
+
+#: src/backend/menupage/tools.php:100
+msgid "Please select at least one type and one source to start the import."
+msgstr ""
+
+#: src/backend/menupage/tools.php:119
+msgid "Tools for data import and export"
+msgstr ""
+
+#: src/backend/menupage/tools.php:126
+msgid "File import"
+msgstr ""
+
+#: src/backend/menupage/tools.php:134
+msgid "File export"
+msgstr ""
+
+#: src/backend/menupage/tools.php:165
+msgid "Import keyword configurations from WordPress"
+msgstr ""
+
+#: src/backend/menupage/tools.php:188
+msgid "Import plugin settings"
+msgstr ""
+
+#: src/backend/menupage/tools.php:190
+msgid "Only valid .json files, as generated from our export, are allowed."
+msgstr ""
+
+#: src/backend/menupage/tools.php:192, src/backend/menupage/tools.php:206
+msgid "Upload file"
+msgstr ""
+
+#: src/backend/menupage/tools.php:202
+msgid "Import keyword configuration from CSV file"
+msgstr ""
+
+#: src/backend/menupage/tools.php:204
+msgid "The column order and format of the CSV file must correspond to the format of our export."
+msgstr ""
+
+#: src/backend/menupage/tools.php:225
+msgid "Export plugin settings"
+msgstr ""
+
+#: src/backend/menupage/tools.php:226, src/backend/menupage/tools.php:266
+msgid "Export"
+msgstr ""
+
+#: src/backend/menupage/tools.php:234
+msgid "Export keyword configurations as CSV File"
+msgstr ""
+
+#: src/backend/menupage/tools.php:235
+msgid "With this feature all linkable content can be exported."
+msgstr ""
+
+#: src/backend/menupage/tools.php:239
+msgid "Export empty configurations"
+msgstr ""
+
+#. translators: %s: Additional Columns
+#: src/backend/menupage/tools.php:251
+msgid "Include additional columns (%s)"
+msgstr ""
+
+#: src/backend/menupage/tools.php:259
+msgid "These columns will be ignored during import"
+msgstr ""
+
+#: src/backend/menupage/tools.php:285
+msgid "Import for posts and pages from internal resources"
+msgstr ""
+
+#: src/backend/menupage/tools.php:290, src/backend/menupage/tools.php:338
+msgid "Types to apply import"
+msgstr ""
+
+#: src/backend/menupage/tools.php:294, src/backend/menupage/tools.php:299, src/backend/menupage/tools.php:358, src/backend/menupage/tools.php:361
+msgid "Import"
+msgstr ""
+
+#: src/backend/menupage/tools.php:308, src/backend/menupage/tools.php:347
+msgid "Sources"
+msgstr ""
+
+#: src/backend/menupage/tools.php:313
+msgid "Post titles"
+msgstr ""
+
+#: src/backend/menupage/tools.php:317
+msgid "Keywords from Tags"
+msgstr ""
+
+#: src/backend/menupage/tools.php:334
+msgid "Import for taxonomies from internal resources"
+msgstr ""
+
+#: src/backend/menupage/tools.php:351
+msgid "Term titles"
+msgstr ""
+
+#: src/backend/menupage/tools.php:500
+msgid "No whitelisted post types available."
+msgstr ""
+
+#: src/backend/menupage/tools.php:529
+msgid "No whitelisted taxonomy types available."
+msgstr ""
+
+#: src/backend/menupage/tour.php:57
+msgid "Adjust the link behavior"
+msgstr ""
+
+#: src/backend/menupage/tour.php:62
+msgid "Discover the most important settings"
+msgstr ""
+
+#: src/backend/menupage/tour.php:67
+msgid "Advanced linking with pro version"
+msgstr ""
+
+#: src/backend/menupage/tour.php:79
+msgid "Interactive Tour"
+msgstr ""
+
+#: src/backend/menupage/tour.php:179
+msgid "Internal Link Juicer Logo"
+msgstr ""
+
+#: src/backend/menupage/tour.php:182, src/templates/notices/thanks-for-using-main-dash.php:9, src/templates/notices/thanks-for-using-main-dash.php:9
+msgid "Internal Link Juicer"
+msgstr ""
+
+#: src/backend/menupage/tour.php:183
+msgid "Interactive tutorial"
+msgstr ""
+
+#: src/backend/menupage/tour.php:201
+msgid "Start the tutorial now"
+msgstr ""
+
+#: src/backend/menupage/tour.php:201
+msgid "Finish tutorial"
+msgstr ""
+
+#: src/backend/menupage/tour.php:201
+msgid "Next page"
+msgstr ""
+
+#: src/backend/menupage/tour.php:202
+msgid "Skip interactive tour"
+msgstr ""
+
+#: src/backend/menupage/tour.php:202
+msgid "Back to dashboard"
+msgstr ""
+
+#: src/backend/menupage/tour.php:214
+msgid "Previous page"
+msgstr ""
+
+#: src/core/options/blacklist.php:38
+msgid "Blacklist of posts that should not be used for linking"
+msgstr ""
+
+#: src/core/options/blacklist.php:47
+msgid "Posts that get configured here do not link to others automatically."
+msgstr ""
+
+#: src/core/options/blacklistchildpages.php:47
+msgid "Blacklist also child pages of blacklisted pages"
+msgstr ""
+
+#: src/core/options/cachetogglebtnswitch.php:39
+msgid "Cache"
+msgstr ""
+
+#: src/core/options/cachetogglebtnswitch.php:48
+msgid "Enable and Disable the cache"
+msgstr ""
+
+#: src/core/options/cancelalliljschedules.php:32
+msgid "Cancel all internal link juicer schedules"
+msgstr ""
+
+#: src/core/options/cancelalliljschedules.php:41
+msgid "Cancels all pending ILJ actions."
+msgstr ""
+
+#: src/core/options/cancelalliljschedules.php:56
+msgid "Cancel schedules"
+msgstr ""
+
+#: src/core/options/case-sensitive-mode-switch.php:38
+msgid "Case sensitive mode"
+msgstr ""
+
+#: src/core/options/case-sensitive-mode-switch.php:47
+msgid "When this mode is on, keywords will be matched considering their case."
+msgstr ""
+
+#: src/core/options/customfieldstolinkpost.php:83
+msgid "Custom fields of posts that get used for linking"
+msgstr ""
+
+#: src/core/options/customfieldstolinkpost.php:92
+msgid "This is a list of post custom fields that should be used for automatic linking.<br>Leave empty to not link any custom fields."
+msgstr ""
+
+#: src/core/options/customfieldstolinkterm.php:82
+msgid "Custom fields of terms that get used for linking"
+msgstr ""
+
+#: src/core/options/customfieldstolinkterm.php:91
+msgid "This is a list of term custom fields that should be used for automatic linking.<br>Leave empty to not link any custom fields."
+msgstr ""
+
+#: src/core/options/editorrole.php:48
+msgid "Minimum required user role for editing keywords"
+msgstr ""
+
+#: src/core/options/editorrole.php:57
+msgid "The minimum required capability to edit keywords."
+msgstr ""
+
+#: src/core/options/fix-database-collation.php:32
+msgid "Fix statistics table collation"
+msgstr ""
+
+#: src/core/options/fix-database-collation.php:41
+msgid "In some cases, the statistics tables are showing empty and database columns don't match with each other."
+msgstr ""
+
+#: src/core/options/fix-database-collation.php:42
+msgid "This tool can fix the issue."
+msgstr ""
+
+#: src/core/options/fix-database-collation.php:58
+msgid "Fix collations"
+msgstr ""
+
+#: src/core/options/hidestatusbar.php:38
+msgid "Hide the linkindex indicator from WordPress admin bar"
+msgstr ""
+
+#: src/core/options/hidestatusbar.php:47
+msgid "If activated, our admin bar entry will be disabled"
+msgstr ""
+
+#: src/core/options/indexgeneration.php:49
+msgid "Index generation mode"
+msgstr ""
+
+#: src/core/options/indexgeneration.php:58
+msgid "Choose your preferred approach for generating the index."
+msgstr ""
+
+#: src/core/options/indexgeneration.php:68, src/core/options/indexgeneration.php:90
+msgid "None"
+msgstr ""
+
+#: src/core/options/indexgeneration.php:68
+msgid "The index is not created by the plugin (you should set up a cronjob). Read more in our"
+msgstr ""
+
+#: src/core/options/indexgeneration.php:68
+msgid "manual"
+msgstr ""
+
+#: src/core/options/indexgeneration.php:69, src/core/options/indexgeneration.php:91
+msgid "Automatic"
+msgstr ""
+
+#: src/core/options/indexgeneration.php:69
+msgid "Any change affecting the index automatically updates the index."
+msgstr ""
+
+#: src/core/options/internalnofollow.php:38
+msgid "NoFollow for internal keyword links"
+msgstr ""
+
+#: src/core/options/internalnofollow.php:47
+msgid "Sets the <code>rel=\"nofollow\"</code> attribute for keyword links (<strong>not recommended</strong>)."
+msgstr ""
+
+#: src/core/options/keepsettings.php:39
+msgid "Keep configured keywords and plugin settings after plugin uninstall"
+msgstr ""
+
+#: src/core/options/keepsettings.php:48
+msgid "If activated, all your configured keywords and your plugin settings will remain saved - if not, everything from Internal Link Juicer gets deleted when you uninstall the plugin."
+msgstr ""
+
+#: src/core/options/keywordorder.php:38
+msgid "Order for configured keywords while linking"
+msgstr ""
+
+#: src/core/options/keywordorder.php:47
+msgid "Set the order of how your set keywords get used for building links."
+msgstr ""
+
+#: src/core/options/limit-incoming-links.php:39
+msgid "Limit incoming links"
+msgstr ""
+
+#: src/core/options/limit-incoming-links.php:59
+msgid "This is an option to globally set a limit for all post/pages/terms to have a limit on the number of incoming links each can have."
+msgstr ""
+
+#: src/core/options/limittaxonomylist.php:79
+msgid "Taxonomies, that limit linking within their terms"
+msgstr ""
+
+#: src/core/options/limittaxonomylist.php:88
+msgid "Articles within these hierarchical taxonomies link only to articles who have the same category term."
+msgstr ""
+
+#: src/core/options/link-preview-switch.php:38
+msgid "Link Preview"
+msgstr ""
+
+#: src/core/options/link-preview-switch.php:47
+msgid "Enabling this allows users to see post/term previews for generated links."
+msgstr ""
+
+#: src/core/options/link-preview-template.php:45
+msgid "Template for the Link Preview"
+msgstr ""
+
+#: src/core/options/link-preview-template.php:54
+msgid "Customize the template for rendering the link preview content."
+msgstr ""
+
+#: src/core/options/link-preview-template.php:77
+msgid "Reset to Default"
+msgstr ""
+
+#: src/core/options/linkoutputcustom.php:67
+msgid "Template for the link output (custom links)"
+msgstr ""
+
+#: src/core/options/linkoutputcustom.php:76
+msgid "You can use the placeholders <code>{{url}}</code> for the target, <code>{{excerpt}}</code> for the excerpt and <code>{{anchor}}</code> for the generated anchor text and <code>{{title}}</code> for outputting link title."
+msgstr ""
+
+#: src/core/options/linkoutputinternal.php:55
+msgid "Template for the link output (keyword links)"
+msgstr ""
+
+#: src/core/options/linkoutputinternal.php:64
+msgid "Markup for the output of generated internal links."
+msgstr ""
+
+#: src/core/options/linkoutputinternal.php:90
+msgid "You can use the placeholders <code>{{url}}</code> for the target, <code>{{excerpt}}</code> for the excerpt, <code>{{anchor}}</code> for the generated anchor text and <code>{{title}}</code> for outputting post or term title."
+msgstr ""
+
+#: src/core/options/linkoutputinternal.php:92
+msgid "You can use the placeholders <code>{{url}}</code> for the target and <code>{{anchor}}</code> for the generated anchor text."
+msgstr ""
+
+#: src/core/options/linkoutputinternal.php:93
+msgid "With the Pro version you will also have the <code>{{excerpt}}</code> placeholder available for outputting the excerpt, and <code>{{title}}</code> for outputting post/tax title."
+msgstr ""
+
+#: src/core/options/linksperpage.php:40
+msgid "Maximum amount of links per post"
+msgstr ""
+
+#: src/core/options/linksperpage.php:49, src/core/options/linkspertarget.php:49
+msgid "For an unlimited number of links, set this value to <code>0</code> ."
+msgstr ""
+
+#: src/core/options/linksperparagraph.php:62
+msgid "Maximum amount of links per paragraph"
+msgstr ""
+
+#: src/core/options/linksperparagraph.php:71
+msgid "Set the maximum links per paragraph."
+msgstr ""
+
+#: src/core/options/linksperparagraphswitch.php:39
+msgid "Limit links per paragraph"
+msgstr ""
+
+#: src/core/options/linksperparagraphswitch.php:48
+msgid "Limit the links created per paragraph"
+msgstr ""
+
+#: src/core/options/linkspertarget.php:40
+msgid "Maximum frequency of how often a post gets linked within another one"
+msgstr ""
+
+#: src/core/options/max-incoming-links.php:22
+msgid "The maximum number of links each post/page/term can have from other posts/pages/terms."
+msgstr ""
+
+#: src/core/options/max-incoming-links.php:44
+msgid "Maximum incoming links"
+msgstr ""
+
+#: src/core/options/multiplekeywords.php:39
+msgid "Link as often as possible"
+msgstr ""
+
+#: src/core/options/multiplekeywords.php:48
+msgid "Allows posts and keywords to get linked as often as possible."
+msgstr ""
+
+#: src/core/options/multiplekeywords.php:48
+msgid "Deactivates all other restrictions"
+msgstr ""
+
+#: src/core/options/nolinktags.php:38
+msgid "Exclude HTML areas from linking"
+msgstr ""
+
+#: src/core/options/nolinktags.php:47
+msgid "Content within the HTML tags that are configured here do not get used for linking."
+msgstr ""
+
+#: src/core/options/nolinktags.php:67
+msgid "Pro feature"
+msgstr ""
+
+#: src/core/options/nolinktags.php:81
+msgid "In order to exclude variable areas, simply use our provided shortcode when entering text:"
+msgstr ""
+
+#: src/core/options/nolinktags.php:81
+msgid "This text does not get linked automatically."
+msgstr ""
+
+#: src/core/options/respectexistinglinks.php:59
+msgid "Consideration of existing or manually created links"
+msgstr ""
+
+#: src/core/options/respectexistinglinks.php:68
+msgid "Do not link already manually built link targets"
+msgstr ""
+
+#: src/core/options/respectexistinglinks.php:68
+msgid "Prevents links to URLs that are already linked in the content"
+msgstr ""
+
+#: src/core/options/schedulerbatchsize.php:67
+msgid "Action Scheduler Batch Size"
+msgstr ""
+
+#: src/core/options/schedulerbatchsize.php:76
+msgid "Configure according to your environment CPU and RAM availability"
+msgstr ""
+
+#. translators: %s: Action Scheduler Minimum Batch Size
+#: src/core/options/schedulerbatchsize.php:86
+msgid "Minimum value is %s"
+msgstr ""
+
+#. translators: %s: Action Scheduler Maximum Batch Size
+#: src/core/options/schedulerbatchsize.php:88
+msgid "Maximum value is %s"
+msgstr ""
+
+#: src/core/options/schedulerbatchsize.php:90
+msgid "Small value"
+msgstr ""
+
+#: src/core/options/schedulerbatchsize.php:90
+msgid "For resource-limited servers, you should set a value close to 1, so the plugin uses less CPU and memory."
+msgstr ""
+
+#: src/core/options/schedulerbatchsize.php:91
+msgid "Large value"
+msgstr ""
+
+#: src/core/options/schedulerbatchsize.php:91
+msgid "If you have a lot of RAM and CPU, you can set a value like 100."
+msgstr ""
+
+#. translators: 1: Setting Name 2: Minimum Value 3: Maximum Value
+#: src/core/options/schedulerbatchsize.php:121
+msgid "%1$s value must be a number between %2$s and %3$s"
+msgstr ""
+
+#: src/core/options/taxonomywhitelist.php:78
+msgid "Whitelist of taxonomies, that should be used for linking"
+msgstr ""
+
+#: src/core/options/taxonomywhitelist.php:87
+msgid "All terms within the allowed taxonomies can link to other posts or terms automatically."
+msgstr ""
+
+#: src/core/options/termblacklist.php:78
+msgid "Blacklist of terms that should not be used for linking"
+msgstr ""
+
+#: src/core/options/termblacklist.php:87
+msgid "Terms that get configured here do not link to others automatically."
+msgstr ""
+
+#: src/core/options/whitelist.php:38
+msgid "Whitelist of post types, that should be used for linking"
+msgstr ""
+
+#: src/core/options/whitelist.php:47
+msgid "All posts within the allowed post types can link to other posts automatically."
+msgstr ""
+
+#: src/templates/notices/horizontal-notice.php:53, src/templates/notices/horizontal-notice.php:21
+msgid "notice image"
+msgstr ""
+
+#: src/templates/notices/horizontal-notice.php:93
+msgid "Read more"
+msgstr ""
+
+#: src/templates/notices/horizontal-notice.php:91
+msgid "Learn more"
+msgstr ""
+
+#: src/templates/notices/horizontal-notice.php:89
+msgid "Go there"
+msgstr ""
+
+#: src/templates/notices/horizontal-notice.php:87
+msgid "Sign up"
+msgstr ""
+
+#: src/templates/notices/horizontal-notice.php:85
+msgid "Get Premium."
+msgstr ""
+
+#: src/templates/notices/horizontal-notice.php:83
+msgid "Get WP-Optimize"
+msgstr ""
+
+#: src/templates/notices/horizontal-notice.php:81
+msgid "Get UpdraftPlus"
+msgstr ""
+
+#: src/templates/notices/horizontal-notice.php:79
+msgid "Get UpdraftCentral"
+msgstr ""
+
+#: src/templates/notices/horizontal-notice.php:31
+msgid "Ok, you deserve it"
+msgstr ""
+
+#: src/templates/notices/horizontal-notice.php:35
+msgid "Maybe later"
+msgstr ""
+
+#: src/templates/notices/horizontal-notice.php:39
+msgid "Never"
+msgstr ""
+
+#. translators: %1s represents the notice dismiss 'month' value.
+#: src/templates/notices/thanks-for-using-main-dash.php:6, src/templates/notices/thanks-for-using-main-dash.php:64
+msgid "Dismiss (for %s months)"
+msgstr ""
+
+#: src/templates/notices/thanks-for-using-main-dash.php:7
+msgid "Thank you for installing Internal Link Juicer."
+msgstr ""
+
+#: src/templates/notices/thanks-for-using-main-dash.php:13
+msgid "Automate the building of internal links on your WordPress website."
+msgstr ""
+
+#: src/templates/notices/thanks-for-using-main-dash.php:13
+msgid "Save time and boost SEO."
+msgstr ""
+
+#: src/templates/notices/thanks-for-using-main-dash.php:13
+msgid "You don’t need to be an SEO expert to use this plugin."
+msgstr ""
+
+#: src/templates/notices/thanks-for-using-main-dash.php:15
+msgid "Get more rated plugins below:"
+msgstr ""
+
+#: src/templates/notices/thanks-for-using-main-dash.php:20
+msgid "All-In-One Security (AIOS)"
+msgstr ""
+
+#: src/templates/notices/thanks-for-using-main-dash.php:22
+msgid "Still on the fence?"
+msgstr ""
+
+#: src/templates/notices/thanks-for-using-main-dash.php:24
+msgid "Secure your WordPress website with AIOS."
+msgstr ""
+
+#: src/templates/notices/thanks-for-using-main-dash.php:26
+msgid "Comprehensive, cost-effective, 5* rated and easy to use."
+msgstr ""
+
+#: src/templates/notices/thanks-for-using-main-dash.php:30
+msgid "WP-Optimize"
+msgstr ""
+
+#: src/templates/notices/thanks-for-using-main-dash.php:32
+msgid "Speed up and optimize your WordPress website."
+msgstr ""
+
+#: src/templates/notices/thanks-for-using-main-dash.php:34
+msgid "Cache your site, clean the database and compress images."
+msgstr ""
+
+#: src/templates/notices/thanks-for-using-main-dash.php:38
+msgid "UpdraftPlus"
+msgstr ""
+
+#: src/templates/notices/thanks-for-using-main-dash.php:40
+msgid "Back up your website with the world’s leading backup and migration plugin."
+msgstr ""
+
+#: src/templates/notices/thanks-for-using-main-dash.php:42
+msgid "Actively installed on more than 3 million WordPress websites."
+msgstr ""
+
+#: src/templates/notices/thanks-for-using-main-dash.php:46
+msgid "WPGetAPI"
+msgstr ""
+
+#: src/templates/notices/thanks-for-using-main-dash.php:48
+msgid "Connect WordPress to external APIs, without code."
+msgstr ""
+
+#: src/templates/notices/thanks-for-using-main-dash.php:52
+msgid "WP Overnight"
+msgstr ""
+
+#: src/templates/notices/thanks-for-using-main-dash.php:54
+msgid "Quality add-ons for WooCommerce."
+msgstr ""
+
+#: src/templates/notices/thanks-for-using-main-dash.php:56
+msgid "Designed to optimize your store, enhance user experience and increase revenue."
+msgstr ""
+
+#: src/templates/notices/thanks-for-using-main-dash.php:62
+msgid "More quality plugins"
+msgstr ""
+
+#: src/templates/notices/thanks-for-using-main-dash.php:62
+msgid "Premium WooCommerce plugins"
+msgstr ""
+
+#: src/backend/menupage/includes/sidebartrait.php:32
+msgid "Support us"
+msgstr ""
+
+#: src/backend/menupage/includes/sidebartrait.php:36
+msgid "Do you like the plugin?"
+msgstr ""
+
+#: src/backend/menupage/includes/sidebartrait.php:37
+msgid "<strong>Please rate us</strong> or <strong>tell your friends</strong> about the Internal Link Juicer."
+msgstr ""
+
+#: src/backend/menupage/includes/sidebartrait.php:43
+msgid "Give us your review"
+msgstr ""
+
+#: src/backend/menupage/includes/sidebartrait.php:48
+msgid "Are you looking for a <strong>new feature</strong> or have <strong>suggestions for improvement</strong>?"
+msgstr ""
+
+#: src/backend/menupage/includes/sidebartrait.php:49
+msgid "Have you <strong>found a bug</strong>?"
+msgstr ""
+
+#: src/backend/menupage/includes/sidebartrait.php:50
+msgid "Please tell us about it."
+msgstr ""
+
+#: src/backend/menupage/includes/sidebartrait.php:56
+msgid "Get in touch with us"
+msgstr ""
+
+#: src/backend/menupage/includes/sidebartrait.php:60
+msgid "Thank you for using the Internal Link Juicer"
+msgstr ""
+
+#: src/backend/menupage/includes/sidebartrait.php:82
+msgid "Hide this information forever"
+msgstr ""
+
+#: src/backend/menupage/includes/sidebartrait.php:84
+msgid "Activate pro version"
+msgstr ""
+
+#: src/backend/menupage/includes/sidebartrait.php:86
+msgid "Achieve even more with Internal Link Juicer Pro:"
+msgstr ""
+
+#: src/backend/menupage/includes/sidebartrait.php:89
+msgid "Individual Links"
+msgstr ""
+
+#: src/backend/menupage/includes/sidebartrait.php:89
+msgid "More flexible linking with your own <strong>individual URLs</strong> as link targets."
+msgstr ""
+
+#: src/backend/menupage/includes/sidebartrait.php:92
+msgid "Maximum control"
+msgstr ""
+
+#: src/backend/menupage/includes/sidebartrait.php:92
+msgid "<strong>Shortcode</strong> and <strong>settings</strong> to <strong>exclude</strong> specific areas of content <strong>from link creation</strong>."
+msgstr ""
+
+#: src/backend/menupage/includes/sidebartrait.php:95
+msgid "Focused optimization"
+msgstr ""
+
+#: src/backend/menupage/includes/sidebartrait.php:95
+msgid "Maximize your results with the comprehensive <strong>Statistics Dashboard</strong>."
+msgstr ""
+
+#: src/backend/menupage/includes/sidebartrait.php:98
+msgid "Activate taxonomies"
+msgstr ""
+
+#: src/backend/menupage/includes/sidebartrait.php:98
+msgid "Unlimited possibilities by linking even from and to <strong>categories and tags</strong>."
+msgstr ""
+
+#: src/backend/menupage/includes/sidebartrait.php:110
+msgid "Duplicate Keyword Notice"
+msgstr ""
+
+#: src/backend/menupage/includes/sidebartrait.php:110
+msgid "Get notified when the same keyword is used multiple times for linking, helping you maintain a balanced and effective internal linking strategy."
+msgstr ""
+
+#: src/backend/menupage/includes/sidebartrait.php:115
+msgid "Upgrade now"
+msgstr ""
+
+#: src/backend/menupage/keywords-editor/context.php:61
+msgid "Sorry, You're not allowed to perform this action."
+msgstr ""
+
+#: src/backend/menupage/keywords-editor/table-filters.php:48
+msgid "Filter"
+msgstr ""
+
+#: src/backend/menupage/keywords-editor/table-filters.php:69
+msgid "All Post Statuses"
+msgstr ""
+
+#: src/backend/menupage/keywords-editor/table-filters.php:76
+msgid "All Whitelisted Post Types"
+msgstr ""
+
+#: src/backend/menupage/keywords-editor/table-filters.php:104
+msgid "All Whitelisted Taxonomies"
+msgstr ""
+
+#: src/backend/menupage/keywords-editor/table.php:122
+msgid "Taxonomy"
+msgstr ""
+
+#: src/backend/menupage/keywords-editor/table.php:120
+msgid "Post Type"
+msgstr ""
+
+#: src/backend/menupage/keywords-editor/table.php:125
+msgid "Keywords"
+msgstr ""
+
+#: src/backend/menupage/keywords-editor/table.php:171
+msgid "Posts"
+msgstr ""
+
+#: src/backend/menupage/keywords-editor/table.php:177
+msgid "Terms"
+msgstr ""
+
+#: src/backend/menupage/keywords-editor/table.php:221
+msgid "Table ordered by Title."
+msgstr ""
+
+#: src/backend/menupage/tour/editor.php:23
+msgid "Begin with setting up keywords for your posts and pages"
+msgstr ""
+
+#: src/backend/menupage/tour/editor.php:27
+msgid "Find the Keyword Editor"
+msgstr ""
+
+#: src/backend/menupage/tour/editor.php:30
+msgid "The <strong>Keyword Editor</strong> is the heart of the Internal Link Juicer."
+msgstr ""
+
+#: src/backend/menupage/tour/editor.php:30
+msgid "With its help, you can <strong>configure keywords</strong> for your posts, which will later form the link text for each post."
+msgstr ""
+
+#: src/backend/menupage/tour/editor.php:32
+msgid "You can find the Keyword Editor anytime you edit content (whether pages or posts). It’s located on the <strong>right-hand sidebar</strong> within the editor window."
+msgstr ""
+
+#: src/backend/menupage/tour/editor.php:34
+msgid "In the video, we'll show you how to get to the Keyword Editor of a post or page."
+msgstr ""
+
+#: src/backend/menupage/tour/editor.php:40
+msgid "Add keywords to your content"
+msgstr ""
+
+#: src/backend/menupage/tour/editor.php:43
+msgid "With the help of the Keyword Editor, you can <strong>assign keywords to a post</strong>, which it will then use for internal links."
+msgstr ""
+
+#: src/backend/menupage/tour/editor.php:45
+msgid "Add your desired keyword to the appropriate input field and confirm using the Enter key (or by clicking the button)."
+msgstr ""
+
+#: src/backend/menupage/tour/editor.php:47
+msgid "You can add your desired keywords one by one or by separating them with commas."
+msgstr ""
+
+#: src/backend/menupage/tour/editor.php:49
+msgid "The video shows an example of how to assign a keyword to a post."
+msgstr ""
+
+#: src/backend/menupage/tour/editor.php:55
+msgid "Create smart links with the gap feature"
+msgstr ""
+
+#: src/backend/menupage/tour/editor.php:58
+msgid "With the help of the intelligent gap feature, you can <strong>diversify your anchor texts</strong> even better."
+msgstr ""
+
+#: src/backend/menupage/tour/editor.php:58
+msgid "You can get a more organic link profile and <strong>cover a wider range</strong> of possible links."
+msgstr ""
+
+#: src/backend/menupage/tour/editor.php:60
+msgid "That’s because you no longer just link to well-defined keywords or phrases."
+msgstr ""
+
+#: src/backend/menupage/tour/editor.php:60
+msgid "This feature makes it possible to define constant words of a phrase and to <strong>freely create variations</strong> in the gap between them."
+msgstr ""
+
+#: src/backend/menupage/tour/editor.php:62
+msgid "The gap feature can be activated by clicking on the link in the Keyword Editor (below the input field)."
+msgstr ""
+
+#: src/backend/menupage/tour/editor.php:63
+msgid "You have 3 options to define gaps."
+msgstr ""
+
+#: src/backend/menupage/tour/editor.php:63
+msgid "Assuming the configured gap value is 3, it behaves in the following ways, depending on the gap type:"
+msgstr ""
+
+#: src/backend/menupage/tour/editor.php:65
+msgid "<strong>\"Minimal\" Type</strong>: A phrase is linked if there are one to three words between the adjacent words."
+msgstr ""
+
+#: src/backend/menupage/tour/editor.php:66
+msgid "<strong>\"Exact\" Type</strong>:  A phrase is linked if there are exactly 3 words between the adjacent words."
+msgstr ""
+
+#: src/backend/menupage/tour/editor.php:67
+msgid "<strong>\"Maximum\" Type</strong>: A phrase is linked if there are at least 3 or more words between the adjacent words."
+msgstr ""
+
+#: src/backend/menupage/tour/editor.php:69
+msgid "The adjacent words are constant and included in the link."
+msgstr ""
+
+#: src/backend/menupage/tour/editor.php:69
+msgid "The gap keywords are variable."
+msgstr ""
+
+#: src/backend/menupage/tour/editor.php:71
+msgid "In the video, you can see an example of how to configure gaps."
+msgstr ""
+
+#: src/backend/menupage/tour/intro.php:28
+msgid "Start the tour through the plugin"
+msgstr ""
+
+#: src/backend/menupage/tour/intro.php:30
+msgid "We show you the most important functions of the Internal Link Juicer in a few minutes."
+msgstr ""
+
+#: src/backend/menupage/tour/intro.php:31
+msgid "With that you are able to start immediately and get the maximum out of your internal links."
+msgstr ""
+
+#: src/backend/menupage/tour/links.php:23
+msgid "Learn how to influence the linking behavior"
+msgstr ""
+
+#: src/backend/menupage/tour/links.php:27
+msgid "Auto-generate link outputs"
+msgstr ""
+
+#: src/backend/menupage/tour/links.php:30
+msgid "As soon as you save keywords for your content, the internal links are activated."
+msgstr ""
+
+#: src/backend/menupage/tour/links.php:32
+msgid "The plugin works with its <strong>own index</strong> for internal links."
+msgstr ""
+
+#: src/backend/menupage/tour/links.php:32
+msgid "It <strong>updates automatically</strong> after you edit content or keywords."
+msgstr ""
+
+#: src/backend/menupage/tour/links.php:32
+msgid "This won’t affect your website’s <strong>quick loading times</strong>."
+msgstr ""
+
+#: src/backend/menupage/tour/links.php:32
+msgid "This aspect makes the Internal Link Juicer <strong>distinct from other plugins</strong> with similar functionality."
+msgstr ""
+
+#: src/backend/menupage/tour/links.php:34
+msgid "The video shows an example of two different posts getting linked."
+msgstr ""
+
+#: src/backend/menupage/tour/links.php:40
+msgid "Easily customize outputs using templates"
+msgstr ""
+
+#: src/backend/menupage/tour/links.php:43
+msgid "With the help of the template feature, you can <strong>change and individualize the output</strong> of internal links."
+msgstr ""
+
+#: src/backend/menupage/tour/links.php:45
+msgid "You can find the link template settings within the plugin settings under the \"Links\" tab."
+msgstr ""
+
+#: src/backend/menupage/tour/links.php:47
+msgid "There you can update the output of a link using your own HTML code."
+msgstr ""
+
+#: src/backend/menupage/tour/links.php:47
+msgid "The template tags <code>{{url}}</code> and <code>{{anchor}}</code> are available."
+msgstr ""
+
+#: src/backend/menupage/tour/links.php:47
+msgid "In your content, these placeholders will later be replaced by the corresponding parameters (link target and anchor text)."
+msgstr ""
+
+#: src/backend/menupage/tour/links.php:49
+msgid "The video shows you one example of how to mask the built links using JavaScript."
+msgstr ""
+
+#: src/backend/menupage/tour/links.php:55
+msgid "Individually control link frequencies according to your needs"
+msgstr ""
+
+#: src/backend/menupage/tour/links.php:56
+msgid "With this feature, you can actively control link frequencies."
+msgstr ""
+
+#: src/backend/menupage/tour/links.php:56
+msgid "You can limit the maximum number of links built, or allow multiple linking of the same destination URL from the same content."
+msgstr ""
+
+#: src/backend/menupage/tour/links.php:56
+msgid "These settings can be found in the Internal Link Juicer settings under the \"Content\" tab."
+msgstr ""
+
+#: src/backend/menupage/tour/links.php:56
+msgid "Overall, you have the following options available, which cover all use cases:"
+msgstr ""
+
+#: src/backend/menupage/tour/links.php:56
+msgid "Set the “<strong>maximum number of links per post</strong>” within a single content."
+msgstr ""
+
+#: src/backend/menupage/tour/links.php:56
+msgid "With the value \"0,\" you link all possible keywords."
+msgstr ""
+
+#: src/backend/menupage/tour/links.php:56
+msgid "Set the “<strong>maximum frequency per post</strong>” of how much a post can link to a single destination URL."
+msgstr ""
+
+#: src/backend/menupage/tour/links.php:56
+msgid "Here, the value \"0\" also allows linking the maximum destination URLs, even if they are identical."
+msgstr ""
+
+#: src/backend/menupage/tour/links.php:56
+msgid "Check the “<strong>link as often as possible</strong>” box."
+msgstr ""
+
+#: src/backend/menupage/tour/links.php:56
+msgid "If you activate this setting, there will be no consideration for the maximum number of links or maximum frequency of identical target URLs."
+msgstr ""
+
+#: src/backend/menupage/tour/links.php:56
+msgid "Wherever a link is possible, this setting will create a link."
+msgstr ""
+
+#: src/backend/menupage/tour/links.php:56
+msgid "Watch the video and you will see this feature demonstrated in depth."
+msgstr ""
+
+#: src/backend/menupage/tour/pro.php:24
+msgid "Reach even more with Pro."
+msgstr ""
+
+#: src/backend/menupage/tour/pro.php:28
+msgid "Enjoy maximum freedom with custom links"
+msgstr ""
+
+#: src/backend/menupage/tour/pro.php:31
+msgid "With the custom links feature, you assign <strong>keywords to any URLs</strong> for automatic linking."
+msgstr ""
+
+#: src/backend/menupage/tour/pro.php:31
+msgid "In this way, you can create <strong>affiliate links</strong> or add <strong>content from foreign domains</strong>."
+msgstr ""
+
+#: src/backend/menupage/tour/pro.php:33
+msgid "Settings for this feature can be found in the Internal Link Juicer menu under \"Custom Links”, where you can list current links and create new individual links in no time."
+msgstr ""
+
+#: src/backend/menupage/tour/pro.php:35
+msgid "Like ordinary posts, these links are equipped with the Keyword Editor."
+msgstr ""
+
+#: src/backend/menupage/tour/pro.php:35
+msgid "To create a new custom link, you can add the <strong>destination URL</strong>, as well as any <strong>related keywords</strong>."
+msgstr ""
+
+#: src/backend/menupage/tour/pro.php:35
+msgid "The configuration takes effect immediately."
+msgstr ""
+
+#: src/backend/menupage/tour/pro.php:37
+msgid "In the video, you see one example of linking to an external Wikipedia article."
+msgstr ""
+
+#: src/backend/menupage/tour/pro.php:43
+msgid "Automatically link categories and tags for even wider coverage"
+msgstr ""
+
+#: src/backend/menupage/tour/pro.php:46
+msgid "In our Pro version, you will not only set links for posts and pages, but also <strong>taxonomies such as categories and tags</strong>. This gives you even more flexibility when creating internal links."
+msgstr ""
+
+#: src/backend/menupage/tour/pro.php:48
+msgid "For taxonomies, you’ll find your own blacklist and whitelist."
+msgstr ""
+
+#: src/backend/menupage/tour/pro.php:48
+msgid "After activating the Pro version, the Keyword Editor includes taxonomies and allows you to assign keywords for them."
+msgstr ""
+
+#: src/backend/menupage/tour/pro.php:48
+msgid "From then on, even <strong>taxonomy descriptions</strong> are used as linkable content."
+msgstr ""
+
+#: src/backend/menupage/tour/pro.php:50
+msgid "The video shows you how to link a post from a category description."
+msgstr ""
+
+#: src/backend/menupage/tour/pro.php:50
+msgid "In the same example, the article links from its own content back to the category page."
+msgstr ""
+
+#: src/backend/menupage/tour/pro.php:56
+msgid "Optimize links to the max with extensive statistical insight"
+msgstr ""
+
+#: src/backend/menupage/tour/pro.php:58
+msgid "With the <strong>extended Statistics Dashboard</strong>, you can <strong>analyze</strong> your automated internal links to the maximum."
+msgstr ""
+
+#: src/backend/menupage/tour/pro.php:58
+msgid "This feature identifies pages that have too many or few inbound/outbound links."
+msgstr ""
+
+#: src/backend/menupage/tour/pro.php:58
+msgid "You can use this information to <strong>proactively improve internal linking</strong> optimization."
+msgstr ""
+
+#: src/backend/menupage/tour/pro.php:60
+msgid "You can find the advanced statistics directly in the Statistics Dashboard for the plugin."
+msgstr ""
+
+#: src/backend/menupage/tour/pro.php:60
+msgid "Here you can <strong>sort and filter</strong> as you like."
+msgstr ""
+
+#: src/backend/menupage/tour/pro.php:60
+msgid "You can also get information about the links when clicking on the corresponding content or anchor text."
+msgstr ""
+
+#: src/backend/menupage/tour/pro.php:62
+msgid "The video shows you everything you need to know about the Statistics Dashboard."
+msgstr ""
+
+#: src/backend/menupage/tour/pro.php:77
+msgid "Get these features (and many more) by <strong>unlocking</strong> our <strong>PRO version here</strong>"
+msgstr ""
+
+#: src/backend/menupage/tour/settings.php:23
+msgid "Brief introduction to the most important settings"
+msgstr ""
+
+#: src/backend/menupage/tour/settings.php:27
+msgid "Blacklist: Exclude any content from linking"
+msgstr ""
+
+#: src/backend/menupage/tour/settings.php:30
+msgid "To <strong>prevent unwanted linking</strong>, you can take advantage of the blacklist feature."
+msgstr ""
+
+#: src/backend/menupage/tour/settings.php:30
+msgid "This feature excludes specific content from link building and gives you full control over link behavior at all times."
+msgstr ""
+
+#: src/backend/menupage/tour/settings.php:32
+msgid "You can find the blacklist in the Internal Link Juicer settings under the \"Content\" tab."
+msgstr ""
+
+#: src/backend/menupage/tour/settings.php:34
+msgid "The input field works like a keyword search."
+msgstr ""
+
+#: src/backend/menupage/tour/settings.php:34
+msgid "To <strong>exclude one or more posts from linking</strong>, follow this procedure:"
+msgstr ""
+
+#: src/backend/menupage/tour/settings.php:36
+msgid "Find the desired post (or page)."
+msgstr ""
+
+#: src/backend/menupage/tour/settings.php:38
+msgid "Add it by clicking on the blacklist."
+msgstr ""
+
+#: src/backend/menupage/tour/settings.php:42
+msgid "As a result, this article will no longer display auto-generated internal links."
+msgstr ""
+
+#: src/backend/menupage/tour/settings.php:44
+msgid "In the video, you can see how the blacklist is configured and what effects this setting has on the link."
+msgstr ""
+
+#: src/backend/menupage/tour/settings.php:50
+msgid "Whitelist: Define content types that should always be linked"
+msgstr ""
+
+#: src/backend/menupage/tour/settings.php:53
+msgid "With the whitelist, you can <strong>include post and page types</strong> that you always want <strong>to be linked</strong>. This allows you to exclude complete post types from linking beyond the blacklist."
+msgstr ""
+
+#: src/backend/menupage/tour/settings.php:55
+msgid "You can find the whitelist in the Internal Link Juicer settings under the “Content” tab."
+msgstr ""
+
+#: src/backend/menupage/tour/settings.php:55
+msgid "The whitelist setting is right under the blacklist setting."
+msgstr ""
+
+#: src/backend/menupage/tour/settings.php:57
+msgid "The input field for the whitelist opens a list with all available post and page types."
+msgstr ""
+
+#: src/backend/menupage/tour/settings.php:57
+msgid "Select all types that you want to allow linking for."
+msgstr ""
+
+#: src/backend/menupage/tour/settings.php:57
+msgid "After saving, the setting will be active."
+msgstr ""
+
+#: src/backend/menupage/tour/settings.php:59
+msgid "In the video, you can see a model configuration of the whitelist and its effect on linking behavior."
+msgstr ""
+
+#: src/backend/menupage/tour/settings.php:65
+msgid "Determine the order of configured keywords for linking"
+msgstr ""
+
+#: src/backend/menupage/tour/settings.php:67
+msgid "Configure the order in which you want to use your configured keywords for linking."
+msgstr ""
+
+#: src/backend/menupage/tour/settings.php:67
+msgid "This gives you even more influence on <strong>whether longer or shorter phrases</strong> are linked."
+msgstr ""
+
+#: src/backend/menupage/tour/settings.php:69
+msgid "You can find the order settings in the Internal Link Juicer under the \"Content\" tab, just below the whitelist."
+msgstr ""
+
+#: src/backend/menupage/tour/settings.php:71
+msgid "There are a total of 3 different settings available:"
+msgstr ""
+
+#: src/backend/menupage/tour/settings.php:73
+msgid "<strong>First configured keyword links first</strong>: Keywords are used in the order you entered them into the Keyword Editor."
+msgstr ""
+
+#: src/backend/menupage/tour/settings.php:75
+msgid "<strong>Highest word count first</strong>: Phrases with the highest word count are preferred for linking."
+msgstr ""
+
+#: src/backend/menupage/tour/settings.php:77
+msgid "<strong>Lowest word count first</strong>: Phrases with the lowest word count are preferred for linking."
+msgstr ""
+
+#: src/backend/menupage/tour/settings.php:79
+msgid "In the video, you can see how the individual settings impact linking behavior."
+msgstr ""

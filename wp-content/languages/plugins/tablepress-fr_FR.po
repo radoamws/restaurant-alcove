@@ -1,0 +1,1338 @@
+# Translation of Plugins - TablePress &#8211; Tables in WordPress made easy - Stable (latest release) in French (France)
+# This file is distributed under the same license as the Plugins - TablePress &#8211; Tables in WordPress made easy - Stable (latest release) package.
+msgid ""
+msgstr ""
+"PO-Revision-Date: 2026-11-27 17:43:51+0000\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=2; plural=n > 1;\n"
+"X-Generator: GlotPress/4.1.0\n"
+"Language: fr\n"
+"Project-Id-Version: Plugins - TablePress &#8211; Tables in WordPress made easy - Stable (latest release)\n"
+
+#: classes/class-elementor-widget-table.php:164
+#: controllers/controller-admin.php:329
+msgid "Table"
+msgstr "Tableau"
+
+#: controllers/controller-admin.php:330 controllers/controller-admin.php:331
+msgid "Insert a TablePress table"
+msgstr "Insérer un tableau TablePress"
+
+#: views/view-editor_button_thickbox.php:125
+msgid "Click the “%1$s” button for the desired table to automatically insert its Shortcode into the editor."
+msgstr "Cliquer sur le bouton « %1$s » pour insérer automatiquement le code court du tableau souhaité dans l’éditeur."
+
+#: blocks/table/block.json
+msgctxt "block keyword"
+msgid "table"
+msgstr "tableau"
+
+#: blocks/table/block.json
+msgctxt "block title"
+msgid "TablePress table"
+msgstr "Tableau TablePress"
+
+#: classes/class-elementor-widget-table.php:232 blocks/table/build/index.js:7
+#: blocks/table/src/edit.js:247
+msgid "Configuration parameters:"
+msgstr "Paramètres de configuration :"
+
+#: admin/js/build/import.js:2 admin/js/import/screen.jsx:324
+msgid "You must select a table."
+msgstr "Vous devez sélectionner un tableau."
+
+#: admin/js/build/import.js:2 admin/js/import/screen.jsx:319
+msgid "You must specify a path to a file on the server."
+msgstr "Vous devez spécifier un chemin d’accès à un fichier sur le serveur."
+
+#: admin/js/build/import.js:1 admin/js/import/screen.jsx:179
+msgid "You have selected %1$d file:"
+msgid_plural "You have selected %1$d files:"
+msgstr[0] "Vous avez sélectionné %1$d fichier :"
+msgstr[1] "Vous avez sélectionné %1$d fichiers :"
+
+#: classes/class-elementor-widget-table.php:234 blocks/table/build/index.js:7
+#: blocks/table/src/edit.js:250
+msgid "These additional parameters can be used to modify specific table features."
+msgstr "Ces paramètres supplémentaires peuvent être utilisés pour modifier des fonctionnalités de tableau spécifiques."
+
+#: blocks/table/block.json
+msgctxt "block description"
+msgid "Embed a TablePress table."
+msgstr "Embarquer un tableau TablePress."
+
+#: classes/class-elementor-widget-table.php:234
+msgid "See the TablePress Documentation for more information."
+msgstr "Consulter la documentation TablePress pour plus d’informations."
+
+#: classes/class-elementor-widget-table.php:203 blocks/table/build/index.js:7
+#: blocks/table/src/edit.js:174 blocks/table/src/edit.js:229
+msgid "Select the TablePress table that you want to embed."
+msgstr "Sélectionner le tableau TablePress à embarquer."
+
+#. translators: %1$s: URL to tables list, %2$s: Link text
+#: classes/class-elementor-widget-table.php:206 blocks/table/build/index.js:4
+#: blocks/table/src/edit.js:64
+msgid "Manage your tables."
+msgstr "Gérer ses tableaux."
+
+#: admin/js/build/edit.js:10 admin/js/build/export.js:1
+#: admin/js/build/options.js:1 admin/js/common/keyboard-shortcut.js:25
+#: admin/js/edit/data/contextmenu.js:35 admin/js/export/screen.jsx:149
+msgctxt "keyboard shortcut modifier key on a Mac keyboard"
+msgid "⌘"
+msgstr "⌘"
+
+#: views/view-edit.php:284 views/view-list.php:240
+msgid "TablePress has more to offer!"
+msgstr "TablePress a plus à offrir !"
+
+#. translators: %s: URL to TablePress website
+#: views/view-list.php:231
+msgid "It looks like you haven’t added a table yet. If you need help to get started, please find more information in the FAQ and Documentation on the <a href=\"%s\">TablePress website</a>."
+msgstr "Il semble que vous n’ayez pas encore ajouté de tableau. Si vous avez besoin d’aide pour commencer, veuillez trouver plus d’informations dans la FAQ et la documentation sur le <a href=\"%s\">site de TablePress</a>."
+
+#. translators: %s: Number of tables
+#: views/view-list.php:228
+msgid "I hope that everything works and that you are satisfied with the results of managing your %s table."
+msgid_plural "I hope that everything works and that you are satisfied with the results of managing your %s tables."
+msgstr[0] "J’espère que tout fonctionne et que vous êtes satisfait des résultats de la gestion de votre %s tableau."
+msgstr[1] "J’espère que tout fonctionne et que vous êtes satisfait des résultats de la gestion de vos %s tableaux."
+
+#: views/view-list.php:225
+msgid "Thank you for using it!"
+msgstr "Merci de l’utiliser !"
+
+#: admin/js/build/import.js:1 admin/js/import/screen.jsx:178
+msgid "Click to select files, or drag them here."
+msgstr "Cliquer pour choisir des fichiers ou les faire glisser ici."
+
+#: admin/js/build/export.js:1 admin/js/export/screen.jsx:149
+msgctxt "keyboard key"
+msgid "Ctrl"
+msgstr "Ctrl"
+
+#: views/view-import.php:163 views/view-options.php:102
+msgid "Did you know?"
+msgstr "Le saviez-vous ?"
+
+#: classes/class-view.php:460
+msgid "For help, please follow <a href=\"https://www.enable-javascript.com/\">the instructions on how to enable JavaScript in your browser</a>."
+msgstr "Pour obtenir de l’aide, <a href=\"https://www.enable-javascript.com/\">voir les instructions pour activer JavaScript dans le navigateur</a>."
+
+#: classes/class-view.php:456 controllers/environment-checks.php:36
+#: controllers/environment-checks.php:77
+msgid "Attention: Unfortunately, there is a problem!"
+msgstr "Attention : il y a un problème !"
+
+#: views/view-list.php:207
+msgid "Thank you for choosing TablePress, the most popular table plugin for WordPress!"
+msgstr "Merci d’avoir choisi TablePress, l’extension de tableau pour WordPress la plus populaire !"
+
+#: views/view-list.php:237
+msgid "Tell me more about the Premium features"
+msgstr "En savoir plus sur les fonctionnalités Premium"
+
+#: admin/js/build/export.js:1 admin/js/export/screen.jsx:148
+msgid "You can select multiple tables by holding down the “%1$s” key or the “%2$s” key for ranges."
+msgstr "Vous pouvez sélectionner plusieurs tableaux en maintenant la touche « %1$s » ou la touche « %2$s » enfoncée."
+
+#: views/view-import.php:162
+msgid "TablePress feature: Drag and Drop Import with Format Detection"
+msgstr "Fonctionnalité TablePress : importation par glisser-déposer avec détection de format"
+
+#: views/view-list.php:246
+msgid "To find out more about what’s new, please read the <a href=\"%s\"><strong>release announcement</strong></a>."
+msgstr "Pour en savoir plus sur les nouveautés, veuillez lire <a href=\"%s\"><strong>l’annonce de publication</strong></a>."
+
+#: admin/js/build/export.js:1 admin/js/export/screen.jsx:150
+msgctxt "keyboard key"
+msgid "Shift"
+msgstr "Maj"
+
+#: views/view-edit.php:89 admin/js/build/edit.js:7 admin/js/build/edit.js:10
+#: admin/js/edit/editor.js:185 admin/js/edit/header-bar.js:179
+msgid "Table Features for Site Visitors"
+msgstr "Fonctionnalités du tableau pour les internautes"
+
+#: views/view-about.php:199
+msgid "Community Support for users of the Free version"
+msgstr "Support communautaire pour les utilisateurs/utilisatrices de la version gratuite"
+
+#: views/view-about.php:197
+msgid "<a href=\"%s\">Find out more!</a>"
+msgstr "<a href=\"%s\">En savoir plus !</a>"
+
+#. translators: %1$s: Table name, %2$s: Table ID
+#: views/class-all-tables-list-table.php:264 admin/js/build/edit.js:11
+#: admin/js/edit/global-elements.jsx:103
+msgid "Preview of table “%1$s” (ID %2$s)"
+msgstr "Aperçu du tableau « %1$s » (ID %2$s)"
+
+#: controllers/controller-admin_ajax.php:298 views/view-about.php:117
+#: views/view-edit.php:450 views/view-list.php:364
+#: views/view-preview_table.php:83
+msgid "To insert a table into a post or page, paste its Shortcode at the desired place in the editor."
+msgstr "Pour insérer un tableau dans une publication/page, coller son code court à l’endroit souhaité dans l’éditeur."
+
+#. translators: %1$s: Block name
+#. translators: %1$s: Widget name
+#. translators: %1$s: Block name (TablePress table)
+#. translators: %1$s: Widget name (TablePress table)
+#: classes/class-elementor-widget-table.php:47
+#: controllers/controller-admin.php:390
+#: controllers/controller-admin_ajax.php:293
+#: controllers/controller-admin_ajax.php:296 views/view-about.php:113
+#: views/view-about.php:115 views/view-edit.php:446 views/view-edit.php:448
+#: views/view-list.php:360 views/view-list.php:362
+#: views/view-preview_table.php:78 views/view-preview_table.php:81
+#: blocks/table/build/index.js:7 blocks/table/src/edit.js:166
+msgid "TablePress table"
+msgstr "Tableau TablePress"
+
+#: classes/class-view.php:409 controllers/controller-admin.php:109
+msgid "TablePress plugin logo"
+msgstr "Logo de l’extension TablePress"
+
+#: classes/class-view.php:212
+msgid "Error code: %s"
+msgstr "Code erreur : %s"
+
+#. translators: %s: URL to FAQ page
+#: classes/class-view.php:98 views/view-about.php:145
+msgid "Common questions are answered in the <a href=\"%s\">FAQ</a>."
+msgstr "Les questions fréquentes sont revues dans la <a href=\"%s\">FAQ</a>."
+
+#: controllers/controller-admin.php:449
+msgid "Check out the Premium version of TablePress!"
+msgstr "Découvrez la version Premium de TablePress !"
+
+#: classes/class-view.php:415
+msgid "Upgrade to Premium"
+msgstr "Passer à la version Premium"
+
+#: views/view-options.php:215
+msgctxt "keyboard shortcut for Save Changes"
+msgid "%1$sS"
+msgstr "%1$s S"
+
+#. translators: %s: Number of tables
+#: views/class-all-tables-list-table.php:524
+#: views/class-editor-button-thickbox-list-table.php:264
+msgid "%s table"
+msgid_plural "%s tables"
+msgstr[0] "%s tableau"
+msgstr[1] "%s tableaux"
+
+#. translators: %s: TablePress Premium website URL
+#: views/view-about.php:176 views/view-list.php:234
+msgid "I would like to invite you to check out the <a href=\"%s\">Premium versions of TablePress</a>."
+msgstr "Je vous invite à consulter les <a href=\"%s\">versions Premium de TablePress</a>."
+
+#: views/view-about.php:196
+msgid "Users with a valid TablePress Premium license plan are eligible for Priority Email Support, directly from the plugin developer!"
+msgstr "Les utilisateurs/utilisatrices disposant d’une licence TablePress PRO valide sont éligibles à l’assistance prioritaire par e-mail, directement auprès du développeur/développeuse !"
+
+#: views/view-about.php:177 views/view-list.php:235
+msgid "The available Pro and Max plans offer user support and many exciting and helpful features for your tables."
+msgstr "Les plans Pro et Max offrent un support et de nombreuses fonctionnalités intéressantes et utiles pour vos tableaux."
+
+#: controllers/controller-admin_ajax.php:289 views/view-preview_table.php:73
+msgid "The Table Features for Site Visitors, like sorting, filtering, and pagination, are also not available in this preview!"
+msgstr "Les fonctionnalités de tableau pour les internautes, telles que le tri, le filtrage et la pagination, ne sont pas non plus disponibles dans cet aperçu !"
+
+#: classes/class-view.php:106 views/view-list.php:212
+msgid "More great features for you and your site’s visitors and priority email support are available with a Premium license plan of TablePress. <a href=\"%s\">Go check them out!</a>"
+msgstr "D’autres fonctionnalités intéressantes pour vous et les internautes ainsi qu’une assistance prioritaire par e-mail sont disponibles avec un plan de licence PRO de TablePress. <a href=\"%s\">Allez les voir !</a>"
+
+#. translators: %1$s: Block name
+#. translators: %1$s: Block name (TablePress table)
+#: controllers/controller-admin_ajax.php:293 views/view-about.php:113
+#: views/view-edit.php:446 views/view-list.php:360
+#: views/view-preview_table.php:78
+msgid "To insert a table into a post or page, add a “%1$s” block in the block editor and select the desired table."
+msgstr "Pour insérer un tableau dans une publication ou une page, ajouter un bloc « %1$s » dans l’éditeur de blocs et sélectionner le tableau souhaité."
+
+#. translators: %s: URL to TablePress premium features
+#: classes/class-view.php:560
+msgid "Take a look at the <a href=\"%s\">Premium features</a>!"
+msgstr "Jetez un coup d’œil aux <a href=\"%s\">fonctionnalités Premium</a> !"
+
+#: controllers/controller-admin.php:449
+msgid "Go Premium"
+msgstr "Passer en version premium"
+
+#: views/view-about.php:194
+msgid "Premium Support"
+msgstr "Support premium"
+
+#: views/view-edit.php:442
+msgid "To edit the content or modify the structure of this table, use the input fields and buttons below."
+msgstr "Pour modifier le contenu ou la structure de ce tableau, utilisez les champs de saisie et les boutons ci-dessous."
+
+#: controllers/controller-admin.php:519 controllers/controller-admin.php:603
+#: controllers/controller-admin.php:878 controllers/controller-admin.php:934
+#: controllers/controller-admin.php:1013 controllers/controller-admin.php:1053
+#: controllers/controller-admin.php:1186 controllers/controller-admin.php:1282
+#: controllers/controller-admin.php:1309 controllers/controller-admin.php:1350
+#: controllers/controller-admin.php:1389 controllers/controller-admin.php:1442
+#: controllers/controller-admin.php:1468
+msgid "Sorry, you are not allowed to access this page."
+msgstr "Désolé, vous n’êtes pas autorisé à accéder à cette page."
+
+#. translators: %s: Label for unknown user
+#: classes/class-tablepress.php:504
+msgid "unknown"
+msgstr "inconnu"
+
+#. translators: %s: Error message
+#: views/view-edit.php:413
+msgid "The following error was registered: %s."
+msgstr "L’erreur suivante a été enregistrée : %s."
+
+#. translators: %s: URL to TablePress website
+#: classes/class-view.php:557
+msgid "Thank you for using <a href=\"%s\">TablePress</a>."
+msgstr "Merci d’utiliser <a href=\"%s\">TablePress</a>."
+
+#: views/view-about.php:263
+msgid "Allan Jardine for <a href=\"%s\">DataTables</a>,"
+msgstr "Allan Jardine pour <a href=\"%s\">DataTables</a>,"
+
+#: views/view-about.php:264
+msgid "the translators in the <a href=\"%s\">Plugin Directory</a>,"
+msgstr "les traducteurs dans le <a href=\"%s\">répertoire Plugin</a>,"
+
+#. Plugin URI of the plugin
+#. Author URI of the plugin
+#: tablepress.php
+msgid "https://tablepress.org/"
+msgstr "https://tablepress.org/"
+
+#. Author of the plugin
+#: tablepress.php
+msgid "Tobias Bäthge"
+msgstr "Tobias Bäthge"
+
+#: views/view-list.php:223
+msgid "Tobias Bäthge, developer of TablePress"
+msgstr "Tobias Bäthge, développeur de TablePress"
+
+#: views/view-list.php:236
+msgid "Sincerely, Tobias"
+msgstr "Sincèrement, Tobias"
+
+#: views/view-list.php:260 views/view-list.php:261
+msgid "The table was deleted successfully."
+msgid_plural "The tables were deleted successfully."
+msgstr[0] "Le tableau a été supprimé avec succès."
+msgstr[1] "Les tableaux ont été supprimés avec succès."
+
+#: views/view-list.php:278
+msgid "The tables were imported successfully."
+msgstr "Les tableaux ont été importés avec succès."
+
+#: views/view-list.php:284
+msgid "Tables"
+msgstr "Tableaux"
+
+#: views/view-editor_button_thickbox.php:124 views/view-list.php:356
+msgid "This is a list of your tables."
+msgstr "Ceci est la liste de vos tableaux."
+
+#: views/class-all-tables-list-table.php:108
+msgid "Author"
+msgstr "Auteur"
+
+#: views/class-all-tables-list-table.php:109
+msgid "Last Modified By"
+msgstr "Dernière modification par"
+
+#: views/class-all-tables-list-table.php:255 admin/js/build/edit.js:10
+#: admin/js/edit/data/contextmenu.js:85 admin/js/edit/toolbar.js:446
+msgid "Copy"
+msgstr "Copier"
+
+#: views/class-all-tables-list-table.php:446
+msgid "Apply"
+msgstr "Appliquer"
+
+#: views/view-options.php:65
+msgid "User Options"
+msgstr "Options utilisateur"
+
+#: views/view-options.php:132
+msgid "Custom CSS"
+msgstr "CSS personnalisé"
+
+#: views/view-options.php:184
+msgid "Top-Level (top)"
+msgstr "Niveau racine (haut)"
+
+#: views/view-options.php:185
+msgid "Top-Level (middle)"
+msgstr "Niveau racine (milieu)"
+
+#: views/view-options.php:186
+msgid "Top-Level (bottom)"
+msgstr "Niveau racine (bas)"
+
+#. translators: %s: Connection information form label
+#: views/view-options_custom_css.php:123
+msgid "Connection Information"
+msgstr "Informations de connexion"
+
+#: views/class-all-tables-list-table.php:258
+msgctxt "row action"
+msgid "Export"
+msgstr "Exporter"
+
+#: views/class-all-tables-list-table.php:394
+msgctxt "bulk action"
+msgid "Copy"
+msgstr "Copier"
+
+#: views/class-all-tables-list-table.php:397
+msgctxt "bulk action"
+msgid "Export"
+msgstr "Exporter"
+
+#: views/class-all-tables-list-table.php:400
+msgctxt "bulk action"
+msgid "Delete"
+msgstr "Supprimer"
+
+#: views/view-options.php:83
+msgid "TablePress has some options which affect the plugin&#8217;s behavior in different areas."
+msgstr "TablePress a plusieurs options qui affectent le comportement de l’extension à différents endroits."
+
+#: views/view-options.php:146
+msgid "Information on available CSS selectors can be found in the <a href=\"%s\">Documentation</a>."
+msgstr "Des informations sur les sélecteurs CSS disponibles se trouvent dans la <a href=\"%s\">documentation</a>."
+
+#: views/view-options.php:133
+msgid "Load this &#8220;Custom CSS&#8221; code to change the table styling:"
+msgstr "Charger ces commandes de « CSS personnalisé » pour modifier le style du tableau :"
+
+#. translators: %1$s: URL to FAQ, %2$s: URL to Documentation, %3$s: URL to
+#. Support, %4$s: URL to plugin website
+#: views/view-list.php:209
+msgid "If you encounter any questions or problems, please visit the <a href=\"%1$s\">FAQ</a>, the <a href=\"%2$s\">Documentation</a>, and the <a href=\"%3$s\">Support</a> section on the <a href=\"%4$s\">plugin website</a>."
+msgstr "Si vous rencontrez un problème ou si vous avez une question, veuillez visiter les sections <a href=\"%1$s\">FAQ</a>, <a href=\"%2$s\">Documentation</a> et <a href=\"%3$s\">Support</a> sur le <a href=\"%4$s\">site web de l’extension</a>."
+
+#: views/view-list.php:217
+msgid "Welcome!"
+msgstr "Bienvenue !"
+
+#: views/class-all-tables-list-table.php:468
+msgid "You should <a href=\"%s\">add</a> a table to get started!"
+msgstr "Vous devez <a href=\"%s\">ajouter</a> un tableau pour commencer !"
+
+#: views/view-list.php:254
+msgid "Thank you for updating to TablePress %s!"
+msgstr "Merci d‘avoir mis à jour TablePress %s !"
+
+#: views/view-list.php:271
+msgid "Error: The table could not be copied."
+msgstr "Erreur : le tableau n‘a pas pu être copié."
+
+#: views/view-list.php:224
+msgid "Hi, my name is Tobias, I&#8217;m the developer of the TablePress plugin."
+msgstr "Bonjour, mon nom est Tobias, je suis le développeur de l‘extension TablePress."
+
+#: views/view-options.php:235
+msgid "You will manually need to remove the plugin&#8217;s files from the plugin folder afterwards."
+msgstr "Ensuite, vous devrez effacer manuellement les fichiers de l‘extension dans le dossier des extensions."
+
+#: views/view-options.php:148
+msgid "Please note that invalid CSS code will be stripped, if it can not be corrected automatically."
+msgstr "Notez que tout code CSS invalide sera supprimé s‘il ne peut être corrigé automatiquement."
+
+#: views/class-all-tables-list-table.php:470
+msgid "You should <a href=\"%s\">import</a> a table to get started!"
+msgstr "Vous devez <a href=\"%s\">importer</a> un tableau pour commencer !"
+
+#: views/view-options.php:196
+msgid "Admin menu entry"
+msgstr "Entrée du menu d‘Administration"
+
+#: views/view-list.php:272
+msgid "Error: You did not specify a valid table ID."
+msgstr "Erreur : vous n‘avez pas donné un ID de tableau valide."
+
+#: views/class-all-tables-list-table.php:253
+msgid "Show Shortcode"
+msgstr "Afficher le code court"
+
+#: controllers/controller-admin_ajax.php:299 views/view-about.php:119
+#: views/view-list.php:366 views/view-preview_table.php:85
+msgid "Each table has a unique ID that needs to be adjusted in that Shortcode."
+msgstr "Chaque tableau possède un ID unique qui doit être utilisé dans ce code court."
+
+#: admin/js/build/list.js:1 admin/js/list/shortcode-modal.jsx:68
+msgid "To embed this table into a post or page, use this Shortcode:"
+msgstr "Pour embarquer ce tableau dans un article ou une page, utilisez ce code court :"
+
+#: views/view-options_custom_css.php:120
+msgid "Due to the configuration of your server, TablePress was not able to automatically save your &#8220;Custom CSS&#8221; to a file."
+msgstr "En raison de la configuration de votre serveur, TablePress n‘a pas pu enregistrer votre « CSS personnalisé » dans un fichier."
+
+#: views/view-list.php:276
+msgid "Notice: Not all selected tables could be deleted!"
+msgstr "Note : tous les tableaux ne peuvent pas être supprimés !"
+
+#: views/view-list.php:277
+msgid "Notice: Not all selected tables could be copied!"
+msgstr "Note : tous les tableaux ne peuvent pas être copiés !"
+
+#: views/view-list.php:275
+msgid "Error: You did not select any tables!"
+msgstr "Erreur : vous n‘avez sélectionné aucun tableau !"
+
+#: views/view-options.php:46
+msgid "Error: Options could not be saved."
+msgstr "Erreur : les options ne peuvent pas être enregistrées."
+
+#: views/view-list.php:274
+msgid "Error: This bulk action is invalid!"
+msgstr "Erreur : cette action groupée est non valide !"
+
+#: views/view-options_custom_css.php:151
+msgid "Proceed without saving a file"
+msgstr "Continuer sans enregistrer dans un fichier"
+
+#: views/view-options.php:236
+msgid "Be very careful with this and only click the button if you know what you are doing!"
+msgstr "Faites très attention avec ceci, ne cliquez sur ce bouton que si vous savez ce que vous faites !"
+
+#: views/view-options.php:234
+msgid "It is recommended that you create a backup of the tables (by exporting the tables in the JSON format), in case you later change your mind."
+msgstr "Il est recommandé de faire une sauvegarde des tableaux (en exportant les tableaux au format JSON), dans le cas où vous changeriez d‘avis plus tard."
+
+#: views/view-options.php:233
+msgid "Uninstalling <strong>will permanently delete</strong> all TablePress tables and options from the database."
+msgstr "Désinstaller TablePress <strong>supprimera définitivement</strong> de la base de données tous les tableaux et toutes les options de l’extension."
+
+#: views/view-options.php:197
+msgid "TablePress shall be shown in this section of my admin menu: %s"
+msgstr "TablePress doit être affiché dans cette partie du menu d‘administration : %s"
+
+#: views/view-options.php:144
+msgid "You can get styling examples from the <a href=\"%s\">FAQ</a>."
+msgstr "Vous pouvez obtenir des exemples de style depuis la <a href=\"%s\">FAQ</a>."
+
+#: views/view-list.php:198 views/view-list.php:215 views/view-list.php:238
+#: views/view-list.php:252
+msgid "Hide this message"
+msgstr "Masquer ce message"
+
+#: views/view-options_custom_css.php:156
+msgid "Proceed without saving &#8220;Custom CSS&#8221; to a file"
+msgstr "Continuer sans enregistrer le « CSS personnalisé » dans un fichier"
+
+#. translators: %s: Connection information form label
+#: views/view-options_custom_css.php:123
+msgid "To try again with the same method that you use for updating plugins or themes, please fill out the &#8220;%s&#8221; form below."
+msgstr "Pour essayer avec la même méthode utilisée que celle pour mettre à jour les extensions ou les thèmes, merci de remplir le formulaire « %s » ci-dessous."
+
+#: views/view-options.php:45
+msgid "Options saved successfully, but &#8220;Custom CSS&#8221; was not saved to file."
+msgstr "Options bien enregistrées, mais le fichier de « CSS personnalisé » n‘a pas été enregistré."
+
+#: views/view-options.php:44
+msgid "Options saved successfully."
+msgstr "Options bien enregistrées."
+
+#: views/class-all-tables-list-table.php:258
+msgid "Export &#8220;%s&#8221;"
+msgstr "Exporter « %s »"
+
+#: views/class-all-tables-list-table.php:255
+msgid "Copy &#8220;%s&#8221;"
+msgstr "Copier « %s »"
+
+#: views/class-all-tables-list-table.php:244
+#: views/class-all-tables-list-table.php:251
+msgid "Edit &#8220;%s&#8221;"
+msgstr "Modifier « %s »"
+
+#: views/view-list.php:267
+msgid "The copied table has the table ID &#8220;%s&#8221;."
+msgstr "Le tableau copié a l‘ID « %s »."
+
+#: views/view-options_custom_css.php:154
+msgid "Your &#8220;Custom CSS&#8221; will then be loaded inline."
+msgstr "Votre « CSS personnalisé » sera alors chargé en ligne."
+
+#: views/view-options_custom_css.php:153
+msgid "To proceed without trying to save the &#8220;Custom CSS&#8221; to a file, click the button below."
+msgstr "Pour continuer sans essayer d’enregistrer le « CSS personnalisé » dans un fichier, cliquer sur le bouton ci-dessous."
+
+#: views/view-options_custom_css.php:48
+msgid "Attention: Further action is required to save the changes to your &#8220;Custom CSS&#8221;!"
+msgstr "Attention : l‘action suivante est nécessaire pour enregistrer les modifications de votre « CSS personnalisé » !"
+
+#: views/view-options.php:142
+msgid "&#8220;Custom CSS&#8221; (<a href=\"%s\">Cascading Style Sheets</a>) can be used to change the styling or layout of a table."
+msgstr "« CSS personnalisé » (<a href=\"%s\">Feuilles de style</a>) peut être utilisé pour modifier le style ou la mise en page d‘un tableau."
+
+#: views/view-about.php:106
+msgid "To easily add a link or an image to a cell, use the provided buttons."
+msgstr "Pour ajouter simplement une image ou un lien dans une cellule, utilisez les boutons dédiés."
+
+#: views/view-about.php:126
+msgid "For this, each table is given certain CSS classes that can be used as CSS selectors."
+msgstr "Pour cela, chaque tableau est donné avec des classes CSS spécifiques qui peuvent être utilisées comme des sélecteurs CSS."
+
+#. translators: %s: Author's website URL
+#: views/view-about.php:163
+msgid "This plugin was written and developed by <a href=\"%s\">Tobias Bäthge</a>."
+msgstr "Cette extension a été écrite et développée par <a href=\"%s\">Tobias Bäthge</a>."
+
+#: views/view-about.php:165
+msgid "It is licensed as Free Software under GNU General Public License 2 (GPL 2)."
+msgstr "Cette extension est un Logiciel Libre sous licence GNU General Public License 2 (GPL 2)."
+
+#. translators: %s: WordPress Plugin Directory URL
+#: views/view-about.php:170
+msgid "Please rate and review the plugin in the <a href=\"%s\">WordPress Plugin Directory</a>."
+msgstr "Merci de noter et évaluer cette extension dans le <a href=\"%s\">Répertoire des Extensions de WordPress</a>."
+
+#: views/view-about.php:203
+msgid "If you do not find an answer there, please <a href=\"%s\">open a new thread</a> in the WordPress Support Forums."
+msgstr "Si vous ne trouvez pas votre réponse ici, merci de <a href=\"%s\">créer un nouveau sujet</a> sur le forum de support de WordPress."
+
+#: admin/js/add/screen.jsx:101 admin/js/build/add.js:1
+msgid "Add Table"
+msgstr "Ajouter un tableau"
+
+#: views/view-add.php:66
+msgid "You can always change the name, description, and size of your table later."
+msgstr "Vous pourrez toujours changer le nom, la description, et la taille de votre tableau ultérieurement."
+
+#: admin/js/add/screen.jsx:59 admin/js/build/add.js:1
+msgid "The name or title of your table."
+msgstr "Le nom ou titre de votre tableau."
+
+#: admin/js/add/screen.jsx:65 admin/js/build/add.js:1
+msgid "(optional)"
+msgstr "(optionnel)"
+
+#: admin/js/add/screen.jsx:66 admin/js/build/add.js:1
+msgid "A description of the contents of your table."
+msgstr "Une description du contenu de votre tableau."
+
+#: admin/js/add/screen.jsx:77 admin/js/add/screen.jsx:90
+#: admin/js/build/add.js:1 admin/js/build/edit.js:10
+#: admin/js/edit/components/add-row-column-modal.jsx:59
+#: admin/js/edit/components/jump-to-row-modal.jsx:145
+msgid "This field must contain a positive number."
+msgstr "Le champ doit contenir un nombre positif."
+
+#: admin/js/add/screen.jsx:88 admin/js/build/add.js:1
+msgid "Number of Columns"
+msgstr "Nombre de colonnes"
+
+#: views/view-edit.php:58
+msgid "The table was added successfully."
+msgstr "Le tableau a correctement été ajouté."
+
+#: views/view-edit.php:60
+msgid "The table was imported successfully."
+msgstr "Le tableau a correctement été importé."
+
+#: views/view-edit.php:86 admin/js/build/edit.js:7
+#: admin/js/edit/header-bar.js:176
+msgid "Table Information"
+msgstr "Informations du tableau"
+
+#: views/view-edit.php:87 admin/js/build/edit.js:7
+#: admin/js/edit/header-bar.js:177
+msgid "Table Content"
+msgstr "Contenu du tableau"
+
+#: views/view-edit.php:88 admin/js/build/edit.js:7 admin/js/build/edit.js:10
+#: admin/js/edit/datatables-features.js:146 admin/js/edit/editor.js:192
+#: admin/js/edit/editor.js:198 admin/js/edit/header-bar.js:178
+msgid "Table Options"
+msgstr "Options du tableau"
+
+#: views/class-all-tables-list-table.php:261
+msgid "Delete"
+msgstr "Supprimer"
+
+#: admin/js/build/edit.js:10
+#: admin/js/edit/components/add-row-column-modal.jsx:89
+msgid "Add"
+msgstr "Ajouter"
+
+#: admin/js/build/edit.js:7 admin/js/build/edit.js:10 admin/js/build/list.js:1
+#: admin/js/common/modals.jsx:81 admin/js/edit/editor.js:502
+msgid "Cancel"
+msgstr "Annuler"
+
+#. translators: %1$s: Page title, %2$s: Plugin name
+#: views/view-editor_button_thickbox.php:77
+#: views/view-editor_button_thickbox.php:122
+msgid "List of Tables"
+msgstr "Liste des tableaux"
+
+#: views/class-all-tables-list-table.php:105
+#: views/class-editor-button-thickbox-list-table.php:86
+msgid "ID"
+msgstr "ID"
+
+#: views/class-editor-button-thickbox-list-table.php:89
+msgid "Action"
+msgstr "Action"
+
+#: views/class-all-tables-list-table.php:457
+#: views/class-editor-button-thickbox-list-table.php:210
+#: views/view-export.php:96 admin/js/build/import.js:1
+#: admin/js/import/screen.jsx:280 blocks/table/build/index.js:4
+#: blocks/table/src/edit.js:97
+msgid "No tables found."
+msgstr "Aucun tableau trouvé."
+
+#: views/view-export.php:53 views/view-export.php:56
+msgid "Export Tables"
+msgstr "Exporter des tableaux"
+
+#: admin/js/build/export.js:1 admin/js/export/screen.jsx:97
+msgid "Tables to Export"
+msgstr "Tableaux à exporter"
+
+#: admin/js/build/export.js:1 admin/js/export/screen.jsx:103
+msgid "Select all"
+msgstr "Tout sélectionner"
+
+#: admin/js/build/export.js:1 admin/js/export/screen.jsx:181
+#: admin/js/export/screen.jsx:189
+msgid "CSV Delimiter"
+msgstr "Délimiteur CSV"
+
+#: admin/js/build/export.js:1 admin/js/export/screen.jsx:206
+msgid "ZIP file"
+msgstr "Fichier ZIP"
+
+#: admin/js/build/export.js:1 admin/js/export/screen.jsx:212
+msgid "Create a ZIP archive."
+msgstr "Créer une archive ZIP."
+
+#: views/view-import.php:60
+msgid "Import Tables"
+msgstr "Importer des tableaux"
+
+#: admin/js/build/import.js:1 admin/js/import/screen.jsx:35
+#: admin/js/import/screen.jsx:191
+msgid "URL"
+msgstr "URL"
+
+#: admin/js/build/import.js:1 admin/js/import/screen.jsx:39
+#: admin/js/import/screen.jsx:204
+msgid "File on server"
+msgstr "Fichier sur le serveur"
+
+#: admin/js/build/import.js:1 admin/js/import/screen.jsx:43
+#: admin/js/import/screen.jsx:218
+msgid "Manual Input"
+msgstr "Entrée manuelle"
+
+#: admin/js/build/import.js:1 admin/js/import/screen.jsx:36
+msgid "File URL"
+msgstr "URL du fichier"
+
+#: admin/js/build/import.js:1 admin/js/import/screen.jsx:40
+msgid "Server Path to file"
+msgstr "Chemin du serveur pour le fichier"
+
+#: admin/js/build/import.js:1 admin/js/import/screen.jsx:44
+msgid "Import data"
+msgstr "Importer des données"
+
+#: admin/js/build/import.js:1 admin/js/import/screen.jsx:253
+msgid "Replace existing table"
+msgstr "Remplacer le tableau existant"
+
+#: views/view-edit.php:59 views/view-list.php:263 views/view-list.php:270
+msgid "The table was copied successfully."
+msgid_plural "The tables were copied successfully."
+msgstr[0] "Le tableau a été copié avec succès."
+msgstr[1] "Les tableaux ont été copiés avec succès."
+
+#: admin/js/build/import.js:2 admin/js/import/screen.jsx:328
+msgctxt "button"
+msgid "Import"
+msgstr "Importer"
+
+#: classes/class-view.php:463 views/view-edit.php:425
+msgid "Back to the List of Tables"
+msgstr "Retour à la liste des tableaux"
+
+#. translators: %1$s: URL to add table page, %2$s: URL to import table page
+#: views/class-all-tables-list-table.php:466 views/view-export.php:100
+msgid "You should <a href=\"%1$s\">add</a> or <a href=\"%2$s\">import</a> a table to get started!"
+msgstr "Vous devez <a href=\"%1$s\">ajouter</a> ou <a href=\"%2$s\">importer</a> un tableau pour commencer !"
+
+#: views/view-about.php:107
+msgid "Those will ask you for the necessary information and corresponding HTML code will be added to the cell automatically."
+msgstr "Cela va vous demander toutes les informations nécessaires et le code HTML sera automatiquement ajouté à la cellule."
+
+#: views/view-about.php:127
+msgid "Please see the <a href=\"%s\">Documentation</a> for a list of these selectors and for styling examples."
+msgstr "Veuillez voir la <a href=\"%s\">documentation</a> pour une liste de ces sélecteurs et d’exemples de styles."
+
+#: admin/js/build/import.js:1 admin/js/import/screen.jsx:128
+#: admin/js/import/screen.jsx:133
+msgid "Import Source"
+msgstr "Source de l’importation"
+
+#: views/view-about.php:101
+msgid "At first, you should add or import a table."
+msgstr "Vous devez d’abord ajouter ou importer un tableau."
+
+#: views/view-about.php:260
+msgid "Special Thanks go to:"
+msgstr "Remerciements particuliers à :"
+
+#: views/view-editor_button_thickbox.php:124
+msgid "You may insert a table into a post or page here."
+msgstr "Vous pourrez insérer un tableau dans votre article ou page ici."
+
+#: views/view-edit.php:405 admin/js/build/edit.js:7
+#: admin/js/common/ajax-request.js:112
+msgid "Attention: Unfortunately, an error occurred."
+msgstr "Attention : malheureusement, une erreur s‘est produite."
+
+#. translators: %s: URL to TablePress FAQ page
+#: views/view-edit.php:421
+msgid "Please see the <a href=\"%s\">TablePress FAQ page</a> for further instructions."
+msgstr "Merci de regarder la <a href=\"%s\">page FAQ de TablePress</a> pour plus d‘instructions."
+
+#: views/view-edit.php:418
+msgid "Because of this error, the table can not be edited at this time, to prevent possible further data loss."
+msgstr "En raison de cette erreur, le tableau ne peut pour l‘instant pas être modifié afin d‘empêcher d‘autres pertes de données."
+
+#: views/view-about.php:102
+msgid "This means that you either let the plugin create an empty table for you or that you load an existing table from either a CSV, HTML, JSON, XLS, or XLSX file."
+msgstr "Cela signifie que soit vous laissez l‘extension créer un tableau vide pour vous, soit vous chargez un tableau existant depuis un fichier CSV, HTML, JSON, XLS ou XLSX."
+
+#: admin/js/build/export.js:1 admin/js/export/screen.jsx:198
+msgid "(Only needed for CSV export.)"
+msgstr "(nécessaire uniquement pour l‘export CSV)"
+
+#: admin/js/build/export.js:1 admin/js/export/screen.jsx:219
+msgid "(Mandatory if more than one table is selected.)"
+msgstr "(obligatoire si plus d‘un tableau est sélectionné)"
+
+#: views/class-editor-button-thickbox-list-table.php:212
+msgid "You should add or import a table on the TablePress screens to get started!"
+msgstr "Pour commencer, vous devez créer ou importer un tableau depuis l‘écran de TablePress !"
+
+#: views/view-export.php:71
+msgid "Exporting a table allows you to use it in other programs, like spreadsheets applications."
+msgstr "Exporter un tableau vous permet de l‘utiliser dans d‘autres programmes, comme des tableurs."
+
+#: views/view-export.php:76
+msgid "If you choose more than one table, the exported files will automatically be stored in a ZIP archive file."
+msgstr "Si vous choisissez plus d‘un tableau, les fichiers exportés seront automatiquement stockés dans un fichier archive ZIP."
+
+#: admin/js/build/export.js:1 admin/js/export/screen.jsx:161
+#: admin/js/export/screen.jsx:169
+msgid "Export Format"
+msgstr "Format d‘exportation"
+
+#: views/view-about.php:125
+msgid "The plugin ships with default CSS stylesheets, which can be customized with own code or replaced with other stylesheets."
+msgstr "L‘extension est fournie avec une feuille de style CSS par défaut qui peut être personnalisée avec votre propre code ou remplacée par d‘autres feuilles de style."
+
+#: views/view-add.php:43
+msgid "Error: The table could not be added."
+msgstr "Erreur : le tableau ne peut pas être ajouté."
+
+#: admin/js/build/export.js:1 admin/js/export/screen.jsx:225
+msgid "Note: Support for ZIP file creation seems not to be available on this server."
+msgstr "Note : la prise en charge de création de fichiers ZIP ne semble pas disponible sur ce serveur."
+
+#. translators: %1$s: Table ID, %2$s: Table name
+#: classes/class-elementor-widget-table.php:185 admin/js/build/export.js:1
+#: admin/js/build/import.js:1 admin/js/export/screen.jsx:42
+#: admin/js/import/screen.jsx:279 blocks/table/build/index.js:4
+#: blocks/table/src/edit.js:96
+msgid "ID %1$s: %2$s"
+msgstr "ID %1$s : %2$s"
+
+#: views/view-edit.php:59
+msgid "You are now seeing the copied table, which has the table ID &#8220;%s&#8221;."
+msgstr "Vous regardez maintenant le tableau copié qui a l‘ID « %s »."
+
+#: views/class-editor-button-thickbox-list-table.php:200
+#: views/view-editor_button_thickbox.php:125
+msgid "Insert Shortcode"
+msgstr "Insérer le code court"
+
+#: views/view-export.php:47
+msgid "Error: The internal data of this table is corrupted!"
+msgstr "Erreur : les données internes de ce tableau sont corrompues !"
+
+#: views/view-export.php:46 views/view-list.php:273
+msgid "Error: This table could not be loaded!"
+msgstr "Erreur : ce tableau ne peut pas être chargé !"
+
+#: views/view-edit.php:61 views/view-list.php:262
+msgid "Error: The table could not be deleted."
+msgstr "Erreur : le tableau ne peut pas être supprimé."
+
+#: admin/js/build/import.js:1 admin/js/import/screen.jsx:261
+#: admin/js/import/screen.jsx:269
+msgid "Table to replace or append to"
+msgstr "Tableau à remplacer ou à ajouter à"
+
+#: views/view-import.php:56
+msgid "Error: The import failed."
+msgstr "Erreur : l‘importation a échoué."
+
+#: views/view-export.php:45
+msgid "Error: The export failed."
+msgstr "Erreur : l‘exportation a échoué."
+
+#: views/view-export.php:48
+msgid "Error: The ZIP file could not be created."
+msgstr "Erreur : le fichier ZIP n‘a pas pu être créé."
+
+#: admin/js/build/import.js:1 admin/js/import/screen.jsx:252
+msgid "Add as new table"
+msgstr "Ajouter comme nouveau tableau"
+
+#: admin/js/build/import.js:1 admin/js/import/screen.jsx:31
+msgid "File Upload"
+msgstr "Fichier à téléverser"
+
+#: views/view-export.php:79
+msgid "For the JSON format, the table data and the table options are exported."
+msgstr "Pour le format JSON, les données du tableau et ses options sont exportées."
+
+#: views/view-export.php:78
+msgid "Be aware that for the CSV and HTML formats only the table data, but no table options are exported!"
+msgstr "Attention : dans le format CSV et HTML, seules les données, et non les options du tableau, sont exportées !"
+
+#: views/view-export.php:72
+msgid "Regularly exporting tables is also recommended as a backup of your data."
+msgstr "Il est recommandé d’exporter régulièrement vos tableaux en guise de sauvegarde de vos données."
+
+#: views/view-edit.php:351 admin/js/build/edit.js:10
+#: admin/js/edit/data/contextmenu.js:137 admin/js/edit/toolbar.js:519
+#: admin/js/edit/toolbar.js:1128
+msgid "Advanced Editor"
+msgstr "Éditeur avancé"
+
+#: views/view-about.php:220
+msgid "Please provide this information in bug reports and support requests."
+msgstr "Merci de remonter l‘information dans les rapports de bogues et dans les demandes de support."
+
+#: views/view-about.php:124
+msgid "Tables can be styled by changing and adding CSS commands."
+msgstr "Les tableaux peuvent être « stylés » en modifiant ou en ajoutant des commandes CSS."
+
+#: views/view-export.php:75
+msgid "To export, select the tables and the desired export format."
+msgstr "Pour exporter, sélectionnez les tableaux ainsi que le format désiré."
+
+#: admin/js/build/import.js:1 admin/js/import/screen.jsx:241
+msgid "Add, Replace, or Append?"
+msgstr "Ajouter, remplacer ou compléter ?"
+
+#: admin/js/build/import.js:1 admin/js/import/screen.jsx:232
+msgid "You can also import multiple tables by placing them in a ZIP file."
+msgstr "Vous pouvez également importer plusieurs tableaux en les plaçant dans un fichier ZIP."
+
+#: views/view-editor_button_thickbox.php:128 views/view-list.php:381
+msgid "Search results for &#8220;%s&#8221;"
+msgstr "Résultats de recherche pour « %s »"
+
+#. translators: %1$s: Table name, %2$s: Table ID
+#: views/view-edit.php:410
+msgid "The internal data of table &#8220;%1$s&#8221; (ID %2$s) is corrupted."
+msgstr "Les données internes du tableau « %1$s » (ID %2$s) sont corrompues."
+
+#: views/view-edit.php:104
+msgid "Insert into Table"
+msgstr "Insérer dans le tableau"
+
+#: admin/js/add/screen.jsx:89 admin/js/build/add.js:1
+msgid "The number of columns in your table."
+msgstr "Nombre de colonnes dans le tableau."
+
+#: admin/js/build/import.js:1 admin/js/import/screen.jsx:32
+msgid "Select files"
+msgstr "Sélectionner les fichiers"
+
+#: views/view-about.php:265
+msgid "all customers, donors, contributors, supporters, reviewers, and users of the plugin!"
+msgstr "tous les clients, donateurs, contributeurs, supporters, évaluateurs et utilisateurs de l’extension !"
+
+#: views/view-import.php:82
+msgid "To import tables, select and enter the import source in the following form."
+msgstr "Pour importer des tableaux, saisir la source à importer dans le formulaire suivant."
+
+#: admin/js/build/import.js:1 admin/js/import/screen.jsx:254
+msgid "Append rows to existing table"
+msgstr "Ajouter les lignes à un tableau existant"
+
+#: admin/js/add/screen.jsx:76 admin/js/build/add.js:1
+msgid "The number of rows in your table."
+msgstr "Le nombre de lignes dans votre tableau."
+
+#: admin/js/add/screen.jsx:75 admin/js/build/add.js:1
+msgid "Number of Rows"
+msgstr "Nombre de lignes"
+
+#: views/class-all-tables-list-table.php:106
+#: views/class-editor-button-thickbox-list-table.php:87
+#: admin/js/add/screen.jsx:58 admin/js/build/add.js:1 admin/js/build/edit.js:7
+#: admin/js/edit/table-information.js:148
+#: admin/js/edit/table-information.js:151
+msgid "Table Name"
+msgstr "Nom du tableau"
+
+#: views/class-all-tables-list-table.php:107
+#: views/class-editor-button-thickbox-list-table.php:88
+#: admin/js/add/screen.jsx:65 admin/js/build/add.js:1 admin/js/build/edit.js:7
+#: admin/js/edit/table-information.js:160
+#: admin/js/edit/table-information.js:164
+msgid "Description"
+msgstr "Description"
+
+#: views/view-import.php:83
+msgid "You can also choose to import it as a new table, to replace an existing table, or to append the rows to an existing table."
+msgstr "Vous pouvez également choisir de l‘importer comme un nouveau tableau, de remplacer un tableau existant ou d‘ajouter les lignes à un tableau existant."
+
+#: views/view-add.php:63
+msgid "To add a new table, enter its name, a description (optional), and the number of rows and columns into the form below."
+msgstr "Pour ajouter un nouveau tableau, saisir son nom, une description (facultatif), et le nombre de lignes et de colonnes dans le formulaire ci-dessous."
+
+#: views/view-about.php:105
+msgid "Then, you can edit your data or change the structure of your table (e.g. by inserting, deleting, moving, or swapping rows or columns or sorting them) and select specific table features like alternating row colors or whether to print the name or description, if you want."
+msgstr "Vous pouvez ensuite modifier vos données ou changer la structure de votre tableau (ex : insérer, effacer, déplacer ou intervertir des rangées ou colonnes ou encore les ordonner) et sélectionner des fonctionnalités spécifiques d’un tableau telles que l’alternance de couleur sur les lignes, l’affichage ou non de son nom ou de sa description si vous le souhaitez."
+
+#: views/class-all-tables-list-table.php:110 admin/js/build/edit.js:7
+#: admin/js/edit/table-information.js:173
+msgid "Last Modified"
+msgstr "Dernière modification "
+
+#: admin/js/build/edit.js:10 admin/js/common/alert.jsx:60
+#: admin/js/edit/editor.js:509
+msgid "OK"
+msgstr "OK"
+
+#: views/view-editor_button_thickbox.php:135 views/view-list.php:389
+msgid "Search Tables"
+msgstr "Rechercher les tables"
+
+#: views/class-all-tables-list-table.php:280
+#: views/class-editor-button-thickbox-list-table.php:186
+msgid "(no description)"
+msgstr "(aucune description)"
+
+#: classes/class-export.php:66
+msgid "CSV - Character-Separated Values"
+msgstr "CSV - Character-Separated Values"
+
+#: classes/class-export.php:72
+msgid "HTML - Hypertext Markup Language"
+msgstr "HTML - Hypertext Markup Language"
+
+#: classes/class-export.php:78
+msgid "JSON - JavaScript Object Notation"
+msgstr "JSON - JavaScript Object Notation"
+
+#: classes/class-export.php:99
+msgid "; (semicolon)"
+msgstr "; (point-virgule)"
+
+#: classes/class-export.php:100
+msgid ", (comma)"
+msgstr ", (virgule)"
+
+#: classes/class-export.php:101
+msgid "\\t (tabulator)"
+msgstr "\\t (tabulation)"
+
+#: classes/class-view.php:111
+msgid "TablePress Help"
+msgstr "Aide de TablePress"
+
+#: classes/class-view.php:102 views/view-about.php:201
+msgid "<a href=\"%1$s\">Support</a> is provided through the <a href=\"%2$s\">WordPress Support Forums</a>."
+msgstr "Le <a href=\"%1$s\">support</a> est assuré via le <a href=\"%2$s\">forum de support de WordPress</a>."
+
+#. translators: %1$s: Page title, %2$s: Plugin name (TablePress)
+#. translators: %1$s: Page title, %2$s: Plugin name
+#. translators: %1$s: Page title (Preview), %2$s: Plugin name (TablePress)
+#: classes/class-view.php:162 controllers/controller-admin.php:144
+#: views/view-editor_button_thickbox.php:77
+#: views/view-editor_button_thickbox.php:122
+#: views/view-options_custom_css.php:44 views/view-preview_table.php:65
+msgid "%1$s &lsaquo; %2$s"
+msgstr "%1$s &lsaquo; %2$s"
+
+#. Plugin Name of the plugin
+#: tablepress.php classes/class-view.php:404
+#: controllers/controller-admin.php:105
+msgid "TablePress"
+msgstr "TablePress"
+
+#: controllers/controller-admin.php:445
+msgid "FAQ"
+msgstr "FAQ"
+
+#: controllers/controller-admin.php:446 admin/js/build/edit.js:10
+#: admin/js/edit/toolbar.js:1190
+msgid "Documentation"
+msgstr "Documentation"
+
+#: controllers/controller-admin.php:447
+msgid "Support"
+msgstr "Support"
+
+#: controllers/controller-admin.php:721 controllers/controller-admin.php:722
+#: controllers/controller-admin.php:723
+msgid "All Tables"
+msgstr "Tous les tableaux"
+
+#: controllers/controller-admin.php:728 controllers/controller-admin.php:729
+#: admin/js/add/screen.jsx:46 admin/js/build/add.js:1
+msgid "Add New Table"
+msgstr "Ajouter un tableau"
+
+#: controllers/controller-admin.php:742 controllers/controller-admin.php:743
+msgid "Import a Table"
+msgstr "Importer un tableau"
+
+#: controllers/controller-admin.php:749 controllers/controller-admin.php:750
+msgid "Export a Table"
+msgstr "Exporter un tableau"
+
+#: controllers/controller-admin.php:756 controllers/controller-admin.php:757
+#: controllers/controller-admin.php:758
+msgid "Plugin Options"
+msgstr "Options"
+
+#: classes/class-import.php:182
+msgid "Imported from Manual Input"
+msgstr "Importé depuis une entrée manuelle"
+
+#. translators: %1$s: Page title (Preview), %2$s: Plugin name (TablePress)
+#: controllers/controller-admin.php:1385 controllers/controller-admin.php:1395
+#: views/class-all-tables-list-table.php:264 views/view-preview_table.php:65
+#: admin/js/build/edit.js:7 admin/js/build/edit.js:10
+#: admin/js/edit/header-bar.js:266 admin/js/edit/toolbar.js:1238
+msgid "Preview"
+msgstr "Aperçu"
+
+#: controllers/controller-frontend.php:1066
+#: views/class-all-tables-list-table.php:328
+msgid "%s ago"
+msgstr "Il y a %s"
+
+#: classes/class-elementor-widget-table.php:182
+#: controllers/controller-admin.php:244 controllers/controller-admin.php:650
+#: models/model-table.php:413 views/class-all-tables-list-table.php:177
+#: views/class-all-tables-list-table.php:240
+#: views/class-editor-button-thickbox-list-table.php:171
+#: admin/js/build/edit.js:10 admin/js/build/export.js:1
+#: admin/js/edit/global-elements.jsx:99 admin/js/export/screen.jsx:40
+msgid "(no name)"
+msgstr "(sans nom)"
+
+#: models/model-table.php:415
+msgid "Copy of %s"
+msgstr "Copie de %s"
+
+#: views/view-about.php:52
+msgid "Usage"
+msgstr "Utilisation"
+
+#: views/view-about.php:54
+msgid "Help and Support"
+msgstr "Aide et support"
+
+#: views/view-about.php:56
+msgid "Credits and Thanks"
+msgstr "Crédits et remerciements"
+
+#: controllers/controller-admin.php:744
+msgctxt "navigation bar"
+msgid "Import"
+msgstr "Importer"
+
+#: controllers/controller-admin.php:751
+msgctxt "navigation bar"
+msgid "Export"
+msgstr "Exporter"
+
+#: controllers/controller-admin.php:1504
+msgid "Go to Dashboard"
+msgstr "Aller sur le Tableau de bord"
+
+#: controllers/controller-admin.php:1506 views/view-options.php:230
+#: views/view-options.php:239
+msgid "Uninstall TablePress"
+msgstr "Désinstaller TablePress"
+
+#: controllers/controller-admin.php:631
+msgctxt "Default CSV delimiter in the translated language (\";\", \",\", or \"tab\")"
+msgid ","
+msgstr ","
+
+#: controllers/controller-admin.php:445 admin/js/build/edit.js:10
+#: admin/js/edit/toolbar.js:1198
+msgid "Frequently Asked Questions"
+msgstr "Foire aux questions"
+
+#. translators: %s: URL to Documentation page
+#: classes/class-view.php:96 views/view-about.php:144
+msgid "For technical information, please see the <a href=\"%s\">Documentation</a>."
+msgstr "Pour des informations techniques, veuillez vous référer à la <a href=\"%s\">documentation</a>."
+
+#. translators: %1$s: URL to TablePress website, %2$s: URL to WordPress Plugin
+#. Directory
+#: classes/class-view.php:94 views/view-about.php:143
+msgid "More information about TablePress can be found on the <a href=\"%1$s\">plugin website</a> or on its page in the <a href=\"%2$s\">WordPress Plugin Directory</a>."
+msgstr "Plus d’informations sur TablePress se trouvent sur le <a href=\"%1$s\">site web de l’extension</a> ou sur sa page dans le <a href=\"%2$s\">répertoire des extensions WordPress</a>."
+
+#: controllers/controller-admin.php:429
+msgid "Plugin page"
+msgstr "Page de l’extension"
+
+#: controllers/controller-admin.php:735
+msgid "Edit Table"
+msgstr "Modifier le tableau"
+
+#: controllers/controller-admin.php:1385
+#: controllers/controller-admin_ajax.php:304
+msgid "The preview could not be loaded."
+msgstr "L’aperçu n’a pas pu être chargé."
+
+#: controllers/controller-admin_ajax.php:287 views/view-preview_table.php:73
+msgid "This is a preview of your table."
+msgstr "Voici un aperçu de votre tableau."
+
+#: controllers/controller-admin.php:763 controllers/controller-admin.php:765
+msgid "About"
+msgstr "À propos"
+
+#: controllers/controller-admin.php:764
+msgid "About TablePress"
+msgstr "À propos de TablePress"
+
+#: views/view-about.php:51
+msgid "Plugin Purpose"
+msgstr "Fonctionnalités de l’extension"
+
+#: views/view-about.php:53
+msgid "More Information and Documentation"
+msgstr "Plus d’information et documentation"
+
+#: views/view-about.php:55
+msgid "Author and License"
+msgstr "Auteur et licence"
+
+#: views/view-about.php:83
+msgid "TablePress allows you to create and manage tables in the admin area of WordPress."
+msgstr "TablePress vous permet de créer et gérer des tableaux dans l’interface d’administration de WordPress."
+
+#: classes/class-view.php:482 views/view-options.php:215
+#: admin/js/build/edit.js:7 admin/js/build/edit.js:10
+#: admin/js/edit/header-bar.js:284 admin/js/edit/toolbar.js:1260
+msgid "Save Changes"
+msgstr "Enregistrer les modifications"
+
+#: classes/class-import-legacy.php:181 classes/class-import-legacy.php:278
+#: libraries/html-parser.class.php:70
+msgid "The imported file contains errors:"
+msgstr "Le fichier importé contient des erreurs :"
+
+#: classes/class-view.php:116
+msgid "For more information:"
+msgstr "Pour plus d’informations :"
+
+#: admin/js/build/edit.js:7 admin/js/build/list.js:1
+#: admin/js/common/modals.jsx:71 admin/js/list.js:64
+msgid "Do you really want to delete this table?"
+msgid_plural "Do you really want to delete these tables?"
+msgstr[0] "Voulez-vous vraiment supprimer ce tableau ?"
+msgstr[1] "Voulez-vous vraiment supprimer ces tableaux ?"
+
+#: classes/class-view.php:104 views/view-about.php:202
+msgid "Before asking for support, please carefully read the <a href=\"%s\">Frequently Asked Questions</a>, where you will find answers to the most common questions, and search through the forums."
+msgstr "Avant d‘écrire au support technique, merci de bien lire la <a href=\"%s\">FAQ</a>, où vous trouverez la réponses des questions les plus fréquentes, et de chercher à travers les forums."
+
+#: controllers/controller-admin.php:1487
+msgid "You may now ask the network admin to delete the plugin&#8217;s folder <code>tablepress</code> from the server, if no other site in the network uses it."
+msgstr "Si aucun autre site utilise cette extension, vous devez alors demander à l‘administrateur réseau de supprimer le dossier <code>tablepress</code> de l‘extension sur le serveur."
+
+#: controllers/controller-admin.php:1395
+msgid "The table could not be loaded."
+msgstr "Le tableau n‘a pas pu être chargé."
+
+#: controllers/controller-admin.php:1484
+msgid "TablePress was uninstalled successfully."
+msgstr "TablePress a bien été désinstallé."
+
+#: controllers/controller-admin.php:1485
+msgid "All tables, data, and options were deleted."
+msgstr "Tous les tableaux, données et options ont été supprimés."
+
+#. translators: %s: Table ID
+#: classes/class-render.php:332
+msgid "<!-- The table with the ID %s is empty! -->"
+msgstr "<!-- Le tableau avec l‘ID %s est vide ! -->"
+
+#: views/view-about.php:57
+msgid "Debug and Version Information"
+msgstr "Débogage et information de version"
+
+#: controllers/controller-admin_ajax.php:288 views/view-preview_table.php:73
+msgid "Because of CSS styling in your theme, the table might look different on your page!"
+msgstr "En raison du style CSS de votre thème, votre tableau risque de paraître différent sur votre page !"
+
+#: controllers/controller-admin.php:1502
+msgid "Go to &#8220;Plugins&#8221; page"
+msgstr "Aller sur la page des « Extensions »"
+
+#: controllers/controller-admin.php:1492
+msgid "Your TablePress &#8220;Custom CSS&#8221; files have been deleted automatically."
+msgstr "Votre fichier « CSS personnalisé » pour TablePress a été supprimé automatiquement."
+
+#: classes/class-elementor-widget-table.php:200 blocks/table/build/index.js:4
+#: blocks/table/build/index.js:7 blocks/table/src/edit.js:89
+#: blocks/table/src/edit.js:180
+msgid "Table:"
+msgstr "Tableau :"
+
+#: views/view-about.php:84
+msgid "Tables may contain text, numbers, formulas, and even HTML code (e.g. to include images or links)."
+msgstr "Les tableaux peuvent contenir du texte, des nombres, des formules, mais même du code HTML (ex : pour inclure des images ou des liens)."
+
+#: controllers/controller-admin.php:1495
+msgid "Please also ask him to delete your TablePress &#8220;Custom CSS&#8221; files from the server."
+msgstr "Merci de lui demander également de supprimer vos fichiers de CSS personnalisé pour TablePress sur le serveur."
+
+#: controllers/controller-admin.php:1497
+msgid "You may now also delete your TablePress &#8220;Custom CSS&#8221; files in the <code>wp-content</code> folder."
+msgstr "Vous devez également supprimer votre fichier « CSS personnalisé » de TablePress dans le dossier <code>wp-content</code>."
+
+#: controllers/controller-admin.php:1489
+msgid "You may now manually delete the plugin&#8217;s folder <code>tablepress</code> from the <code>plugins</code> directory on your server or use the &#8220;Delete&#8221; link for TablePress on the WordPress &#8220;Plugins&#8221; page."
+msgstr "Vous devez maintenant effacer manuellement le dossier de l‘extension <code>tablepress</code> du répertoire <code>plugins</code> sur votre serveur ou utiliser le lien « Supprimer » pour TablePress depuis la page « Extensions » de WordPress."
+
+#: controllers/controller-admin.php:730
+msgid "Add New"
+msgstr "Ajouter"
+
+#: classes/class-render.php:513 views/class-all-tables-list-table.php:251
+msgid "Edit"
+msgstr "Modifier"

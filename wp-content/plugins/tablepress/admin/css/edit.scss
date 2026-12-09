@@ -1,0 +1,489 @@
+/**
+ * CSS code for the "Edit" screen
+ *
+ * @package TablePress
+ * @subpackage Views CSS
+ * @author Tobias Bäthge
+ * @since 1.0.0
+ */
+
+/* Container for Advanced Editor and Help Box dialogs. */
+.hidden-container {
+	display: none;
+}
+
+.postbox {
+	scroll-margin-top: 72px;
+}
+
+/* Positioning of the "Help" button in the header section of a postbox. */
+.postbox .postbox-header .hndle {
+	&:has(> .help-container) {
+		justify-content: flex-start;
+		gap: 12px;
+	}
+
+	> .help-container {
+		height: 24px;
+	}
+}
+
+/* Allow wide postboxes to scroll sideways. */
+body,
+div#post-body.metabox-holder.columns-1 {
+	overflow: visible !important;
+}
+
+/* Add space between the screen options fieldsets. */
+#tablepress-screen-options {
+	margin-top: 14px;
+}
+
+/* Move backdrop of the wpLink dialog above the "Advanced Editor" dialog. */
+body #wp-link-backdrop {
+	z-index: 100103;
+}
+
+/*
+ * Fix height of the wpLink dialog, to prevent vertical scrolling in WP 7.0+.
+ * The `div` in the selector, and properties `top` and `max-height` are set to overwrite conflicting styles by the AIOSEO plugin.
+ */
+body[class*="branch-7-"] div#wp-link-wrap {
+	height: 642px;
+	margin-top: -321px;
+	top: 50%;
+	max-height: 100%;
+}
+
+/* Header Bar. */
+#tablepress-header-bar-section {
+	margin-bottom: 20px;
+	padding: 5px 9px;
+	border: 1px solid #c3c4c7;
+	background: #ffffff;
+
+	/* Sticky at top of page. */
+	@media screen and (min-width: 601px) {
+		position: sticky;
+		top: calc(var(--wp-admin--admin-bar--height, 32px) - 1px); /* 1px offset to remove top border. */
+		z-index: 9989; /* Above the table editor, but below the admin menu and WP Pointers. */
+	}
+	/* Full width on smaller screens, to prevent the table editor from being visible near the right edge when scrolling. */
+	@media screen and (min-width: 601px) and (max-width: 782px) {
+		margin-inline: -11px -21px;
+	}
+
+	.tablepress-notice-list {
+		/* Compensate for the reduced padding of the parent div, to align notices with the other elements in the header bar. */
+		padding: 3px;
+		margin-top: 2px;
+	}
+
+	/* Fixed left header bar, taking into account the width of the admin menu. */
+	.tablepress-header-bar-wrapper {
+		max-width: 1000px;
+		width: 100%;
+
+		> div {
+			overflow: hidden;
+			padding: 3px; /* To prevent focus outlines from being cut off. */
+		}
+
+		body & {
+			position: sticky;
+			inset-inline-start: 172px;
+		}
+		body.folded & {
+			inset-inline-start: 48px;
+		}
+		body.auto-fold & {
+			@media only screen and (max-width: 960px) {
+				inset-inline-start: 48px;
+			}
+			@media screen and (max-width: 782px) {
+				inset-inline-start: 0;
+			}
+		}
+	}
+}
+
+.tablepress-more-actions-menu {
+	/* In the More Actions menu, move the Shortcode (the menu item description) to the right. */
+	.shifted-description > span:nth-child(2) {
+		grid-column: content-start / content-end;
+	}
+
+	/* Color style for the "Delete Table" menu item, to work around a missing `isDestructive` prop in the WordPress Menu component. */
+	.menu-item-is-destructive {
+		color: #cc1818;
+
+		&[data-highlighted] {
+			color: var(--wpds-color-foreground-interactive-brand-strong-active, #ffffff); /* stylelint-disable-line plugin-wpds/no-token-fallback-values */
+			background-color: #cc1818;
+		}
+	}
+}
+
+/* Table name and ID display in header. */
+.tablepress-header-table-name,
+.tablepress-header-table-id {
+	white-space: nowrap;
+}
+
+/* Table Editor Toolbar. */
+#tablepress-table-editor-toolbar-section {
+	margin: -6px 0 0;
+	padding: 4px 0;
+	background: #ffffff;
+
+	/* Sticky at top of page. */
+	@media screen and (min-width: 601px) {
+		position: sticky;
+		top: calc(var(--wp-admin--admin-bar--height, 32px) + 53px);
+		z-index: 9988; /* Above the table editor, but below the admin menu, WP Pointers, and the Header Bar. */
+	}
+	@media screen and (min-width: 601px) and (max-width: 782px) {
+		top: calc(var(--wp-admin--admin-bar--height, 32px) + 60px);
+	}
+
+	/* Fixed left toolbar, taking into account the width of the admin menu. */
+	.tablepress-toolbar-scroll-wrapper {
+		body & {
+			position: sticky;
+			inset-inline-start: 172px;
+			width: auto;
+		}
+		body.folded & {
+			inset-inline-start: 48px;
+		}
+		body.auto-fold & {
+			@media only screen and (max-width: 960px) {
+				inset-inline-start: 48px;
+			}
+			@media screen and (max-width: 782px) {
+				inset-inline-start: 0;
+			}
+		}
+	}
+
+	.tablepress-toolbar-button-text {
+		font-weight: normal;
+
+		@media screen and (max-width: 670px) {
+			display: none;
+		}
+	}
+}
+
+/* Styling and positioning of buttons in wpdialogs. */
+.wp-core-ui .ui-dialog {
+	.button {
+		box-shadow: none;
+	}
+	.ui-dialog-buttonset {
+		width: 100%;
+		display: flex;
+		justify-content: space-between;
+		align-items: center;
+	}
+	.button-cancel,
+	.button-cancel:hover {
+		color: #cc1818;
+		border-color: transparent;
+		background-color: transparent;
+		text-decoration: underline;
+	}
+	.button-cancel:hover {
+		text-decoration: none;
+	}
+}
+
+/* Content of the Advanced Editor wpdialog. */
+#advanced-editor {
+	padding: 5px;
+
+	.wp-editor-container {
+		border: none;
+	}
+}
+
+#tablepress-page #tablepress_edit-table-data {
+	display: inline-block; /* Stretch to the width of the table... */
+	min-width: calc(100% - 2px); /* but use the full width, minus 2px to account for the borders. */
+}
+
+/* Jspreadsheet CSS. */
+
+#table-editor {
+	font-size: 14px;
+}
+
+/* Minimum row height, using :after to keep resize animation. */
+.jexcel > tbody > tr:after {
+	content: "";
+	display: inline-block;
+	min-height: 22px;
+}
+
+.jexcel > thead > tr > td {
+	text-align: center !important;
+	z-index: 22; /* Prevent drag corner from floating above fixed header. */
+
+	&.jexcel_selectall.jexcel_selectall {
+		z-index: 23; /* Above fixed header and fixed left column. */
+	}
+
+	/* Use custom sorting arrow icons. */
+	&:not(:first-child,.dragging,.dragging-left,.dragging-right) {
+		/* stylelint-disable-next-line function-url-quotes */
+		background-image: url("data:image/svg+xml,%3Csvg width='14' height='14' viewBox='0 0 1792 1792' xmlns='http://www.w3.org/2000/svg'%3E%3Cpath fill='%23999' d='M1408 1088q0 26-19 45l-448 448q-19 19-45 19t-45-19l-448-448q-19-19-19-45t19-45 45-19h896q26 0 45 19t19 45zm0-384q0 26-19 45t-45 19h-896q-26 0-45-19t-19-45 19-45l448-448q19-19 45-19t45 19l448 448q19 19 19 45z'/%3E%3C/svg%3E");
+		background-position: center right 10px;
+		background-repeat: no-repeat;
+	}
+	&.arrow-up:not(.dragging,.dragging-left,.dragging-right) {
+		/* stylelint-disable-next-line function-url-quotes */
+		background-image: url("data:image/svg+xml,%3Csvg width='14' height='14' viewBox='0 0 1792 1792' xmlns='http://www.w3.org/2000/svg'%3E%3Cpath d='M1408 1088q0 26-19 45l-448 448q-19 19-45 19t-45-19l-448-448q-19-19-19-45t19-45 45-19h896q26 0 45 19t19 45z'/%3E%3C/svg%3E");
+	}
+	&.arrow-down:not(.dragging,.dragging-left,.dragging-right) {
+		/* stylelint-disable-next-line function-url-quotes */
+		background-image: url("data:image/svg+xml,%3Csvg width='14' height='14' viewBox='0 0 1792 1792' xmlns='http://www.w3.org/2000/svg'%3E%3Cpath d='M1408 704q0 26-19 45t-45 19h-896q-26 0-45-19t-19-45 19-45l448-448q19-19 45-19t45 19l448 448q19 19 19 45z'/%3E%3C/svg%3E");
+	}
+}
+
+/* Override default opacity, to not have text shine through when the header row/column is fixed to the top/left of the screen. */
+.jexcel > thead > tr > td.dragging,
+.jexcel > tbody > tr.dragging > td {
+	background-color: #ffffff;
+	opacity: 1;
+}
+
+.jexcel > tbody > tr > td {
+	vertical-align: top;
+	word-break: break-word; /* stylelint-disable-line declaration-property-value-keyword-no-deprecated */
+	padding: 0;
+
+	&:first-child {
+		padding: 4px;
+	}
+
+	/* Show all lines of text in an edited cell. */
+	&.editing {
+		--table-editor-line-clamp-editing: 0;
+	}
+
+	> div {
+		display: -webkit-box;
+		-webkit-line-clamp: var(--table-editor-line-clamp-editing, var(--table-editor-line-clamp));
+		-webkit-box-orient: vertical;
+		overflow: hidden;
+		padding: 4px;
+	}
+}
+
+/* Fixed header. */
+.admin-bar .jexcel > thead > tr > td {
+	@media screen and (min-width: 601px) {
+		top: calc(var(--wp-admin--admin-bar--height) + 118px); /* Offset for the Header Bar and Toolbar, minus top and bottom borders. */
+	}
+	@media screen and (min-width: 783px) {
+		top: calc(var(--wp-admin--admin-bar--height) + 111px); /* Offset for the Header Bar and Toolbar, minus top and bottom borders. */
+	}
+}
+
+/* Fixed left column, taking into account the width of the admin menu. */
+.jexcel > tbody > tr > .jexcel_row,
+.jexcel > thead > tr > .jexcel_selectall {
+	body & {
+		position: sticky;
+		z-index: 21; /* Prevent drag corner from floating above fixed left column. */
+		inset-inline-start: 160px;
+	}
+	body.folded & {
+		inset-inline-start: 36px;
+	}
+	body.auto-fold & {
+		@media only screen and (max-width: 960px) {
+			inset-inline-start: 36px;
+		}
+		@media screen and (max-width: 782px) {
+			inset-inline-start: 0;
+		}
+	}
+}
+
+.jexcel tbody tr:nth-child(even) td:not(.jexcel_row) {
+	background-color: #f9f9f9;
+}
+
+.jexcel_container .jexcel tbody tr td.highlight {
+	background-color: rgba(0, 94, 255, 0.05);
+}
+
+.jexcel_container .jexcel tbody tr.head-row td:not(.jexcel_row):not(.column-hidden),
+.jexcel_container .jexcel tbody tr.foot-row td:not(.jexcel_row):not(.column-hidden) {
+	background-color: #d9edf7;
+}
+
+.jexcel_container .jexcel tbody tr.row-hidden td:not(.jexcel_row),
+.jexcel_container .jexcel tbody tr td.column-hidden {
+	background-color: rgba(255, 224, 224, 0.7);
+}
+
+.jexcel > tbody > tr > .highlight {
+	&-top {
+		border-top: 1px solid rgb(82, 146, 247);
+	}
+	&-left {
+		border-left: 1px solid rgb(82, 146, 247);
+	}
+	&-right {
+		border-right: 1px solid rgb(82, 146, 247);
+	}
+	&-bottom {
+		border-bottom: 1px solid rgb(82, 146, 247);
+	}
+}
+
+.jexcel_corner {
+	background-color: rgb(82, 146, 247);
+}
+
+.jexcel > tbody > tr > td > textarea {
+	font-size: inherit;
+	box-shadow: none;
+	padding: 3px !important;
+	line-height: 1 !important;
+}
+
+#tablepress-page .components-snackbar-list {
+	padding: 0 32px;
+
+	body.tablepress-fullscreen & {
+		inset-inline-start: 0;
+
+		.components-snackbar-list__notice-container {
+			display: flex;
+			justify-content: center;
+		}
+	}
+}
+
+/* Fullscreen mode. */
+
+body.tablepress-fullscreen {
+	overflow: hidden !important; /* Prevent scrolling of the page behind the table editor and visible scrollbars e.g. in Firefox. */
+
+	.wp-pointer {
+		display: none !important;
+	}
+
+	#tablepress_edit-table-data {
+		#tablepress-table-editor-toolbar-section {
+			position: static;
+			margin: 0;
+			padding: 0;
+			border-bottom: 1px solid #cccccc;
+			overflow: hidden;
+			overscroll-behavior: contain;
+
+			.tablepress-toolbar-scroll-wrapper {
+				position: static;
+
+				@media screen and (max-width: 540px) {
+					position: sticky;
+					inset-inline-start: 0;
+					overflow-x: scroll;
+				}
+			}
+		}
+
+		.inside {
+			position: fixed;
+			inset: 0;
+			width: 100%;
+			height: 100%;
+			background-color: #ffffff;
+			z-index: 99999;
+			margin: 0;
+			padding: 0;
+
+			.jexcel_container {
+				width: 100%;
+				height: 100%;
+				padding: 0;
+
+				.jexcel > thead > tr > td {
+					top: 0;
+					border-top: none;
+
+					&.jexcel_selectall {
+						top: 0;
+						inset-inline-start: 0;
+					}
+				}
+
+				.jexcel > tbody > tr > .jexcel_row {
+					inset-inline-start: 0;
+				}
+			}
+
+			.jexcel_content {
+				overflow: auto;
+				overscroll-behavior: contain;
+				width: 100%;
+				height: calc(100% - 49px); /* To account for the Table Editor Toolbar when scrolling vertically. */
+				padding: 0;
+
+				.jexcel {
+					border-top: none;
+					border-inline-start: none;
+				}
+			}
+		}
+	}
+}
+
+/* Context menu. */
+.jcontextmenu {
+	margin: 1px; /* Don't trigger actions by accident */
+	z-index: 99999; /* Hover above WP Admin bar */
+	background-color: var(--wpds-color-background-surface-neutral-strong, #ffffff); /* stylelint-disable-line plugin-wpds/no-token-fallback-values */
+	border-radius: 4px;
+
+	> div {
+		padding: 4px 4px 4px 16px;
+		line-height: 24px;
+		margin-inline: 3px;
+		color: var(--wpds-color-foreground-interactive-neutral, #1e1e1e); /* stylelint-disable-line plugin-wpds/no-token-fallback-values */
+		font-family: var(--wpds-typography-font-family-body, -apple-system, system-ui, "Segoe UI", "Roboto", "Oxygen-Sans", "Ubuntu", "Cantarell", "Helvetica Neue", sans-serif); /* stylelint-disable-line plugin-wpds/no-token-fallback-values */
+
+		&.header {
+			display: none !important;
+		}
+
+		&:hover {
+			background-color: var(--wpds-color-background-interactive-brand-strong-active, color-mix(in oklch, var(--wp-admin-theme-color, #3858e9) 93%, #000000)); /* stylelint-disable-line plugin-wpds/no-token-fallback-values */
+			border-radius: 2px;
+
+			> a,
+			> span {
+				color: var(--wpds-color-foreground-interactive-brand-strong-active, #ffffff); /* stylelint-disable-line plugin-wpds/no-token-fallback-values */
+			}
+		}
+
+		a {
+			font-size: 13px;
+			color: #1e1e1e;
+		}
+	}
+	> .jcontextmenu-disabled {
+		> a,
+		> span {
+			color: var(--wpds-color-foreground-interactive-neutral-disabled, #8d8d8d) !important; /* stylelint-disable-line plugin-wpds/no-token-fallback-values */
+			cursor: default;
+		}
+	}
+	> div.jcontextmenu-disabled:hover {
+		background: transparent;
+	}
+}
