@@ -197,8 +197,9 @@ Faire dans l'ordre, après la sauvegarde complète de la production (Updraft + e
 |---|---|
 | `wp-admin/`, `wp-includes/`, fichiers `wp-*.php` et `index.php` de la racine | Remplacer (WordPress 7.1.5) |
 | `wp-content/plugins/`, `wp-content/themes/`, `wp-content/mu-plugins/`, `wp-content/languages/` | Remplacer |
-| `.htaccess` racine | Fusionner : ajouter les blocs « Sécurité Alcove » et « Redirections SEO » au-dessus de `# BEGIN WordPress`, en gardant `RewriteBase /` côté production |
-| `wp-content/uploads/.htaccess`, `wp-content/updraft/.htaccess` | Envoyer |
+| `.htaccess` racine | Envoyer **`deploy/production.htaccess`** renommé en `.htaccess`. **Ne jamais envoyer le `.htaccess` local**, qui contient `/alcove/` |
+| `wp-content/uploads/.htaccess` | Envoyer **`deploy/production-uploads.htaccess`** renommé en `.htaccess` |
+| `wp-content/updraft/.htaccess` | Envoyer tel quel |
 | `wp-config.php` | **Ne pas écraser.** Ajouter seulement le bloc « Environnement & durcissement » (§2.3) avec `WP_ENVIRONMENT_TYPE` = `production`, et régénérer les clés (https://api.wordpress.org/secret-key/1.1/salt/) |
 | `tools/`, `README.md` | Facultatif (accès web bloqué par `.htaccess`) |
 | `wp-content/uploads/`, `wp-content/gallery/` | Ne pas envoyer : rien n'a changé en local, sauf la suppression des fichiers de spam (étape a) |
@@ -256,6 +257,16 @@ Versions en local au 08/12/2026, toutes à jour. La production est encore sur le
 ---
 
 ## Journal des interventions
+
+### 09/12/2026 — Erreur 500 à la première mise en production
+- Symptôme : erreur HTTP 500 **sans aucun message**, alors que `WP_DEBUG` et `display_errors` sont activés. PHP n'est donc pas exécuté : la requête est rejetée par Apache, ce qui pointe vers le `.htaccess`.
+- Causes probables : la directive `Options` (souvent interdite en mutualisé) dans le `.htaccess` racine et dans `uploads/.htaccess` ; ou le `.htaccess` local envoyé avec `RewriteBase /alcove/`.
+- Ajout de `deploy/production.htaccess` et `deploy/production-uploads.htaccess` : `Options` commenté, réécritures en `/` ; `deploy/` est inaccessible depuis le web.
+- Test 1 : les deux `.htaccess` renommés, **toujours 500** → le `.htaccess` est écarté. Pas de `debug.log`, aucun journal serveur récent : le plantage survient avant que `wp-config.php` ne soit lu.
+- Nouvelle piste : le pare-feu Wordfence (un `.user.ini` avec `auto_prepend_file` pointe vers `wordfence-waf.php`, qui charge `wp-content/plugins/wordfence/…`, supprimé). Autres pistes : un `auto_prepend_file` posé par l'attaquant, la version de PHP, les permissions.
+- Outil ajouté : `deploy/diag-500.php`, à envoyer à la racine, ouvrir, puis **supprimer** ; il affiche l'erreur réelle.
+- Résolution : _à compléter_.
+- ⚠️ Après résolution, remettre `WP_DEBUG` à `false` et supprimer `display_errors` en production : sinon les chemins du serveur s'affichent publiquement en cas d'erreur.
 
 ### 08/12/2026 — Mises à jour (local)
 - Sauvegarde préalable : `C:\xampp8\backups\alcove-2026-12-08-pre-updates\` (base + plugins, thèmes, traductions, mu-plugins).

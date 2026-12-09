@@ -1,0 +1,5 @@
+# Sécurité : aucun script ne doit s'exécuter depuis le dossier des médias.
+<FilesMatch "\.(?i:php\d?|phtml|phar|pl|py|cgi|sh|asp|aspx|jsp)$">
+  Require all denied
+</FilesMatch>
+# Options -Indexes -ExecCGI   # désactivé en production (risque d'erreur 500 en mutualisé)
