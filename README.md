@@ -51,7 +51,7 @@ Site vitrine de **L'Alcove**, hôtel (7 chambres), restaurant et guinguette tapa
 | nextgen-gallery | Galeries photo | Images dans `wp-content/gallery/` |
 | wp-google-maps | Carte d'accès | |
 | burst-statistics | Statistiques de visite (sans cookie) | Installe le mu-plugin `burst_rest_api_optimizer.php` |
-| google-site-kit | Liaison Search Console / Analytics | À reconnecter après une migration d'URL |
+| google-site-kit | Liaison Search Console / Analytics | Compte Google : restalc2021stats@gmail.com. GA4 `G-ZZBBFCJ0D8` (compte 213334158, propriété 294142668). Après une migration d'URL, corriger `googlesitekit_connected_proxy_url` (adresse encodée en base64, non traitée par le remplacement d'URL) ou reconnecter |
 | updraftplus | Sauvegardes | Archives dans `wp-content/updraft/` (accès web bloqué) |
 | internal-links | Maillage interne automatique | |
 | post-expirator | Dépublication programmée | |
@@ -64,6 +64,7 @@ Site vitrine de **L'Alcove**, hôtel (7 chambres), restaurant et guinguette tapa
 | Fichier | Rôle |
 |---|---|
 | `wp-content/mu-plugins/alcove-seo-local.php` | Ajoute au schema Yoast les types **Restaurant + Hôtel** : adresse, téléphone, horaires, nombre de chambres, réseaux sociaux. **À mettre à jour si les horaires ou les coordonnées changent.** |
+| `wp-content/mu-plugins/alcove-extra-gtags.php` | Ajoute des identifiants Google supplémentaires (GA4 `G-…`, Ads `AW-…`) au tag inséré par Site Kit, via son hook officiel `googlesitekit_setup_gtag` : un seul `gtag.js`, mêmes règles (pas de suivi des admins connectés). Mettre les identifiants dans `ALCOVE_EXTRA_GTAG_IDS`. Vide par défaut, donc sans effet |
 | `tools/seo-setup.php` | Script SEO rejouable : nom du site, réglages Yoast, titres et descriptions des pages, textes alternatifs des images |
 | `tools/verify-plugins.php` | Contrôle d'intégrité : compare chaque plugin aux sommes officielles de wordpress.org (lecture seule) |
 | `tools/.htaccess` | Interdit l'accès web au dossier `tools/` |
@@ -206,6 +207,7 @@ Faire dans l'ordre, après la sauvegarde complète de la production (Updraft + e
 
 **c. Base de données** : deux options.
 - **Option 1, recommandée si le contenu n'a pas bougé en production depuis le 07/12/2026** : exporter la base locale, remplacer les URL (`wp search-replace 'http://localhost/alcove' 'https://www.restaurant-alcove.fr' --all-tables`, ou en SQL avec un outil qui respecte les données sérialisées), puis importer en production.
+  Puis corriger l'adresse que Site Kit stocke en base64 : `UPDATE wp_options SET option_value = TO_BASE64('https://www.restaurant-alcove.fr/') WHERE option_name = 'googlesitekit_connected_proxy_url';`
 - **Option 2, si du contenu a été modifié en production entre-temps** : garder la base de production et y rejouer le nettoyage :
   1. supprimer les options `primary_domain`, `backup_domain`, `secret_key` et `seraph_accel_*` ;
   2. supprimer les commentaires `spam` ;
@@ -257,6 +259,11 @@ Versions en local au 08/12/2026, toutes à jour. La production est encore sur le
 ---
 
 ## Journal des interventions
+
+### 14/12/2026 — Tags Google
+- Compte Google de Site Kit et du GA4 `G-ZZBBFCJ0D8` identifié : restalc2021stats@gmail.com (§2.1).
+- Ajout du mu-plugin `alcove-extra-gtags.php` pour brancher d'autres tags Google sur le `gtag.js` de Site Kit (§2.2).
+- Point RGPD : le site n'a pas de bandeau de consentement. GA4 et Google Ads déposent des cookies, ce qui exige un consentement préalable (CNIL). Prévoir un outil de gestion du consentement compatible Consent Mode v2 (par exemple Complianz ou CookieYes, ou le module de consentement de Site Kit avec un plugin de bannière).
 
 ### 09/12/2026 — Erreur 500 à la première mise en production
 - Symptôme : erreur HTTP 500 **sans aucun message**, alors que `WP_DEBUG` et `display_errors` sont activés. PHP n'est donc pas exécuté : la requête est rejetée par Apache, ce qui pointe vers le `.htaccess`.
